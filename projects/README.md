@@ -1,14 +1,14 @@
 # Project directory
 
-Each folder is self-contained. Open the README for its setup, assumptions, test evidence and limitations. All included ticket and security-event inputs are synthetic.
+The links below open the maintained repositories. The folders here preserve the original project snapshots. Open the README for its setup, assumptions, test evidence and limitations. All included ticket and security-event inputs are synthetic.
 
 | Project | Start here | What to inspect |
 | --- | --- | --- |
-| [Personal portfolio](vivekp088.github.io/) | Open index.html | Responsive layout, project filters and interactive threshold example |
-| [SOC detection lab](soc-detection-lab/) | python validate.py | Compare the baseline with eight labeled outcomes |
-| [IT automation toolkit](it-automation-toolkit/) | pwsh -NoProfile -File Example.ps1 | Review an example ticket and run nine checks |
-| [Network infrastructure lab](network-infrastructure-lab/) | python lab.py | Restore a missing VLAN and route, then verify guest isolation |
-| [Power BI service desk](power-bi-service-desk/) | python check.py | Reconcile SQL totals with the model and review eight visuals |
+| [Personal portfolio](https://vivekp088.github.io/) | [Source](https://github.com/Vivekp088/vivekp088.github.io) | Responsive layout, project filters and interactive threshold example |
+| [SOC detection lab](https://github.com/Vivekp088/soc-detection-lab) | python validate.py | Compare the baseline with eight labeled outcomes |
+| [IT automation toolkit](https://github.com/Vivekp088/it-automation-toolkit) | pwsh -NoProfile -File Example.ps1 | Review an example ticket and run nine checks |
+| [Network infrastructure lab](https://github.com/Vivekp088/network-infrastructure-lab) | python lab.py | Restore a missing VLAN and route, then verify guest isolation |
+| [Power BI service desk](https://github.com/Vivekp088/power-bi-service-desk) | python check.py | Reconcile SQL totals with the model and review eight visuals |
 
 ## Reproduction checklist
 
