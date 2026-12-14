@@ -1,74 +1,51 @@
 ![Vivek Patel — Technology portfolio: IT infrastructure, cybersecurity, data and software](assets/profile-banner.svg)
 
-## About me
+I'm **Vivek Patel**, an IT professional in New Jersey and a Rutgers graduate. I support people and systems at work, build data applications, and run a Windows security lab. I like turning a troubleshooting question into a repeatable test someone else can run.
 
-I'm an IT professional and Rutgers University graduate with a background in technical support, business operations and information technology. I enjoy building practical systems that make complex information easier to access, understand and use.
+[Try a race analysis](https://vivekp088.github.io/f1-race-intelligence/app/) · [Explore the code](https://github.com/Vivekp088/f1-race-intelligence) · [Security lab](#security-operations-lab) · [Skills](#technical-skills)
 
-My interests span security operations, infrastructure, automation and data-driven applications. I value reliable software, clear documentation and thoughtful user experience.
+## Featured project · F1 Race Intelligence
 
-**Based in New Jersey, USA · Open to IT, cybersecurity and technology opportunities**
+**What can you learn from a 0.895-second finish?** I built an open-source platform that lets fans investigate a Grand Prix lap by lap. The browser workspace uses public historical records. A local Python and Streamlit dashboard adds telemetry, race reconstruction and optional timing connections.
 
-## Featured project
+[Open Melbourne 2025 on lap 57](https://vivekp088.github.io/f1-race-intelligence/app/?race=2025%7CAustralia&drivers=NOR%2CVER&lap=57&open=1#moment-heading) · [Visit the website](https://vivekp088.github.io/f1-race-intelligence/) · [Architecture](https://github.com/Vivekp088/f1-race-intelligence/blob/main/docs/architecture.md)
 
-### F1 Race Intelligence
-
-An independent, open-source motorsport analytics platform for exploring historical Formula 1 race data, telemetry, tyre strategy and race replay.
-
-| Engineering area | Implementation |
+| Engineering question | How I approached it |
 | --- | --- |
-| Data integration | FastF1 and OpenF1 |
-| Application | Python and Streamlit |
-| Public experience | Browser-based historical demo and season guide |
-| Delivery | GitHub Pages, Docker and automated checks |
-| Documentation | Architecture, data flow, setup and contributor guides |
+| What happens when race data is incomplete? | I separate recorded events from estimates and test how the analysis handles missing laps and pit stops. [Race analysis tests](https://github.com/Vivekp088/f1-race-intelligence/blob/main/tests/test_race_insights.py) |
+| How should an app handle credentials? | I keep optional provider tokens in session memory and test expiration, disconnects and error messages for accidental disclosure. [Authentication tests](https://github.com/Vivekp088/f1-race-intelligence/blob/main/tests/test_openf1_auth.py) |
+| Will the dashboard run on someone else's machine? | I use GitHub Actions to test Windows, macOS and Linux alongside a Docker build. [Automated checks](https://github.com/Vivekp088/f1-race-intelligence/actions/workflows/tests.yml) |
 
-[Explore the repository](https://github.com/Vivekp088/f1-race-intelligence) · [Project website](https://vivekp088.github.io/f1-race-intelligence/) · [Historical demo](https://vivekp088.github.io/f1-race-intelligence/demo/) · [Architecture](https://github.com/Vivekp088/f1-race-intelligence/blob/main/docs/architecture.md)
+[Data flow](https://github.com/Vivekp088/f1-race-intelligence/blob/main/docs/data-flow.md) · [Setup guide](https://github.com/Vivekp088/f1-race-intelligence/blob/main/docs/getting-started.md) · [Release history](https://github.com/Vivekp088/f1-race-intelligence/blob/main/docs/CHANGELOG.md)
 
-## Additional engineering work
+## Security operations lab
 
-### Security Operations Lab — in development
-Personal learning project focused on endpoint monitoring, SIEM detection rules, MITRE ATT&CK and repeatable alert validation. Public case study planned.
+**Windows 11 · Wazuh · Docker · Sigma · MITRE ATT&CK**
 
-### Digital publishing — private project
-Experience with automated document generation, responsive content presentation, dependency security and staged releases. Private source and community content are intentionally excluded.
+I built a local monitoring lab to practice detection engineering. For my first milestone, I wrote a Wazuh rule for encoded PowerShell activity, mapped it to ATT&CK T1059.001 and created a Sigma version. I tested both matching and non-matching examples and exported the resulting alerts for review.
 
-### Rutgers MBS Externship — Infragistics Slingshot
-Applied software and analytics project using Python and Streamlit. Worked on interactive data presentation and user experience improvements.
+My next step is to validate these rules against Windows endpoint logs. The lab is currently private.
 
-### Enterprise IT support and administration — professional experience
-Desktop troubleshooting, Microsoft 365 support, user onboarding and offboarding, access provisioning, printer and network troubleshooting, and operational documentation. Internal systems and employer data are not published.
+## IT and operations experience
 
-### Operations quality and process improvement — internship experience
-Amazon operations quality internship focused on process analysis, operational problem solving and continuous improvement.
-
-## Engineering principles
-
-**Understand → Build → Validate → Document → Improve**
-
-Prioritize reliable data, reproducible builds, clear documentation and accessible user experiences.
-
-## Professional journey
-
-| Period | Milestone |
-| --- | --- |
-| 2024 | Operations internship and applied software project experience |
-| 2025 | Rutgers graduation |
-| 2025–present | Professional IT support and business operations |
-| Current | Independent software and security projects |
+- **IT support and business operations** · I troubleshoot Windows desktops, Microsoft 365, sign-in issues, printers and network connectivity. I also coordinate onboarding, access changes and offboarding, and document repeatable fixes.
+- **Digital publishing** · I work on a private community publication using Astro, a content management system and Cloudflare Workers. My work includes responsive layouts, PDF generation and staging changes before release.
+- **Rutgers MBS externship with Infragistics** · I used Python and Streamlit to explore interactive data presentation and improve the user experience for a Slingshot project.
+- **Amazon operations quality internship** · I worked on process analysis and continuous improvement in fulfillment operations.
 
 ## Technical skills
 
 | Domain | Skills and technologies |
 | --- | --- |
-| Programming | Python, Java, SQL; object-oriented programming, data structures |
+| Programming | Python, Java, JavaScript, SQL, object-oriented programming, data structures |
 | IT support | Windows 10/11, macOS, Linux fundamentals, desktop troubleshooting, imaging, printers, mobile device setup |
-| Identity and endpoint management | Active Directory, Group Policy, Microsoft 365, Exchange/Outlook, Okta MFA and SSO; foundational Entra ID and Intune |
+| Identity and endpoint management | Active Directory, Group Policy, Microsoft 365, Exchange/Outlook, Okta MFA and SSO, foundational Entra ID and Intune |
 | Networking | TCP/IP, DNS, DHCP, VPN, network troubleshooting |
 | Cybersecurity | Wazuh, SIEM, Windows event monitoring, MITRE ATT&CK, detection rules, Sigma, information assurance, incident response fundamentals |
 | Data and business intelligence | Power BI, Excel, Streamlit, data visualization, API integration |
 | Web and delivery | Astro, Git, GitHub Actions, Docker, Cloudflare Workers, CI/CD, dependency auditing |
 | Cloud fundamentals | AWS and Azure fundamentals |
-| Business systems | Odoo, Zoho, Teams, SharePoint; exposure to ServiceNow and Jira |
+| Business systems | Odoo, Zoho, Teams, SharePoint, exposure to ServiceNow and Jira |
 | Professional skills | Technical documentation, SOPs, project coordination, vendor coordination, process improvement, cross-functional communication |
 
 ## Education & credentials
@@ -78,20 +55,6 @@ B.A. Information Technology and Informatics · Minor in Critical Intelligence St
 
 **Certifications:** CompTIA A+ · CompTIA Network+ · IBM Cybersecurity Analyst · Google IT Support · Google Cybersecurity Foundations
 
-## Currently exploring
+**Currently studying** · Network engineering (CCNA) and security analytics (CySA+)
 
-- Security monitoring and practical detection engineering
-- Reproducible deployments and secure dependency management
-- Accessible dashboards and technical documentation
-
-## Learning roadmap
-
-Network engineering (CCNA), security analytics (CySA+) and secure deployment automation.
-
-## Connect
-
-[GitHub repositories](https://github.com/Vivekp088?tab=repositories) · [Open-source project portfolio](https://vivekp088.github.io/f1-race-intelligence/)
-
----
-
-<sub>Personal technology portfolio. Project documentation distinguishes implemented features, limitations and planned improvements.</sub>
+[Explore my repositories](https://github.com/Vivekp088?tab=repositories)
