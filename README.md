@@ -1,4 +1,4 @@
-![Vivek Patel • IT operations, network design and automation](assets/profile-banner.svg)
+![Vivek Patel • IT operations, network design and automation](assets/profile-banner.svg?v=41b2c76)
 
 [**Portfolio**](https://vivekp088.github.io/) · [Interactive network lab](https://vivekp088.github.io/#lab) · [Projects](#selected-work) · [Skills](#technical-skills) · [Background](#background)
 
