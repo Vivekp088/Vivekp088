@@ -23,7 +23,12 @@ I like problems where the first answer looks right. A disk shows 15% free. A rou
 
 ### [Rutgers University · Cybersecurity coursework](https://github.com/Vivekp088/Vivekp088/blob/main/work/rutgers.md)
 
-I supported a GoPhish awareness campaign and reviewed Windows and Linux events alongside network evidence in Wireshark. The case study includes a reporting-rate comparison and a fictional incident handoff.
+My team and I conducted a contained GoPhish awareness simulation at Rutgers. I also practiced incident triage and reviewed Windows and Linux events alongside network evidence in Wireshark. The case study includes a reporting-rate comparison and a fictional incident handoff.
+
+### Project reconstructions
+
+- [Network monitoring replay](https://github.com/Vivekp088/network-monitoring-replay) · Test when a sustained latency increase should open an incident. [Adjust the threshold](https://vivekp088.github.io/#monitor).
+- [Cookie consent lab](https://github.com/Vivekp088/cookie-consent-lab) · Explore the decision logic behind my WordPress project. [Change a preference](https://vivekp088.github.io/#consent).
 
 ### Interactive tools
 

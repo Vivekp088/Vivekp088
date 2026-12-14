@@ -2,9 +2,16 @@
 
 **Cybersecurity coursework · 2024–25**  |  [Portfolio](https://vivekp088.github.io/#rutgers) · [LinkedIn](https://www.linkedin.com/in/vivekp08/)
 
-## Phishing awareness campaign
+## Rutgers GoPhish simulation
 
-I supported a GoPhish awareness exercise at Rutgers. The question I would put first in a review is whether people knew how to report a suspicious message. A click alone cannot tell us that.
+My team and I worked through a contained phishing awareness campaign at Rutgers. We examined how a message could feel credible when it included a familiar name or appeared to come from a university contact. The exercise covered simulated links and attachments. Our goal was to understand what a recipient might trust and how the reporting process could improve.
+
+### What I took away
+
+- **Recognition** · A familiar display name and accurate personal details can create false confidence. I would teach people to verify unexpected requests through a separately known channel.
+- **Reporting** · Someone who already interacted with a message still needs a clear way to ask for help. I would put reporting instructions in the same place people read their mail and explain what happens next.
+- **Review** · Count unique reports, distinguish a report from an interaction and track time to the first report. Treat missing observations as unknown.
+- **Privacy** · This public case study omits recipient lists, identities, campaign assets and individual outcomes. The worked examples below are fictional.
 
 ### How I would measure the outcome
 
