@@ -24,6 +24,29 @@ An independent, open-source motorsport analytics platform for exploring historic
 
 [Explore the repository](https://github.com/Vivekp088/f1-race-intelligence) · [Project website](https://vivekp088.github.io/f1-race-intelligence/) · [Historical demo](https://vivekp088.github.io/f1-race-intelligence/demo/) · [Architecture](https://github.com/Vivekp088/f1-race-intelligence/blob/main/docs/architecture.md)
 
+## Additional engineering work
+
+### Security Operations Lab — in development
+Personal learning project focused on endpoint monitoring, SIEM detection rules, MITRE ATT&CK and repeatable alert validation. Public case study planned.
+
+### Digital publishing — private project
+Experience with automated document generation, responsive content presentation, dependency security and staged releases. Private source and community content are intentionally excluded.
+
+## Engineering principles
+
+**Understand → Build → Validate → Document → Improve**
+
+Prioritize reliable data, reproducible builds, clear documentation and accessible user experiences.
+
+## Professional journey
+
+| Period | Milestone |
+| --- | --- |
+| 2024 | Operations internship and applied software project experience |
+| 2025 | Rutgers graduation |
+| 2025–present | Professional IT support and business operations |
+| Current | Independent software and security projects |
+
 ## Technical focus
 
 | Discipline | Tools and areas of interest |
@@ -46,6 +69,10 @@ B.A. Information Technology and Informatics · Minor in Critical Intelligence St
 - Security monitoring and practical detection engineering
 - Reproducible deployments and secure dependency management
 - Accessible dashboards and technical documentation
+
+## Learning roadmap
+
+Network engineering (CCNA), security analytics (CySA+) and secure deployment automation.
 
 ## Connect
 
