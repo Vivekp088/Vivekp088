@@ -47,9 +47,3 @@ I worked on fulfillment quality at Amazon and built Python and Streamlit data vi
 **Credentials** · CompTIA A+ · CompTIA Network+ · IBM Cybersecurity Analyst · Google IT Support · Google Cybersecurity Foundations
 
 **Studying** · Cisco CCNA and CompTIA CySA+
-
-## Earlier GitHub activity
-
-[![Recorded contribution days in July 2020, July 2021 and September 2021](assets/history.svg)](https://github.com/Vivekp088?tab=overview&from=2021-01-01&to=2021-12-31)
-
-[View 2020](https://github.com/Vivekp088?tab=overview&from=2020-01-01&to=2020-12-31) · [View 2021](https://github.com/Vivekp088?tab=overview&from=2021-01-01&to=2021-12-31) · [Browse repositories](https://github.com/Vivekp088?tab=repositories)
