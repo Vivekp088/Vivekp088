@@ -32,6 +32,15 @@ Personal learning project focused on endpoint monitoring, SIEM detection rules, 
 ### Digital publishing — private project
 Experience with automated document generation, responsive content presentation, dependency security and staged releases. Private source and community content are intentionally excluded.
 
+### Rutgers MBS Externship — Infragistics Slingshot
+Applied software and analytics project using Python and Streamlit. Worked on interactive data presentation and user experience improvements.
+
+### Enterprise IT support and administration — professional experience
+Desktop troubleshooting, Microsoft 365 support, user onboarding and offboarding, access provisioning, printer and network troubleshooting, and operational documentation. Internal systems and employer data are not published.
+
+### Operations quality and process improvement — internship experience
+Amazon operations quality internship focused on process analysis, operational problem solving and continuous improvement.
+
 ## Engineering principles
 
 **Understand → Build → Validate → Document → Improve**
@@ -47,22 +56,27 @@ Prioritize reliable data, reproducible builds, clear documentation and accessibl
 | 2025–present | Professional IT support and business operations |
 | Current | Independent software and security projects |
 
-## Technical focus
+## Technical skills
 
-| Discipline | Tools and areas of interest |
+| Domain | Skills and technologies |
 | --- | --- |
-| IT infrastructure | Windows, Linux, Active Directory, Microsoft 365, DNS, DHCP |
-| Cybersecurity | SIEM, endpoint monitoring, detection engineering, incident response fundamentals |
-| Software & automation | Python, Java, SQL, Git, GitHub Actions |
-| Data & visualization | Streamlit, Power BI, Excel, API integration |
-| Deployment | Docker, CI/CD, cloud fundamentals |
+| Programming | Python, Java, SQL; object-oriented programming, data structures |
+| IT support | Windows 10/11, macOS, Linux fundamentals, desktop troubleshooting, imaging, printers, mobile device setup |
+| Identity and endpoint management | Active Directory, Group Policy, Microsoft 365, Exchange/Outlook, Okta MFA and SSO; foundational Entra ID and Intune |
+| Networking | TCP/IP, DNS, DHCP, VPN, network troubleshooting |
+| Cybersecurity | Wazuh, SIEM, Windows event monitoring, MITRE ATT&CK, detection rules, Sigma, information assurance, incident response fundamentals |
+| Data and business intelligence | Power BI, Excel, Streamlit, data visualization, API integration |
+| Web and delivery | Astro, Git, GitHub Actions, Docker, Cloudflare Workers, CI/CD, dependency auditing |
+| Cloud fundamentals | AWS and Azure fundamentals |
+| Business systems | Odoo, Zoho, Teams, SharePoint; exposure to ServiceNow and Jira |
+| Professional skills | Technical documentation, SOPs, project coordination, vendor coordination, process improvement, cross-functional communication |
 
 ## Education & credentials
 
 **Rutgers University – New Brunswick**  
 B.A. Information Technology and Informatics · Minor in Critical Intelligence Studies · 2025
 
-**Certifications:** CompTIA A+ · CompTIA Network+ · IBM Cybersecurity Analyst · Google IT Support
+**Certifications:** CompTIA A+ · CompTIA Network+ · IBM Cybersecurity Analyst · Google IT Support · Google Cybersecurity Foundations
 
 ## Currently exploring
 
