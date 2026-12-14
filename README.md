@@ -1,6 +1,6 @@
 ![Vivek Patel • IT operations, network design and automation](assets/profile-banner.svg?v=41b2c76)
 
-[**Portfolio**](https://vivekp088.github.io/) · [Interactive network lab](https://vivekp088.github.io/#lab) · [Projects](#selected-work) · [Skills](#technical-skills) · [Background](#background)
+[**Portfolio**](https://vivekp088.github.io/) · [LinkedIn](https://www.linkedin.com/in/vivekp08/) · [Interactive network lab](https://vivekp088.github.io/#lab) · [Projects](#selected-work) · [Skills](#technical-skills) · [Background](#background)
 
 I work in **IT support and business operations**. I help people regain access, resolve Windows and Microsoft 365 issues, and document the fix for the next person on shift.
 
@@ -20,6 +20,15 @@ I like problems where the first answer looks right. A disk shows 15% free. A rou
 | [Network infrastructure](https://github.com/Vivekp088/network-infrastructure-lab) | Removing a local route still left a matching default route. | [Trace the model](https://github.com/Vivekp088/network-infrastructure-lab/blob/main/test_lab.py) and verify guest isolation after recovery. |
 | [PowerShell toolkit](https://github.com/Vivekp088/it-automation-toolkit) | Rounding 14.999% to 15% hid a storage warning. | [Try the boundary](https://vivekp088.github.io/#tools) or [run nine checks](https://github.com/Vivekp088/it-automation-toolkit/blob/main/Test-Support.ps1). |
 | [Service desk analytics](https://github.com/Vivekp088/power-bi-service-desk) | Including open tickets lowered reported compliance from 77.2% to 70.2%. | [Reconcile the queues](https://github.com/Vivekp088/power-bi-service-desk/blob/main/benchmark.csv) across 600 synthetic tickets using SQLite and Power BI. |
+
+### [Rutgers University · Cybersecurity coursework](https://github.com/Vivekp088/Vivekp088/blob/main/work/rutgers.md)
+
+I supported a GoPhish awareness campaign and reviewed Windows and Linux events alongside network evidence in Wireshark. The case study includes a reporting-rate comparison and a fictional incident handoff.
+
+### Interactive tools
+
+- [Access review](https://vivekp088.github.io/#access) · Filter synthetic permission records by missing owner, inactive account or unexpected role.
+- [Uptime calculator](https://vivekp088.github.io/#reliability) · Change the monthly availability target and see why overlapping incidents can distort downtime.
 
 ## Technical skills
 

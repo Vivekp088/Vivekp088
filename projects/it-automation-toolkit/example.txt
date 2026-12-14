@@ -1,4 +1,0 @@
-[Review] Storage | 12.000% free, threshold 15%
-[OK] Service EventLog | Running
-[Review] Service Spooler | Stopped
-Follow-up items: 2 of 3
