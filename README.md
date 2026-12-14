@@ -1,60 +1,58 @@
-![Vivek Patel — Technology portfolio: IT infrastructure, cybersecurity, data and software](assets/profile-banner.svg)
+![Vivek Patel · IT operations, cybersecurity and data analytics · New Jersey](assets/profile-banner.svg)
 
-I'm **Vivek Patel**, an IT professional in New Jersey and a Rutgers graduate. I support people and systems at work, build data applications, and run a Windows security lab. I like turning a troubleshooting question into a repeatable test someone else can run.
+I work in **IT support and business operations** in New Jersey. I troubleshoot Windows and Microsoft 365 issues, manage user access and document fixes. Outside work, I build security labs and software that helps people explore complex data.
 
-[Try a race analysis](https://vivekp088.github.io/f1-race-intelligence/app/) · [Explore the code](https://github.com/Vivekp088/f1-race-intelligence) · [Security lab](#security-operations-lab) · [Skills](#technical-skills)
+**Rutgers University–New Brunswick** · CompTIA A+ · CompTIA Network+
 
-## Featured project · F1 Race Intelligence
+## Selected work
 
-**What can you learn from a 0.895-second finish?** I built an open-source platform that lets fans investigate a Grand Prix lap by lap. The browser workspace uses public historical records. A local Python and Streamlit dashboard adds telemetry, race reconstruction and optional timing connections.
+### [F1 Race Intelligence](https://vivekp088.github.io/f1-race-intelligence/) · Open-source analytics
 
-[Open Melbourne 2025 on lap 57](https://vivekp088.github.io/f1-race-intelligence/app/?race=2025%7CAustralia&drivers=NOR%2CVER&lap=57&open=1#moment-heading) · [Visit the website](https://vivekp088.github.io/f1-race-intelligence/) · [Architecture](https://github.com/Vivekp088/f1-race-intelligence/blob/main/docs/architecture.md)
+**What can you learn from a 0.895-second finish?** [Open the final lap of Melbourne 2025](https://vivekp088.github.io/f1-race-intelligence/app/?race=2025%7CAustralia&drivers=NOR%2CVER&lap=57&open=1#moment-heading) to compare Norris and Verstappen. No account or installation required.
 
-| Engineering question | How I approached it |
-| --- | --- |
-| What happens when race data is incomplete? | I separate recorded events from estimates and test how the analysis handles missing laps and pit stops. [Race analysis tests](https://github.com/Vivekp088/f1-race-intelligence/blob/main/tests/test_race_insights.py) |
-| How should an app handle credentials? | I keep optional provider tokens in session memory and test expiration, disconnects and error messages for accidental disclosure. [Authentication tests](https://github.com/Vivekp088/f1-race-intelligence/blob/main/tests/test_openf1_auth.py) |
-| Will the dashboard run on someone else's machine? | I use GitHub Actions to test Windows, macOS and Linux alongside a Docker build. [Automated checks](https://github.com/Vivekp088/f1-race-intelligence/actions/workflows/tests.yml) |
+I built a browser workspace for exploring races and a local Streamlit dashboard for deeper analysis. One challenge was deciding when a lap gives a fair picture of pace. In one test, the fastest lap is excluded because it occurred under a yellow flag.
 
-[Data flow](https://github.com/Vivekp088/f1-race-intelligence/blob/main/docs/data-flow.md) · [Setup guide](https://github.com/Vivekp088/f1-race-intelligence/blob/main/docs/getting-started.md) · [Release history](https://github.com/Vivekp088/f1-race-intelligence/blob/main/docs/CHANGELOG.md)
+[Read the engineering notes](https://github.com/Vivekp088/Vivekp088/blob/main/work/race-data.md) · [Source code](https://github.com/Vivekp088/f1-race-intelligence) · [Automated checks](https://github.com/Vivekp088/f1-race-intelligence/actions/workflows/tests.yml)
 
-## Security operations lab
+### [Security operations lab](https://github.com/Vivekp088/Vivekp088/blob/main/work/security-lab.md) · Detection engineering
 
-**Windows 11 · Wazuh · Docker · Sigma · MITRE ATT&CK**
+I built a Wazuh lab with Docker on Windows 11, wrote a detection rule for encoded PowerShell activity and tested it against matching and non-matching examples. The [lab notes](https://github.com/Vivekp088/Vivekp088/blob/main/work/security-lab.md) cover the Sigma version, ATT&CK mapping and what remains to validate on an endpoint.
 
-I built a local monitoring lab to practice detection engineering. For my first milestone, I wrote a Wazuh rule for encoded PowerShell activity, mapped it to ATT&CK T1059.001 and created a Sigma version. I tested both matching and non-matching examples and exported the resulting alerts for review.
+### [Microsoft 365 troubleshooting](https://github.com/Vivekp088/Vivekp088/blob/main/work/support.md) · IT operations
 
-My next step is to validate these rules against Windows endpoint logs. The lab is currently private.
+A user can read email in the browser, but Outlook on their laptop has stopped syncing. This [illustrative support ticket](https://github.com/Vivekp088/Vivekp088/blob/main/work/support.md) walks through how I narrow the scope, test a fix and document the handoff.
 
-## IT and operations experience
+## Experience
 
-- **IT support and business operations** · I troubleshoot Windows desktops, Microsoft 365, sign-in issues, printers and network connectivity. I also coordinate onboarding, access changes and offboarding, and document repeatable fixes.
-- **Digital publishing** · I work on a private community publication using Astro, a content management system and Cloudflare Workers. My work includes responsive layouts, PDF generation and staging changes before release.
-- **Rutgers MBS externship with Infragistics** · I used Python and Streamlit to explore interactive data presentation and improve the user experience for a Slingshot project.
-- **Amazon operations quality internship** · I worked on process analysis and continuous improvement in fulfillment operations.
+- **IT support and business operations** · User onboarding and offboarding, desktop support, printer and network troubleshooting, vendor coordination and standard operating procedures.
+- **Community publishing** · Responsive layouts, PDF generation and staged deployments for a private publication built with Astro and Cloudflare Workers.
+- **Rutgers MBS externship with Infragistics** · Built interactive data views with Python and Streamlit for a Slingshot project.
+- **Amazon operations quality internship** · Analyzed fulfillment processes and worked on quality improvement.
 
 ## Technical skills
 
-| Domain | Skills and technologies |
+| Area | Tools and practices |
 | --- | --- |
-| Programming | Python, Java, JavaScript, SQL, object-oriented programming, data structures |
-| IT support | Windows 10/11, macOS, Linux fundamentals, desktop troubleshooting, imaging, printers, mobile device setup |
-| Identity and endpoint management | Active Directory, Group Policy, Microsoft 365, Exchange/Outlook, Okta MFA and SSO, foundational Entra ID and Intune |
-| Networking | TCP/IP, DNS, DHCP, VPN, network troubleshooting |
-| Cybersecurity | Wazuh, SIEM, Windows event monitoring, MITRE ATT&CK, detection rules, Sigma, information assurance, incident response fundamentals |
-| Data and business intelligence | Power BI, Excel, Streamlit, data visualization, API integration |
-| Web and delivery | Astro, Git, GitHub Actions, Docker, Cloudflare Workers, CI/CD, dependency auditing |
-| Cloud fundamentals | AWS and Azure fundamentals |
-| Business systems | Odoo, Zoho, Teams, SharePoint, exposure to ServiceNow and Jira |
-| Professional skills | Technical documentation, SOPs, project coordination, vendor coordination, process improvement, cross-functional communication |
+| IT operations | Windows, macOS, Microsoft 365, Active Directory, Group Policy, Okta, MFA and SSO |
+| Networking | TCP/IP, DNS, DHCP, VPN and connectivity troubleshooting |
+| Security | Wazuh, Sigma, Windows event monitoring, MITRE ATT&CK and detection testing |
+| Analytics | Python, SQL, Power BI, Excel, Streamlit and API integration |
+| Development | JavaScript, Java, Astro, Git, Docker, GitHub Actions and Cloudflare Workers |
 
-## Education & credentials
+<details>
+<summary>Additional platforms and business systems</summary>
 
-**Rutgers University – New Brunswick**  
-B.A. Information Technology and Informatics · Minor in Critical Intelligence Studies · 2025
+I use Odoo, Zoho, Teams and SharePoint. I have foundational experience with Linux, Entra ID, Intune, AWS and Azure, plus exposure to ServiceNow and Jira.
 
-**Certifications:** CompTIA A+ · CompTIA Network+ · IBM Cybersecurity Analyst · Google IT Support · Google Cybersecurity Foundations
+</details>
+
+## Education and credentials
+
+**Rutgers University–New Brunswick** · Class of 2025  
+B.A. in Information Technology and Informatics, minor in Critical Intelligence Studies
+
+**Certifications and certificates** · CompTIA A+ · CompTIA Network+ · IBM Cybersecurity Analyst · Google IT Support · Google Cybersecurity Foundations
 
 **Currently studying** · Network engineering (CCNA) and security analytics (CySA+)
 
-[Explore my repositories](https://github.com/Vivekp088?tab=repositories)
+[Browse repositories](https://github.com/Vivekp088?tab=repositories) · [Explore the race workspace](https://vivekp088.github.io/f1-race-intelligence/app/)

@@ -1,1 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300"><rect width="1200" height="300" rx="18" fill="#101c2c"/><g fill="none" stroke="#36536c" opacity=".65"><path d="M850 0v65h110v75h240M780 300v-70h145v-60h150V0M1000 300v-65h200"/><circle cx="960" cy="140" r="6" fill="#8fb6d4"/><circle cx="925" cy="230" r="6" fill="#8fb6d4"/></g><rect x="56" y="52" width="46" height="4" fill="#8fb6d4"/><g font-family="Arial,Helvetica,sans-serif"><text x="56" y="91" font-size="18" letter-spacing="4" fill="#a9c5db">TECHNOLOGY PORTFOLIO</text><text x="52" y="166" font-size="70" font-weight="700" fill="#f5f8fc">Vivek Patel</text><text x="56" y="215" font-size="25" fill="#d3e1ee">IT Infrastructure · Cybersecurity · Data &amp; Software</text><text x="56" y="258" font-size="18" fill="#a9c5db">Build with purpose. Document clearly. Improve continuously.</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="286" viewBox="0 0 1200 286" role="img" aria-labelledby="title">
+<title id="title">Vivek Patel · IT operations, cybersecurity and data analytics</title>
+<defs>
+ <linearGradient id="bg" x2="1" y2=".3"><stop stop-color="#0a192b"/><stop offset="1" stop-color="#103646"/></linearGradient>
+ <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1.25" fill="#81cdc7" opacity=".28"/></pattern>
+ <path id="line" d="M730 320 Q800 270 859 130 T1020 104 T1240 22"/>
+ <g id="lines"><use href="#line"/><use href="#line" y="9"/><use href="#line" y="18"/><use href="#line" y="27"/><use href="#line" y="36"/></g>
+</defs>
+<rect width="1200" height="286" rx="20" fill="url(#bg)"/>
+<rect x="744" width="450" height="286" fill="url(#dots)"/>
+<g fill="none" stroke="#5cd7c2" stroke-width="1.6">
+ <use href="#lines" y="-90" opacity=".25"/><use href="#lines" y="-45" opacity=".45"/><use href="#lines" opacity=".75"/><use href="#lines" y="45" opacity=".5"/><use href="#lines" y="90" opacity=".25"/>
+</g>
+<path d="M56 56h58" stroke="#7fe8d4" stroke-width="5"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="133" y="64" font-size="22" letter-spacing="4" fill="#8ee6d9">NEW JERSEY, USA</text>
+<text x="50" y="169" font-size="96" font-weight="700" letter-spacing="-3" fill="#f6faff">Vivek Patel</text>
+<text x="55" y="232" font-size="29" fill="#d1e7f4">IT operations · Cybersecurity · Data analytics</text>
+</g></svg>
