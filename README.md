@@ -4,6 +4,8 @@ I work in **IT support and business operations** in New Jersey. I troubleshoot W
 
 **Rutgers University–New Brunswick** · CompTIA A+ · CompTIA Network+
 
+[Portfolio preview](https://github.com/Vivekp088/Vivekp088/tree/main/projects/vivekp088.github.io) · [Project directory](https://github.com/Vivekp088/Vivekp088/tree/main/projects/) · [Technical skills](https://github.com/Vivekp088/Vivekp088#technical-skills)
+
 ## Selected work
 
 ### [F1 Race Intelligence](https://vivekp088.github.io/f1-race-intelligence/) · Open-source analytics
@@ -14,13 +16,21 @@ I built a browser workspace for exploring races and a local Streamlit dashboard 
 
 [Read the engineering notes](https://github.com/Vivekp088/Vivekp088/blob/main/work/race-data.md) · [Source code](https://github.com/Vivekp088/f1-race-intelligence) · [Automated checks](https://github.com/Vivekp088/f1-race-intelligence/actions/workflows/tests.yml)
 
-### [Security operations lab](https://github.com/Vivekp088/Vivekp088/blob/main/work/security-lab.md) · Detection engineering
+### [SOC detection lab](https://github.com/Vivekp088/Vivekp088/tree/main/projects/soc-detection-lab) · Security monitoring
 
-I built a Wazuh lab with Docker on Windows 11, wrote a detection rule for encoded PowerShell activity and tested it against matching and non-matching examples. The [lab notes](https://github.com/Vivekp088/Vivekp088/blob/main/work/security-lab.md) cover the Sigma version, ATT&CK mapping and what remains to validate on an endpoint.
+A simple rule disagreed with five of eight synthetic examples. I added event context and a separate outcome for incomplete records. [Compare the test results](https://github.com/Vivekp088/Vivekp088/blob/main/projects/soc-detection-lab/results.json) or read about the [private Wazuh lab](https://github.com/Vivekp088/Vivekp088/blob/main/work/security-lab.md).
 
-### [Microsoft 365 troubleshooting](https://github.com/Vivekp088/Vivekp088/blob/main/work/support.md) · IT operations
+### [IT automation toolkit](https://github.com/Vivekp088/Vivekp088/tree/main/projects/it-automation-toolkit) · PowerShell
 
-A user can read email in the browser, but Outlook on their laptop has stopped syncing. This [illustrative support ticket](https://github.com/Vivekp088/Vivekp088/blob/main/work/support.md) walks through how I narrow the scope, test a fix and document the handoff.
+I built read-only storage and service checks with ticket summaries. Nine checks cover edge cases including a low-space warning that disappeared when the value was rounded. [Example output](https://github.com/Vivekp088/Vivekp088/blob/main/projects/it-automation-toolkit/example.txt) · [Illustrative support ticket](https://github.com/Vivekp088/Vivekp088/blob/main/work/support.md)
+
+### [Network infrastructure lab](https://github.com/Vivekp088/Vivekp088/tree/main/projects/network-infrastructure-lab) · CCNA study
+
+I designed four subnets and modeled two configuration failures in Python. The recovery tests check that staff regain access while guests remain isolated. [Topology and address plan](https://github.com/Vivekp088/Vivekp088/tree/main/projects/network-infrastructure-lab)
+
+### [Service desk analytics](https://github.com/Vivekp088/Vivekp088/tree/main/projects/power-bi-service-desk) · Power BI and SQL
+
+I created a Power BI project with 600 synthetic tickets and cross-checked the inputs in SQLite. The analysis shows why including open tickets changes reported compliance from 77.2% to 70.2%. [Inspect the queue totals](https://github.com/Vivekp088/Vivekp088/blob/main/projects/power-bi-service-desk/benchmark.csv)
 
 ## Experience
 
