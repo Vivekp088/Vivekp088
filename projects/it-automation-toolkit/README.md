@@ -43,6 +43,6 @@ For a printing issue, confirm affected users and printers, inspect the queue thr
 
 ## Validation boundary
 
-I ran the examples, tests and local storage check under PowerShell 7.6.9 on Linux. Windows service responses were simulated. The native Windows collection path still needs a Windows host. Review output before placing it in a support ticket. No automatic file export or remote collection is enabled.
+I ran the examples, tests and local storage check under PowerShell 7.6.9 on Linux. The [Windows and Linux CI runs](https://github.com/Vivekp088/Vivekp088/actions/runs/49355788264) also passed. On Windows Server 2025 the workflow checked native volume collection and service enumeration, including a known EventLog state. The deterministic service examples use synthetic responses. A server runner does not cover every desktop policy. Review output before placing it in a support ticket. No automatic file export or remote collection is enabled.
 
 [Illustrative Outlook ticket](https://github.com/Vivekp088/Vivekp088/blob/main/work/support.md) · [Portfolio](https://github.com/Vivekp088)
