@@ -25,6 +25,14 @@ I like problems where the first answer looks right. A disk shows 15% free. A rou
 
 My team and I conducted a contained GoPhish awareness simulation at Rutgers. I also practiced incident triage and reviewed Windows and Linux events alongside network evidence in Wireshark. The case study includes a reporting-rate comparison and a fictional incident handoff.
 
+### Operations and infrastructure
+
+- [Shift desk](https://github.com/Vivekp088/service-desk-operations) · Test an account departure with an open ticket and a laptop still assigned.
+- [Inventory intelligence](https://github.com/Vivekp088/pharma-inventory-intelligence) · Reproduce an order that looks possible until a held lot is excluded.
+- [Infrastructure assurance](https://github.com/Vivekp088/infrastructure-assurance) · Compare restored files, test PowerShell storage thresholds and check a mock AWS network plan.
+
+[Professional profile](https://vivekp088.github.io/profile/) · [Eight browser labs](https://vivekp088.github.io/#labs) · [Engineering journal](https://vivekp088.github.io/journal/)
+
 ### Workflow applications
 
 - [Laboratory sample tracking & validation](https://github.com/Vivekp088/laboratory-sample-validation) · A Python and SQLite register with exception holds, required fields, ordered history and transaction rollback checks.
@@ -63,7 +71,7 @@ As part of a two-person freelance team I have contributed to over 150 client ins
 
 **Rutgers University–New Brunswick** · B.A. in Information Technology and Informatics, 2025 · Minor in Critical Intelligence Studies
 
-**Credentials** · CompTIA A+ · CompTIA Network+ · IBM Cybersecurity Analyst · Google IT Support · Google Cybersecurity Foundations
+**Credentials** · CompTIA A+ · CompTIA Network+ · Google Cybersecurity Certificate · IBM Cybersecurity Analyst training
 
 **Studying** · Cisco CCNA and CompTIA CySA+
 
