@@ -25,10 +25,15 @@ I like problems where the first answer looks right. A disk shows 15% free. A rou
 
 My team and I conducted a contained GoPhish awareness simulation at Rutgers. I also practiced incident triage and reviewed Windows and Linux events alongside network evidence in Wireshark. The case study includes a reporting-rate comparison and a fictional incident handoff.
 
-### Project reconstructions
+### Workflow applications
 
-- [Network monitoring replay](https://github.com/Vivekp088/network-monitoring-replay) · Test when a sustained latency increase should open an incident. [Adjust the threshold](https://vivekp088.github.io/#monitor).
-- [Cookie consent lab](https://github.com/Vivekp088/cookie-consent-lab) · Explore the decision logic behind my WordPress project. [Change a preference](https://vivekp088.github.io/#consent).
+- [Laboratory sample tracking & validation](https://github.com/Vivekp088/laboratory-sample-validation) · A Python and SQLite register with exception holds, required fields, ordered history and transaction rollback checks.
+- [IT support & onboarding simulator](https://github.com/Vivekp088/it-onboarding-simulator) · Six readiness checks determine when a technician can hand off a request. A failed check stays in the history even after resolution.
+
+### Network and web applications
+
+- [Network monitoring replay](https://github.com/Vivekp088/network-monitoring-replay) · Import poller exports into SQLite and review device availability and latency incidents in Flask. [Adjust the threshold](https://vivekp088.github.io/#monitor).
+- [Cookie consent lab](https://github.com/Vivekp088/cookie-consent-lab) · Install the WordPress plugin to manage a cookie inventory and change optional preferences. [Change a preference](https://vivekp088.github.io/#consent).
 
 ### Interactive tools
 
@@ -54,10 +59,12 @@ I use Teams, SharePoint, Odoo and Zoho. I have foundational experience with Linu
 
 ## Background
 
-I worked on fulfillment quality at Amazon and built Python and Streamlit data views during a Rutgers MBS externship with Infragistics. I also maintain a private community publication with responsive layouts, PDF generation and staged deployments using Astro and Cloudflare Workers.
+As part of a two-person freelance team I have contributed to over 150 client installations, from requirements through network setup, readiness checks and customer handoff. I worked on fulfillment quality at Amazon and built Python and Streamlit data views during a Rutgers MBS externship with Infragistics. I also maintain a private community publication with responsive layouts, PDF generation and staged deployments using Astro and Cloudflare Workers.
 
 **Rutgers University–New Brunswick** · B.A. in Information Technology and Informatics, 2025 · Minor in Critical Intelligence Studies
 
 **Credentials** · CompTIA A+ · CompTIA Network+ · IBM Cybersecurity Analyst · Google IT Support · Google Cybersecurity Foundations
 
 **Studying** · Cisco CCNA and CompTIA CySA+
+
+[Contact me](https://vivekp088.github.io/#contact) · English, Gujarati and Hindi
