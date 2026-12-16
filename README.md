@@ -1,16 +1,20 @@
 ![Vivek Patel • IT operations, network design and automation](assets/profile-banner.svg?v=41b2c76)
 
-[**Portfolio**](https://vivekp088.github.io/) · [LinkedIn](https://www.linkedin.com/in/vivekp08/) · [Interactive network lab](https://vivekp088.github.io/#lab) · [Projects](#selected-work) · [Skills](#technical-skills) · [Background](#background)
+[**Portfolio**](https://vivekp088.github.io/) · [LinkedIn](https://www.linkedin.com/in/vivekp08/) · [Explore eight projects](https://vivekp088.github.io/apps/) · [Projects](#selected-work) · [Skills](#technical-skills) · [Background](#background)
 
 I work in **IT support and business operations**. I help people regain access, resolve Windows and Microsoft 365 issues, and document the fix for the next person on shift.
 
-I like problems where the first answer looks right. A disk shows 15% free. A route matches. A lap is the fastest on record. What would make each of those answers misleading?
+I build browser labs around decisions I’ve had to make or wanted to understand. Can I release this lot? Which alert deserves a closer look? Did the fastest lap actually reflect the driver’s pace?
+
+[Investigate a sign-in](https://vivekp088.github.io/work/soc/case.html) · [Resolve a support ticket](https://vivekp088.github.io/work/tools/inbox.html) · [Trace a packet](https://vivekp088.github.io/work/network/path.html) · [Audit service targets](https://vivekp088.github.io/work/bi/review.html)
 
 ## Selected work
 
 ### [F1 Race Intelligence](https://vivekp088.github.io/f1-race-intelligence/)
 
-**What can you learn from a 0.895-second finish?** Compare Norris and Verstappen in a browser, or use the local Streamlit dashboard for deeper analysis. In one test, the fastest lap happened under a yellow flag. I separated raw timing from representative pace and showed how many laps survived the filter.
+Start with the [season globe](https://vivekp088.github.io/f1-race-intelligence/#atlas). Pick Austin, enlarge the circuit and explore the approximate sector and corner guides. Then [replay a historical lap](https://vivekp088.github.io/f1-race-intelligence/replay.html) to compare two drivers’ speed, throttle and braking on the same clock.
+
+I used Canvas, SVG and Web Workers for the replay, and D3 for the globe. Race data coverage varies by session. The globe follows published session end times and falls back to an estimate when timing data is unavailable.
 
 [Open Melbourne’s final lap](https://vivekp088.github.io/f1-race-intelligence/app/?race=2025%7CAustralia&drivers=NOR%2CVER&lap=57&open=1#moment-heading) · [Engineering notes](https://github.com/Vivekp088/Vivekp088/blob/main/work/race-data.md) · [Source](https://github.com/Vivekp088/f1-race-intelligence)
 
@@ -23,25 +27,25 @@ I like problems where the first answer looks right. A disk shows 15% free. A rou
 
 ### [Rutgers University · Cybersecurity coursework](https://github.com/Vivekp088/Vivekp088/blob/main/work/rutgers.md)
 
-My team and I conducted a contained GoPhish awareness simulation at Rutgers. I also practiced incident triage and reviewed Windows and Linux events alongside network evidence in Wireshark. The case study includes a reporting-rate comparison and a fictional incident handoff.
+My team and I conducted a contained GoPhish awareness simulation at Rutgers. I also practiced incident triage and reviewed Windows and Linux events alongside network evidence in Wireshark. In the [interactive case study](https://vivekp088.github.io/work/rutgers/), review a fictional message, compare reporting rates and decide what to include in an incident handoff.
 
 ### Operations and infrastructure
 
-- [Shift desk](https://github.com/Vivekp088/service-desk-operations) · Test an account departure with an open ticket and a laptop still assigned.
-- [Inventory intelligence](https://github.com/Vivekp088/pharma-inventory-intelligence) · Reproduce an order that looks possible until a held lot is excluded.
-- [Infrastructure assurance](https://github.com/Vivekp088/infrastructure-assurance) · Compare restored files, test PowerShell storage thresholds and check a mock AWS network plan.
+| Open the application | Try this task | Code |
+| --- | --- | --- |
+| [Lot Ledger](https://vivekp088.github.io/apps/inventory/) | Assign a Code 128 barcode, scan a lot and check how expiry and holds affect the order. | [Warehouse ERP](https://github.com/Vivekp088/pharma-inventory-intelligence) |
+| [Laboratory Validation](https://vivekp088.github.io/apps/samples/) | Correct a sample record and follow its audit history. | [Python and SQLite](https://github.com/Vivekp088/laboratory-sample-validation) |
+| [Shift Desk](https://vivekp088.github.io/apps/desk/) | Move tickets through the operations board and review the handoff. | [Service desk](https://github.com/Vivekp088/service-desk-operations) |
+| [IT Onboarding](https://vivekp088.github.io/apps/onboarding/) | Work through an employee setup and resolve a failed readiness check. | [Setup simulator](https://github.com/Vivekp088/it-onboarding-simulator) |
+| [Latency Watch](https://vivekp088.github.io/apps/monitor/) | Replay a latency incident and draft a support ticket. | [Network monitoring](https://github.com/Vivekp088/network-monitoring-replay) |
+| [Consent Studio](https://vivekp088.github.io/apps/consent/) | Change a visitor’s consent and inspect which simulated requests are allowed. | [Privacy lab](https://github.com/Vivekp088/cookie-consent-lab) |
+| [Infrastructure Assurance](https://vivekp088.github.io/apps/assurance/) | Compare restored files against a baseline and investigate changed hashes. | [Recovery checks](https://github.com/Vivekp088/infrastructure-assurance) |
 
-[Professional profile](https://vivekp088.github.io/profile/) · [Eight browser labs](https://vivekp088.github.io/#labs) · [Engineering journal](https://vivekp088.github.io/journal/)
+### Inside the portfolio
 
-### Workflow applications
+I built a [pixel-art terminal](https://vivekp088.github.io/#guide) with two new scenes. Type `scene f1` for a sunset race or `summit` for the observatory. Run `lights` to test your start reaction, `atlas` to visit the circuits, or `launch inventory` to jump straight to the warehouse.
 
-- [Laboratory sample tracking & validation](https://github.com/Vivekp088/laboratory-sample-validation) · A Python and SQLite register with exception holds, required fields, ordered history and transaction rollback checks.
-- [IT support & onboarding simulator](https://github.com/Vivekp088/it-onboarding-simulator) · Six readiness checks determine when a technician can hand off a request. A failed check stays in the history even after resolution.
-
-### Network and web applications
-
-- [Network monitoring replay](https://github.com/Vivekp088/network-monitoring-replay) · Import poller exports into SQLite and review device availability and latency incidents in Flask. [Adjust the threshold](https://vivekp088.github.io/#monitor).
-- [Cookie consent lab](https://github.com/Vivekp088/cookie-consent-lab) · Install the WordPress plugin to manage a cookie inventory and change optional preferences. [Change a preference](https://vivekp088.github.io/#consent).
+[Professional profile](https://vivekp088.github.io/profile/) · [Practice labs](https://vivekp088.github.io/#labs) · [Engineering journal](https://vivekp088.github.io/journal/)
 
 ### Interactive tools
 
