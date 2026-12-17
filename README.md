@@ -1,6 +1,6 @@
 ![Vivek Patel • IT operations, network design and automation](assets/profile-banner.svg?v=41b2c76)
 
-[**Portfolio**](https://vivekp088.github.io/) · [LinkedIn](https://www.linkedin.com/in/vivekp08/) · [Explore eight projects](https://vivekp088.github.io/apps/) · [Projects](#selected-work) · [Skills](#technical-skills) · [Background](#background)
+[**Portfolio**](https://vivekp088.github.io/) · [LinkedIn](https://www.linkedin.com/in/vivekp08/) · [Project directory](https://vivekp088.github.io/apps/) · [Projects](#selected-work) · [Skills](#technical-skills) · [Background](#background)
 
 I work in **IT support and business operations**. I help people regain access, resolve Windows and Microsoft 365 issues, and document the fix for the next person on shift.
 
@@ -12,11 +12,19 @@ I build browser labs around decisions I’ve had to make or wanted to understand
 
 ### [F1 Race Intelligence](https://vivekp088.github.io/f1-race-intelligence/)
 
-Start with the [season globe](https://vivekp088.github.io/f1-race-intelligence/#atlas). Pick Austin, enlarge the circuit and explore the approximate sector and corner guides. Then [replay a historical lap](https://vivekp088.github.io/f1-race-intelligence/replay.html) to compare two drivers’ speed, throttle and braking on the same clock.
+[Pick a driver](https://vivekp088.github.io/f1-race-intelligence/studio.html), follow a pit battle, then try the call yourself. I wanted to see where a race changed and how much of the story the timing could actually tell me.
 
-I used Canvas, SVG and Web Workers for the replay, and D3 for the globe. Race data coverage varies by session. The globe follows published session end times and falls back to an estimate when timing data is unavailable.
+I built a shared race clock for 93 archived Grands Prix. Where the data gives me only sector times, I model the movement between them. The [lap heatmap](https://vivekp088.github.io/f1-race-intelligence/studio.html?view=heat) takes you back to the crossing so you can check it yourself.
+
+[Fly over Austin](https://vivekp088.github.io/f1-race-intelligence/studio.html?view=map&venue=18) · [Change a pit call](https://vivekp088.github.io/f1-race-intelligence/studio.html?view=strategy) · [Follow five ghosts](https://vivekp088.github.io/f1-race-intelligence/replay.html?mode=ghost) · [Read the model notes](https://github.com/Vivekp088/f1-race-intelligence/wiki/Race-Studio)
 
 [Open Melbourne’s final lap](https://vivekp088.github.io/f1-race-intelligence/app/?race=2025%7CAustralia&drivers=NOR%2CVER&lap=57&open=1#moment-heading) · [Engineering notes](https://github.com/Vivekp088/Vivekp088/blob/main/work/race-data.md) · [Source](https://github.com/Vivekp088/f1-race-intelligence)
+
+### [On shift · Juniper Distribution](https://vivekp088.github.io/shift/)
+
+A warehouse scanner drops out just as a new operator starts. What do you check first, and what would you leave for the next person? I built eight fictional cases around support, security, quality and inventory decisions. Each one ends with a handoff you can keep.
+
+### Checks that changed my approach
 
 | Project | What went wrong | How to check the fix |
 | --- | --- | --- |
@@ -43,7 +51,9 @@ My team and I conducted a contained GoPhish awareness simulation at Rutgers. I a
 
 ### Inside the portfolio
 
-I built a [pixel-art terminal](https://vivekp088.github.io/#guide) with two new scenes. Type `scene f1` for a sunset race or `summit` for the observatory. Run `lights` to test your start reaction, `atlas` to visit the circuits, or `launch inventory` to jump straight to the warehouse.
+[Open my terminal](https://vivekp088.github.io/#guide) and type `tour` to choose a path. Try `race next` before a race weekend or `summit` for a quiet sky.
+
+[IT support](https://vivekp088.github.io/profile/?role=it-support) · [Security](https://vivekp088.github.io/profile/?role=security) · [Networking](https://vivekp088.github.io/profile/?role=networking) · [Analytics](https://vivekp088.github.io/profile/?role=analytics)
 
 [Professional profile](https://vivekp088.github.io/profile/) · [Practice labs](https://vivekp088.github.io/#labs) · [Engineering journal](https://vivekp088.github.io/journal/)
 
@@ -59,6 +69,10 @@ I built a [pixel-art terminal](https://vivekp088.github.io/#guide) with two new 
 | Endpoint support | Troubleshoot Windows, Outlook, Microsoft 365 and access issues. [Read an illustrative ticket](https://github.com/Vivekp088/Vivekp088/blob/main/work/support.md). |
 | Security monitoring | Document Wazuh and Sigma rule behavior in a [private lab summary](https://github.com/Vivekp088/Vivekp088/blob/main/work/security-lab.md). Test classification logic separately in Python. |
 | Networking | Troubleshoot DNS, DHCP and VPN connectivity. Model IPv4 subnetting, VLANs and routing decisions in a lab. |
+| Application development | I built the SOC evidence view with React and TypeScript, the support inbox with Vue, and the consent inspector with Web Components. |
+| Data exploration | I use DuckDB-WASM for browser queries and AG Grid for reviewing sample records. |
+| Interactive graphics | I use D3 for geographic projections, Three.js and WebGL for circuit views, and Canvas and SVG for timing and replay. |
+| Browser engineering | I use Web Workers for telemetry, service workers for offline access and Playwright for keyboard, touch layout and handoff checks. |
 | Interface design | Design responsive navigation, keyboard controls and interactive data views with HTML, CSS, JavaScript and Streamlit. [Explore the portfolio source](https://github.com/Vivekp088/vivekp088.github.io). |
 | Data and delivery | Prepare and compare data with Python, SQL, Power Query, DAX and Excel. Use Git, Docker and GitHub Actions for repeatable builds and tests. |
 

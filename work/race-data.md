@@ -4,6 +4,12 @@
 
 The [Melbourne finish](https://vivekp088.github.io/f1-race-intelligence/app/?race=2025%7CAustralia&drivers=NOR%2CVER&lap=57&open=1#moment-heading) gives visitors a starting point. The harder engineering question is how to compare pace when the available laps were driven under different conditions.
 
+## From a lap to a whole race
+
+I started by aligning lap starts. That works for comparing two braking points, but it hides the time a driver lost in the pits. For [Race Studio](https://vivekp088.github.io/f1-race-intelligence/studio.html), I kept a shared clock and recorded crossing times. When timing drops out, the marker disappears until there’s another lap I can place.
+
+The [archive tests](https://github.com/Vivekp088/f1-race-intelligence/blob/main/tests/season_archive.js) check each race against its winner, weather and timing records. For a visual check, I select a pit lap in the heatmap and follow the same driver across the line.
+
 ## A repeatable example
 
 I use a synthetic four-lap session in the [race insights tests](https://github.com/Vivekp088/f1-race-intelligence/blob/main/tests/test_race_insights.py). These are deliberately constructed test values, separate from the Melbourne results.
