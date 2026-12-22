@@ -1,29 +1,10 @@
-name: Contribution animation
+name: Contribution graphics compatibility
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '43 6 * * *'
 permissions:
-  contents: write
-concurrency:
-  group: profile-snake
-  cancel-in-progress: false
+  contents: read
 jobs:
-  generate:
-    if: github.ref == 'refs/heads/main'
+  guidance:
     runs-on: ubuntu-latest
     steps:
-      - uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: Vivekp088
-          outputs: |
-            dist/contributions.svg
-            dist/contributions-dark.svg?palette=github-dark
-        env:
-          GITHUB_TOKEN: ${{ github.token }}
-      - uses: crazy-max/ghaction-github-pages@v4
-        with:
-          target_branch: profile-graphics
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ github.token }}
+      - run: echo 'Use the Publish profile graphics workflow to generate both metrics and contribution graphics.'
