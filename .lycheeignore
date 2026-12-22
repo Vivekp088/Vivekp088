@@ -1,0 +1,2 @@
+# LinkedIn returns HTTP 999 to automated link checks; verify this profile manually.
+^https://www\.linkedin\.com/in/vivekp08/?$
