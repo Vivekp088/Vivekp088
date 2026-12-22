@@ -1,0 +1,27 @@
+name: Profile validation
+on:
+  pull_request:
+  push:
+    branches: [main, feat/recruiter-profile-polish]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate local links and SVG assets
+        run: |
+          python - <<'PY'
+          import pathlib, re, xml.etree.ElementTree as ET
+          root = pathlib.Path('.')
+          readme = (root / 'README.md').read_text()
+          for link in re.findall(r'\]\(([^)]+)\)', readme):
+              if not link.startswith(('https://', 'http://', '#', 'mailto:')):
+                  assert (root / link.split('#')[0].split('?')[0]).is_file(), link
+          for svg in (root / 'assets').glob('*.svg'):
+              ET.parse(svg)
+          assert readme.count('<!-- profile-graphics:begin -->') == 1
+          assert readme.count('<!-- profile-graphics:end -->') == 1
+          print('Local links, SVG XML and graphics markers passed')
+          PY
