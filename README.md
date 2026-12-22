@@ -54,6 +54,16 @@ Hi, I'm Vivek — a Rutgers IT graduate with hands-on experience in IT support a
 [Contribution history](https://github.com/Vivekp088#contribution-activity) · [Recently updated repositories](https://github.com/Vivekp088?tab=repositories&sort=updated)
 
 <!-- profile-graphics:begin -->
+
+![Public engineering activity and contribution calendar](assets/generated/engineering-metrics.svg)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/generated/contributions-dark.svg">
+  <img alt="Animated GitHub contribution history" src="assets/generated/contributions.svg">
+</picture>
+
+Language statistics reflect repository composition, not proficiency.
+
 <!-- profile-graphics:end -->
 
 <details>
