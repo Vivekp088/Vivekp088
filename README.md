@@ -1,4 +1,4 @@
-![Vivek Patel — IT operations, network design and automation](assets/profile-banner.svg?v=41b2c76)
+![Vivek Patel — IT operations, network design and automation](assets/profile-banner.svg)
 
 # Hi, I'm Vivek 👋
 
@@ -43,7 +43,11 @@ I prefer reproducible examples, explicit assumptions and tests that expose failu
 
 ## Engineering activity
 
-<!-- Dynamic metrics are added after successful workflow validation. -->
+Public GitHub activity, repository languages and contribution patterns are summarized by the automated [engineering metrics workflow](https://github.com/Vivekp088/Vivekp088/actions).
+
+[Engineering metrics graphic](https://github.com/Vivekp088/Vivekp088/blob/main/assets/engineering-metrics.svg) · [Contribution animation](https://github.com/Vivekp088/Vivekp088/tree/profile-graphics)
+
+Language statistics describe repository composition, not proficiency or hours worked.
 
 [View contribution activity](https://github.com/Vivekp088) · [Recent repositories](https://github.com/Vivekp088?tab=repositories&sort=updated)
 
