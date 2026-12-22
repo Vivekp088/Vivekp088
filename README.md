@@ -1,13 +1,16 @@
 ![Vivek Patel — Build. Secure. Automate. Analyze.](assets/profile-banner.svg)
 
-Hi, I'm Vivek. I build practical tools for IT operations, cybersecurity, infrastructure and data analysis, with an emphasis on reproducible tests and clear technical documentation.
+Hi, I'm Vivek — a Rutgers IT graduate with hands-on experience in IT support and business operations. I build practical security, infrastructure and automation tools, with reproducible tests and clear technical documentation.
+
+**CompTIA A+ · Network+ | IT Operations · Cybersecurity · Infrastructure | New Jersey**
 
 [**Portfolio**](https://vivekp088.github.io/) · [**LinkedIn**](https://www.linkedin.com/in/vivekp08/) · [Engineering journal](https://vivekp088.github.io/journal/) · [Contact](https://vivekp088.github.io/#contact)
 
 ## Selected engineering projects
 
-**[F1 Race Intelligence](https://github.com/Vivekp088/f1-race-intelligence)** — Telemetry processing, historical race analysis and interactive visualization.  
-[Live application](https://vivekp088.github.io/f1-race-intelligence/) · [Engineering notes](work/race-data.md)
+[Security & infrastructure](#security--infrastructure) · [Software & data](#software--data)
+
+### Security & infrastructure
 
 **[SOC Detection Lab](https://github.com/Vivekp088/soc-detection-lab)** — Detection engineering, synthetic security events, Wazuh and Sigma.  
 [Detection results](https://github.com/Vivekp088/soc-detection-lab/blob/main/results.json) · [Guided investigation](https://vivekp088.github.io/work/soc/case.html)
@@ -17,6 +20,11 @@ Hi, I'm Vivek. I build practical tools for IT operations, cybersecurity, infrast
 
 **[Network Infrastructure Lab](https://github.com/Vivekp088/network-infrastructure-lab)** — VLAN isolation, routing decisions and recovery scenarios.  
 [Test suite](https://github.com/Vivekp088/network-infrastructure-lab/blob/main/test_lab.py)
+
+### Software & data
+
+**[F1 Race Intelligence](https://github.com/Vivekp088/f1-race-intelligence)** — Telemetry processing, historical race analysis and interactive visualization.  
+[Live application](https://vivekp088.github.io/f1-race-intelligence/) · [Engineering notes](work/race-data.md)
 
 **[Power BI Service Desk](https://github.com/Vivekp088/power-bi-service-desk)** — SQL reconciliation, service-level reporting and synthetic ticket analytics.  
 [Benchmark data](https://github.com/Vivekp088/power-bi-service-desk/blob/main/benchmark.csv)

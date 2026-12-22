@@ -1,24 +1,26 @@
-name: Profile engineering metrics
+name: Publish profile graphics
 on:
   workflow_dispatch:
   schedule:
     - cron: '23 6 * * *'
 permissions:
-  contents: write
+  contents: read
 concurrency:
-  group: profile-metrics
+  group: profile-graphics
   cancel-in-progress: false
 jobs:
-  metrics:
+  generate:
     runs-on: ubuntu-latest
-    if: github.ref == 'refs/heads/main'
+    permissions:
+      contents: write
     steps:
+      - uses: actions/checkout@v4
       - uses: lowlighter/metrics@v3.34
         with:
           token: ${{ secrets.METRICS_TOKEN || github.token }}
-          committer_token: ${{ github.token }}
           user: Vivekp088
-          filename: assets/engineering-metrics.svg
+          filename: engineering-metrics.svg
+          output_action: none
           base: header, activity, repositories
           config_timezone: America/New_York
           plugin_isocalendar: yes
@@ -31,4 +33,38 @@ jobs:
           plugin_habits_facts: no
           plugin_habits_charts: yes
           plugin_habits_trim: yes
-          plugin_followup: yes
+      - uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: Vivekp088
+          outputs: |
+            dist/contributions.svg
+            dist/contributions-dark.svg?palette=github-dark
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Collect and validate graphics
+        run: |
+          cp /metrics_renders/engineering-metrics.svg dist/
+          python - <<'PY'
+          import pathlib, xml.etree.ElementTree as ET
+          for name in ('engineering-metrics.svg', 'contributions.svg', 'contributions-dark.svg'):
+              p = pathlib.Path('dist') / name
+              assert p.stat().st_size > 100
+              assert ET.parse(p).getroot().tag.endswith('}svg')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: profile-graphics
+          path: dist/
+      - name: Publish verified graphics
+        if: github.ref == 'refs/heads/main'
+        run: |
+          mkdir -p assets/generated
+          cp dist/*.svg assets/generated/
+          python scripts/embed_graphics.py
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/generated README.md
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(profile): refresh public engineering graphics"
+            git push
+          fi
