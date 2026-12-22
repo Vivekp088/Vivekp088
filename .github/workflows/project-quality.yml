@@ -1,0 +1,70 @@
+name: Project quality checks
+on:
+  pull_request:
+  workflow_dispatch:
+  schedule:
+    - cron: '15 9 * * 1'
+permissions:
+  contents: read
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        repository: [network-infrastructure-lab, soc-detection-lab, power-bi-service-desk, it-automation-toolkit, f1-race-intelligence]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: Vivekp088/${{ matrix.repository }}
+          persist-credentials: false
+          fetch-depth: 0
+      - name: Check documentation and record recent changes
+        run: |
+          test -s README.md
+          git log -10 --format='%h %cs %s' > engineering-changelog.txt
+      - name: Audit Python dependencies
+        run: |
+          if [ -f requirements.txt ]; then
+            python -m pip install pip-audit
+            pip-audit -r requirements.txt
+          else
+            echo 'No root requirements.txt; Python dependency audit not applicable'
+          fi
+      - name: Audit JavaScript dependencies
+        if: always()
+        run: |
+          if [ -f package-lock.json ]; then npm audit --package-lock-only --audit-level=high; else echo 'No root npm lockfile'; fi
+      - name: Network regression and runtime measurement
+        if: matrix.repository == 'network-infrastructure-lab'
+        run: |
+          if [ -f requirements.txt ]; then python -m pip install -r requirements.txt; fi
+          python -m pip install pytest
+          /usr/bin/time -p python -m pytest test_lab.py --junitxml=regression.xml 2> benchmark.txt
+      - name: Endpoint regression
+        if: matrix.repository == 'it-automation-toolkit'
+        shell: pwsh
+        run: ./Test-Support.ps1
+      - name: Validate structured sample data
+        if: always()
+        run: |
+          python - <<'PY'
+          import json, pathlib
+          count = 0
+          for p in pathlib.Path('.').rglob('*.jsonl'):
+              if '.git' in p.parts: continue
+              with p.open(encoding='utf-8') as f:
+                  for line in f:
+                      if line.strip(): json.loads(line); count += 1
+          print(f'Validated {count} JSONL records')
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: quality-${{ matrix.repository }}
+          path: |
+            engineering-changelog.txt
+            regression.xml
+            benchmark.txt
+          retention-days: 30
