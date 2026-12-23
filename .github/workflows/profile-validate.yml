@@ -25,3 +25,6 @@ jobs:
           assert readme.count('<!-- profile-graphics:end -->') == 1
           print('Local links, SVG XML and graphics markers passed')
           PY
+
+      - name: Validate brand and catalog
+        run: python scripts/validate_brand.py

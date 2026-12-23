@@ -1,55 +1,53 @@
-![Vivek Patel — Build. Secure. Automate. Analyze.](assets/profile-banner.svg)
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/brand/header-dark.svg"><img src="assets/brand/header-light.svg" alt="Vivek Patel | Engineering and IT Operations" width="760"></picture>
 
-Hi, I'm Vivek — a Rutgers IT graduate with hands-on experience in IT support and business operations. I build practical security, infrastructure and automation tools, with reproducible tests and clear technical documentation.
+I'm Vivek, a Rutgers University IT graduate based in New Jersey. My experience spans technical support, identity and access provisioning, business operations and process improvement. I build hands-on labs that turn those operational challenges into reproducible investigations, tested automation and clear technical documentation.
 
-**CompTIA A+ · Network+ | IT Operations · Cybersecurity · Infrastructure | New Jersey**
+I'm interested in IT operations, systems administration, infrastructure and cybersecurity opportunities.
 
 [**Portfolio**](https://vivekp088.github.io/) · [**LinkedIn**](https://www.linkedin.com/in/vivekp08/) · [Engineering journal](https://vivekp088.github.io/journal/) · [Contact](https://vivekp088.github.io/#contact)
 
-## Selected engineering projects
+## Engineering domains
 
-[Security & infrastructure](#security--infrastructure) · [Software & data](#software--data)
+<a href="docs/project-catalog.md#cybersecurity"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/brand/domain-cybersecurity-dark.svg"><img src="assets/brand/domain-cybersecurity-light.svg" alt="Cybersecurity: Detection • incident triage" width="360"></picture></a>
+<a href="docs/project-catalog.md#it-operations"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/brand/domain-it-operations-dark.svg"><img src="assets/brand/domain-it-operations-light.svg" alt="IT Operations: Endpoint • service desk" width="360"></picture></a>
+<a href="docs/project-catalog.md#infrastructure"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/brand/domain-infrastructure-dark.svg"><img src="assets/brand/domain-infrastructure-light.svg" alt="Infrastructure: Network • reliability" width="360"></picture></a>
+<a href="docs/project-catalog.md#data-software"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/brand/domain-data-software-dark.svg"><img src="assets/brand/domain-data-software-light.svg" alt="Data &amp; Software: Analytics • engineering" width="360"></picture></a>
 
-### Security & infrastructure
+## Featured work
 
-**[SOC Detection Lab](https://github.com/Vivekp088/soc-detection-lab)** — Detection engineering, synthetic security events, Wazuh and Sigma.  
-[Detection results](https://github.com/Vivekp088/soc-detection-lab/blob/main/results.json) · [Guided investigation](https://vivekp088.github.io/work/soc/case.html)
+<a href="https://github.com/Vivekp088/soc-detection-lab"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/brand/project-soc-detection-lab-dark.svg"><img src="assets/brand/project-soc-detection-lab-light.svg" alt="SOC Detection Lab: Wazuh · Sigma · Python. Investigate alerts and test rules" width="360"></picture></a>
+<a href="https://github.com/Vivekp088/it-automation-toolkit"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/brand/project-it-automation-toolkit-dark.svg"><img src="assets/brand/project-it-automation-toolkit-light.svg" alt="IT Automation Toolkit: PowerShell · Python. Diagnose endpoints and automate triage" width="360"></picture></a>
+<a href="https://github.com/Vivekp088/network-infrastructure-lab"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/brand/project-network-infrastructure-lab-dark.svg"><img src="assets/brand/project-network-infrastructure-lab-light.svg" alt="Network Infrastructure: VLANs · DNS · DHCP. Trace network faults and recovery" width="360"></picture></a>
+<a href="https://github.com/Vivekp088/f1-race-intelligence"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/brand/project-f1-race-intelligence-dark.svg"><img src="assets/brand/project-f1-race-intelligence-light.svg" alt="F1 Race Intelligence: Python · FastF1 · Astro. Explore timing and race telemetry" width="360"></picture></a>
+<a href="https://github.com/Vivekp088/power-bi-service-desk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/brand/project-power-bi-service-desk-dark.svg"><img src="assets/brand/project-power-bi-service-desk-light.svg" alt="Service Desk Data Lab: SQL · Power BI · Python. Reconcile service-level metrics" width="360"></picture></a>
+<a href="work/rutgers.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/brand/project-rutgers-security-dark.svg"><img src="assets/brand/project-rutgers-security-light.svg" alt="Rutgers Cybersecurity: Coursework · Simulation. Phishing awareness and incident triage" width="360"></picture></a>
 
-**[IT Automation Toolkit](https://github.com/Vivekp088/it-automation-toolkit)** — PowerShell endpoint diagnostics and reproducible boundary tests.  
-[Test suite](https://github.com/Vivekp088/it-automation-toolkit/blob/main/Test-Support.ps1)
+**Try the labs:** [Guided SOC investigation](https://vivekp088.github.io/work/soc/case.html) · [F1 live application](https://vivekp088.github.io/f1-race-intelligence/) · [Rutgers case study](https://vivekp088.github.io/work/rutgers/).
 
-**[Network Infrastructure Lab](https://github.com/Vivekp088/network-infrastructure-lab)** — VLAN isolation, routing decisions and recovery scenarios.  
-[Test suite](https://github.com/Vivekp088/network-infrastructure-lab/blob/main/test_lab.py)
+**Explore the evidence:** [SOC detection results](https://github.com/Vivekp088/soc-detection-lab/blob/main/results.json) · [Endpoint tests](https://github.com/Vivekp088/it-automation-toolkit/blob/main/Test-Support.ps1) · [Network tests](https://github.com/Vivekp088/network-infrastructure-lab/blob/main/test_lab.py) · [Race engineering notes](work/race-data.md) · [Service desk benchmark](https://github.com/Vivekp088/power-bi-service-desk/blob/main/benchmark.csv).
 
-### Software & data
-
-**[F1 Race Intelligence](https://github.com/Vivekp088/f1-race-intelligence)** — Telemetry processing, historical race analysis and interactive visualization.  
-[Live application](https://vivekp088.github.io/f1-race-intelligence/) · [Engineering notes](work/race-data.md)
-
-**[Power BI Service Desk](https://github.com/Vivekp088/power-bi-service-desk)** — SQL reconciliation, service-level reporting and synthetic ticket analytics.  
-[Benchmark data](https://github.com/Vivekp088/power-bi-service-desk/blob/main/benchmark.csv)
-
-**[Rutgers cybersecurity coursework](work/rutgers.md)** — Contained phishing awareness simulation and incident triage.  
-[Interactive case study](https://vivekp088.github.io/work/rutgers/)
+[Full project catalog](docs/project-catalog.md) · [Engineering evidence](docs/evidence.md) · [Public repository inventory](docs/repository-inventory.md)
 
 ## Engineering in practice
 
-| Challenge | Response |
-| --- | --- |
-| Detection rule misclassified five of eight synthetic events | Added context and an explicit missing-evidence outcome. |
-| Removing a local route left a matching default route | Tested guest isolation and recovery. |
-| Rounding 14.999% to 15% hid a storage warning | Added diagnostic boundary checks. |
-| Open tickets distorted SLA compliance | Reconciled the metric across 600 synthetic tickets. |
+- **Detection:** Added context and an explicit missing-evidence outcome when a rule misclassified synthetic events.
+- **Networking:** Verified guest isolation when removing a local route left a matching default route.
+- **Automation:** Tested the storage-warning threshold after rounding concealed an edge case.
+- **Data:** Reconciled SLA calculations across 600 synthetic tickets when open tickets distorted reporting.
 
 ## Technical toolkit
-
-![Development tools: Python, PowerShell, JavaScript, TypeScript, React, Vue, Git, GitHub Actions, Docker and Linux](https://skillicons.dev/icons?i=python,powershell,js,ts,react,vue,git,githubactions,docker,linux&perline=5)
 
 **Security & infrastructure:** Wazuh, Sigma, Wireshark, Windows, Linux, DNS, DHCP, VLANs  
 **Automation & development:** Python, PowerShell, JavaScript, TypeScript, React, Vue, Astro  
 **Data & validation:** SQL, SQLite, DuckDB, Power BI, DAX, Playwright, Docker, GitHub Actions
 
-## Development activity
+## Credentials & education
+
+**CompTIA:** A+ · Network+  
+**Additional training:** Google Cybersecurity · Google IT Support · IBM Cybersecurity Analyst  
+**Rutgers University–New Brunswick:** B.A. Information Technology and Informatics · Minor in Critical Intelligence Studies
+
+## Engineering activity
 
 [Contribution history](https://github.com/Vivekp088#contribution-activity) · [Recently updated repositories](https://github.com/Vivekp088?tab=repositories&sort=updated)
 
@@ -67,7 +65,7 @@ Language statistics reflect repository composition, not proficiency.
 <!-- profile-graphics:end -->
 
 <details>
-<summary>Explore more projects</summary>
+<summary>Explore additional labs</summary>
 
 - [Warehouse ERP](https://github.com/Vivekp088/pharma-inventory-intelligence)
 - [Laboratory sample validation](https://github.com/Vivekp088/laboratory-sample-validation)
@@ -79,13 +77,3 @@ Language statistics reflect repository composition, not proficiency.
 - [Portfolio source](https://github.com/Vivekp088/vivekp088.github.io)
 
 </details>
-
-## Background
-
-Rutgers University–New Brunswick · B.A. Information Technology and Informatics · Minor in Critical Intelligence Studies
-
-CompTIA A+ · CompTIA Network+ · Google Cybersecurity Certificate · IBM Cybersecurity Analyst training
-
-Open to opportunities in IT operations, cybersecurity, infrastructure and technical support.
-
-Thanks for visiting — feel free to explore the code, try a lab or share feedback.

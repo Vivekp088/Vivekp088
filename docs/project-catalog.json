@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "observed_date": "2026-12-22",
+  "scope": "Active public engineering project repositories; excludes portfolio, profile and archived repositories.",
+  "projects": [
+    {
+      "name": "cookie-consent-lab",
+      "domain": "cybersecurity",
+      "url": "https://github.com/Vivekp088/cookie-consent-lab",
+      "description": "A browser-based consent and cookie classification demo inspired by my WordPress project. Includes automated policy tests.",
+      "default_branch": "main",
+      "license": null,
+      "primary_language": "JavaScript"
+    },
+    {
+      "name": "f1-race-intelligence",
+      "domain": "data-software",
+      "url": "https://github.com/Vivekp088/f1-race-intelligence",
+      "description": "An open-source Formula 1 intelligence dashboard for race replay, driver telemetry, timing, team radio, tyre strategy, and season calendars. Built with Python, Streamlit, FastF1, and OpenF1.",
+      "default_branch": "main",
+      "license": "MIT",
+      "primary_language": "JavaScript"
+    },
+    {
+      "name": "infrastructure-assurance",
+      "domain": "infrastructure",
+      "url": "https://github.com/Vivekp088/infrastructure-assurance",
+      "description": "Endpoint health reporting, backup integrity checks and a Terraform network lab with offline tests.",
+      "default_branch": "main",
+      "license": null,
+      "primary_language": "JavaScript"
+    },
+    {
+      "name": "it-automation-toolkit",
+      "domain": "it-operations",
+      "url": "https://github.com/Vivekp088/it-automation-toolkit",
+      "description": "PowerShell tools for service desk triage with repeatable tests on Windows and Linux.",
+      "default_branch": "main",
+      "license": null,
+      "primary_language": "HTML"
+    },
+    {
+      "name": "it-onboarding-simulator",
+      "domain": "it-operations",
+      "url": "https://github.com/Vivekp088/it-onboarding-simulator",
+      "description": "Local Python and SQLite onboarding simulator with six readiness checks, exception history and technician handoffs.",
+      "default_branch": "main",
+      "license": null,
+      "primary_language": "JavaScript"
+    },
+    {
+      "name": "laboratory-sample-validation",
+      "domain": "data-software",
+      "url": "https://github.com/Vivekp088/laboratory-sample-validation",
+      "description": "Python and SQLite workflow for sample intake, validation, exception tracking and audit history using synthetic records.",
+      "default_branch": "main",
+      "license": null,
+      "primary_language": "JavaScript"
+    },
+    {
+      "name": "network-infrastructure-lab",
+      "domain": "infrastructure",
+      "url": "https://github.com/Vivekp088/network-infrastructure-lab",
+      "description": "A four-VLAN network design with an IPv4 addressing plan, topology diagram and reproducible fault exercises.",
+      "default_branch": "main",
+      "license": null,
+      "primary_language": "JavaScript"
+    },
+    {
+      "name": "network-monitoring-replay",
+      "domain": "infrastructure",
+      "url": "https://github.com/Vivekp088/network-monitoring-replay",
+      "description": "Replay synthetic network telemetry in Python to separate short spikes from sustained latency and recovery.",
+      "default_branch": "main",
+      "license": null,
+      "primary_language": "JavaScript"
+    },
+    {
+      "name": "pharma-inventory-intelligence",
+      "domain": "data-software",
+      "url": "https://github.com/Vivekp088/pharma-inventory-intelligence",
+      "description": "Lot-level inventory, expiry, quarantine and transactional allocation with Python and SQLite. Synthetic training data.",
+      "default_branch": "main",
+      "license": null,
+      "primary_language": "JavaScript"
+    },
+    {
+      "name": "power-bi-service-desk",
+      "domain": "data-software",
+      "url": "https://github.com/Vivekp088/power-bi-service-desk",
+      "description": "Power BI service desk report with 600 synthetic tickets, DAX measures and independent SQL checks.",
+      "default_branch": "main",
+      "license": null,
+      "primary_language": "Python"
+    },
+    {
+      "name": "service-desk-operations",
+      "domain": "it-operations",
+      "url": "https://github.com/Vivekp088/service-desk-operations",
+      "description": "Local IT service desk with SLA tracking, asset assignments, identity lifecycle and an event dashboard. Python, Flask and SQLite.",
+      "default_branch": "main",
+      "license": null,
+      "primary_language": "JavaScript"
+    },
+    {
+      "name": "soc-detection-lab",
+      "domain": "cybersecurity",
+      "url": "https://github.com/Vivekp088/soc-detection-lab",
+      "description": "Investigate PowerShell alerts with synthetic events, reproducible Python tests and a triage guide.",
+      "default_branch": "main",
+      "license": null,
+      "primary_language": "Python"
+    }
+  ]
+}
