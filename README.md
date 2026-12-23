@@ -49,7 +49,7 @@ I'm interested in IT operations, systems administration, infrastructure and cybe
 
 ## Engineering activity
 
-[Contribution history](https://github.com/Vivekp088#contribution-activity) · [Recently updated repositories](https://github.com/Vivekp088?tab=repositories&sort=updated)
+[Repository growth dashboard & 2026 recap](docs/engineering-dashboard.md) · [Contribution history](https://github.com/Vivekp088#contribution-activity) · [Recently updated repositories](https://github.com/Vivekp088?tab=repositories&sort=updated)
 
 <!-- profile-graphics:begin -->
 
