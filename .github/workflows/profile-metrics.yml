@@ -1,38 +1,33 @@
 name: Publish profile graphics
 on:
   workflow_dispatch:
+  pull_request:
+    paths:
+      - '.github/workflows/profile-metrics.yml'
+      - 'scripts/render_repository_dashboard.py'
+      - 'scripts/embed_graphics.py'
+      - 'docs/project-catalog.json'
   schedule:
     - cron: '23 6 * * *'
 permissions:
   contents: read
 concurrency:
-  group: profile-graphics
+  group: profile-graphics-${{ github.ref }}
   cancel-in-progress: false
 jobs:
   generate:
     runs-on: ubuntu-latest
-    permissions:
-      contents: write
     steps:
       - uses: actions/checkout@v4
-      - uses: lowlighter/metrics@v3.34
         with:
-          token: ${{ secrets.METRICS_TOKEN || github.token }}
-          user: Vivekp088
-          filename: engineering-metrics.svg
-          output_action: none
-          base: header, activity, repositories
-          config_timezone: America/New_York
-          plugin_isocalendar: yes
-          plugin_isocalendar_duration: full-year
-          plugin_languages: yes
-          plugin_languages_indepth: no
-          plugin_languages_details: percentage
-          plugin_languages_limit: 8
-          plugin_habits: yes
-          plugin_habits_facts: no
-          plugin_habits_charts: yes
-          plugin_habits_trim: yes
+          persist-credentials: false
+      - name: Fetch public project metadata and render constellation
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh api --paginate 'users/Vivekp088/repos?per_page=100&type=owner' --jq '.[] | select(.private == false and .archived == false) | {name,private,archived,owner:{login:.owner.login},created_at,pushed_at}' | jq -s '.' > /tmp/public-projects.json
+          python scripts/render_repository_dashboard.py --refresh-from /tmp/public-projects.json
       - uses: Platane/snk/svg-only@v3
         with:
           github_user_name: Vivekp088
@@ -43,28 +38,39 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
       - name: Collect and validate graphics
         run: |
-          cp /metrics_renders/engineering-metrics.svg dist/
+          cp assets/generated/engineering-constellation-*.svg assets/generated/project-activity.json dist/
           python - <<'PY'
           import pathlib, xml.etree.ElementTree as ET
-          for name in ('engineering-metrics.svg', 'contributions.svg', 'contributions-dark.svg'):
+          for name in ('engineering-constellation-light.svg', 'engineering-constellation-dark.svg', 'contributions.svg', 'contributions-dark.svg'):
               p = pathlib.Path('dist') / name
               assert p.stat().st_size > 100
-              assert ET.parse(p).getroot().tag.endswith('}svg')
+              assert ET.parse(p).getroot().tag == '{http://www.w3.org/2000/svg}svg'
           PY
       - uses: actions/upload-artifact@v4
         with:
           name: profile-graphics
           path: dist/
+          retention-days: 7
+  publish:
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: generate
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: profile-graphics
+          path: assets/generated
       - name: Publish verified graphics
-        if: github.ref == 'refs/heads/main'
         run: |
-          mkdir -p assets/generated
-          cp dist/*.svg assets/generated/
           python scripts/embed_graphics.py
+          python scripts/validate_brand.py
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add assets/generated README.md
           if ! git diff --cached --quiet; then
-            git commit -m "chore(profile): refresh public engineering graphics"
+            git commit -m "chore(profile): refresh public project constellation"
             git push
           fi
