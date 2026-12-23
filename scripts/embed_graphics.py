@@ -15,8 +15,6 @@ def embed(root=Path(".")):
         raise ValueError("Expected one graphics region")
     replacement = """<!-- profile-graphics:begin -->
 
-<a href="docs/engineering-dashboard.md"><picture><source media="(prefers-color-scheme: light)" srcset="assets/generated/engineering-constellation-light.svg"><img src="assets/generated/engineering-constellation-dark.svg" alt="Engineering constellation: public projects grouped by domain, with recent repository activity" width="760"></picture></a>
-
 <details>
 <summary>Contribution animation</summary>
 
