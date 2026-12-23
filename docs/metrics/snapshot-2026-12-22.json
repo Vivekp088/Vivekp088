@@ -6,145 +6,113 @@
     {
       "name": "github-slideshow",
       "created_at": "2020-07-19T19:04:43Z",
-      "primary_language": "Ruby",
       "archived": true,
       "description": "A robot powered training repository :robot:",
-      "release_count": 0,
       "url": "https://github.com/Vivekp088/github-slideshow"
     },
     {
       "name": "Vivekp088",
       "created_at": "2021-07-22T20:27:50Z",
-      "primary_language": "Python",
       "archived": false,
       "description": "Config files for my GitHub profile.",
-      "release_count": 0,
       "url": "https://github.com/Vivekp088/Vivekp088"
     },
     {
       "name": "Intro-to-Java-Programming",
       "created_at": "2021-09-24T22:42:10Z",
-      "primary_language": null,
       "archived": true,
       "description": "Solutions to Programming Exercises in Introduction to Java Programming, Comprehensive Version (10th Edition) by Y. Daniel Liang",
-      "release_count": 0,
       "url": "https://github.com/Vivekp088/Intro-to-Java-Programming"
     },
     {
       "name": "f1-race-intelligence",
       "created_at": "2026-12-13T04:14:45Z",
-      "primary_language": "JavaScript",
       "archived": false,
       "description": "An open-source Formula 1 intelligence dashboard for race replay, driver telemetry, timing, team radio, tyre strategy, and season calendars. Built with Python, Streamlit, FastF1, and OpenF1.",
-      "release_count": 0,
       "url": "https://github.com/Vivekp088/f1-race-intelligence"
     },
     {
       "name": "vivekp088.github.io",
       "created_at": "2026-12-14T18:14:24Z",
-      "primary_language": "JavaScript",
       "archived": false,
       "description": "Vivek Patel’s portfolio • IT operations, security, networking and analytics with interactive case studies.",
-      "release_count": 0,
       "url": "https://github.com/Vivekp088/vivekp088.github.io"
     },
     {
       "name": "soc-detection-lab",
       "created_at": "2026-12-14T18:14:34Z",
-      "primary_language": "Python",
       "archived": false,
       "description": "Investigate PowerShell alerts with synthetic events, reproducible Python tests and a triage guide.",
-      "release_count": 0,
       "url": "https://github.com/Vivekp088/soc-detection-lab"
     },
     {
       "name": "it-automation-toolkit",
       "created_at": "2026-12-14T18:14:40Z",
-      "primary_language": "HTML",
       "archived": false,
       "description": "PowerShell tools for service desk triage with repeatable tests on Windows and Linux.",
-      "release_count": 0,
       "url": "https://github.com/Vivekp088/it-automation-toolkit"
     },
     {
       "name": "network-infrastructure-lab",
       "created_at": "2026-12-14T18:14:47Z",
-      "primary_language": "JavaScript",
       "archived": false,
       "description": "A four-VLAN network design with an IPv4 addressing plan, topology diagram and reproducible fault exercises.",
-      "release_count": 0,
       "url": "https://github.com/Vivekp088/network-infrastructure-lab"
     },
     {
       "name": "power-bi-service-desk",
       "created_at": "2026-12-14T18:14:53Z",
-      "primary_language": "Python",
       "archived": false,
       "description": "Power BI service desk report with 600 synthetic tickets, DAX measures and independent SQL checks.",
-      "release_count": 0,
       "url": "https://github.com/Vivekp088/power-bi-service-desk"
     },
     {
       "name": "network-monitoring-replay",
       "created_at": "2026-12-14T23:45:12Z",
-      "primary_language": "JavaScript",
       "archived": false,
       "description": "Replay synthetic network telemetry in Python to separate short spikes from sustained latency and recovery.",
-      "release_count": 0,
       "url": "https://github.com/Vivekp088/network-monitoring-replay"
     },
     {
       "name": "cookie-consent-lab",
       "created_at": "2026-12-14T23:45:19Z",
-      "primary_language": "JavaScript",
       "archived": false,
       "description": "A browser-based consent and cookie classification demo inspired by my WordPress project. Includes automated policy tests.",
-      "release_count": 0,
       "url": "https://github.com/Vivekp088/cookie-consent-lab"
     },
     {
       "name": "laboratory-sample-validation",
       "created_at": "2026-12-14T23:55:41Z",
-      "primary_language": "JavaScript",
       "archived": false,
       "description": "Python and SQLite workflow for sample intake, validation, exception tracking and audit history using synthetic records.",
-      "release_count": 0,
       "url": "https://github.com/Vivekp088/laboratory-sample-validation"
     },
     {
       "name": "it-onboarding-simulator",
       "created_at": "2026-12-14T23:55:49Z",
-      "primary_language": "JavaScript",
       "archived": false,
       "description": "Local Python and SQLite onboarding simulator with six readiness checks, exception history and technician handoffs.",
-      "release_count": 0,
       "url": "https://github.com/Vivekp088/it-onboarding-simulator"
     },
     {
       "name": "infrastructure-assurance",
       "created_at": "2026-12-15T00:16:40Z",
-      "primary_language": "JavaScript",
       "archived": false,
       "description": "Endpoint health reporting, backup integrity checks and a Terraform network lab with offline tests.",
-      "release_count": 0,
       "url": "https://github.com/Vivekp088/infrastructure-assurance"
     },
     {
       "name": "pharma-inventory-intelligence",
       "created_at": "2026-12-15T00:16:40Z",
-      "primary_language": "JavaScript",
       "archived": false,
       "description": "Lot-level inventory, expiry, quarantine and transactional allocation with Python and SQLite. Synthetic training data.",
-      "release_count": 0,
       "url": "https://github.com/Vivekp088/pharma-inventory-intelligence"
     },
     {
       "name": "service-desk-operations",
       "created_at": "2026-12-15T00:16:40Z",
-      "primary_language": "JavaScript",
       "archived": false,
       "description": "Local IT service desk with SLA tracking, asset assignments, identity lifecycle and an event dashboard. Python, Flask and SQLite.",
-      "release_count": 0,
       "url": "https://github.com/Vivekp088/service-desk-operations"
     }
   ]

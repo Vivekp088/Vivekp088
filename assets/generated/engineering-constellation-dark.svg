@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="492" viewBox="0 0 760 492" role="img" aria-labelledby="title desc">
+<title id="title">Engineering constellation</title>
+<desc id="desc">12 public projects organized by engineering domain. 12 received a repository push in the preceding seven days, including automated activity.</desc>
+<rect x="1" y="1" width="758" height="490" rx="18" fill="#0d1726" stroke="#31445b"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#f2f7ff">
+<text x="26" y="35" font-size="26" font-weight="700">Engineering constellation</text>
+<text x="26" y="60" font-size="16" fill="#a9bed2">Public projects · updated 2026-12-23 UTC</text>
+<path d="M380 257 H334 V170.5 H308" fill="none" stroke="#62d5c5" stroke-width="2" opacity=".8"/>
+<path d="M380 257 H334 V343.5 H308" fill="none" stroke="#8fb8fd" stroke-width="2" opacity=".8"/>
+<path d="M380 257 H426 V170.5 H452" fill="none" stroke="#b19aff" stroke-width="2" opacity=".8"/>
+<path d="M380 257 H426 V343.5 H452" fill="none" stroke="#f4b478" stroke-width="2" opacity=".8"/>
+<rect x="26" y="90" width="282" height="161" rx="12" fill="#142337" stroke="#31445b"/>
+<rect x="38" y="103" width="4" height="33" rx="2" fill="#62d5c5"/>
+<text x="52" y="120" font-size="19" font-weight="700">Cybersecurity</text>
+<text x="52" y="138" font-size="13" fill="#a9bed2">Alert analysis · privacy</text>
+<text x="289" y="121" font-size="17" font-weight="700" fill="#62d5c5" text-anchor="end">2</text>
+<circle cx="51" cy="157" r="3" fill="#62d5c5"/>
+<text x="63" y="162" font-size="15">Consent Studio</text>
+<circle cx="51" cy="180" r="3" fill="#62d5c5"/>
+<text x="63" y="185" font-size="15">SOC Detection Lab</text>
+<rect x="26" y="263" width="282" height="161" rx="12" fill="#142337" stroke="#31445b"/>
+<rect x="38" y="276" width="4" height="33" rx="2" fill="#8fb8fd"/>
+<text x="52" y="293" font-size="19" font-weight="700">IT Operations</text>
+<text x="52" y="311" font-size="13" fill="#a9bed2">Support · automation</text>
+<text x="289" y="294" font-size="17" font-weight="700" fill="#8fb8fd" text-anchor="end">3</text>
+<circle cx="51" cy="330" r="3" fill="#8fb8fd"/>
+<text x="63" y="335" font-size="15">IT Automation Toolkit</text>
+<circle cx="51" cy="353" r="3" fill="#8fb8fd"/>
+<text x="63" y="358" font-size="15">IT Onboarding</text>
+<circle cx="51" cy="376" r="3" fill="#8fb8fd"/>
+<text x="63" y="381" font-size="15">Shift Desk</text>
+<rect x="452" y="90" width="282" height="161" rx="12" fill="#142337" stroke="#31445b"/>
+<rect x="464" y="103" width="4" height="33" rx="2" fill="#b19aff"/>
+<text x="478" y="120" font-size="19" font-weight="700">Infrastructure</text>
+<text x="478" y="138" font-size="13" fill="#a9bed2">Networks · reliability</text>
+<text x="715" y="121" font-size="17" font-weight="700" fill="#b19aff" text-anchor="end">3</text>
+<circle cx="477" cy="157" r="3" fill="#b19aff"/>
+<text x="489" y="162" font-size="15">Infrastructure Assurance</text>
+<circle cx="477" cy="180" r="3" fill="#b19aff"/>
+<text x="489" y="185" font-size="15">Network Infrastructure</text>
+<circle cx="477" cy="203" r="3" fill="#b19aff"/>
+<text x="489" y="208" font-size="15">Latency Watch</text>
+<rect x="452" y="263" width="282" height="161" rx="12" fill="#142337" stroke="#31445b"/>
+<rect x="464" y="276" width="4" height="33" rx="2" fill="#f4b478"/>
+<text x="478" y="293" font-size="19" font-weight="700">Data &amp; Software</text>
+<text x="478" y="311" font-size="13" fill="#a9bed2">Analytics · applications</text>
+<text x="715" y="294" font-size="17" font-weight="700" fill="#f4b478" text-anchor="end">4</text>
+<circle cx="477" cy="330" r="3" fill="#f4b478"/>
+<text x="489" y="335" font-size="15">F1 Race Intelligence</text>
+<circle cx="477" cy="353" r="3" fill="#f4b478"/>
+<text x="489" y="358" font-size="15">Laboratory Validation</text>
+<circle cx="477" cy="376" r="3" fill="#f4b478"/>
+<text x="489" y="381" font-size="15">Inventory Intelligence</text>
+<circle cx="477" cy="399" r="3" fill="#f4b478"/>
+<text x="489" y="404" font-size="15">Service Desk Data Lab</text>
+<circle cx="380" cy="257" r="54" fill="#0d1726" stroke="#31445b" stroke-width="2"/>
+<circle cx="380" cy="257" r="45" fill="#142337" stroke="#20324a"/>
+<text x="380" y="256" text-anchor="middle" font-size="34" font-weight="700">12</text>
+<text x="380" y="276" text-anchor="middle" font-size="13" fill="#a9bed2">projects</text>
+<rect x="26" y="442" width="708" height="33" rx="8" fill="#142337" stroke="#31445b"/>
+<text x="39" y="463" font-size="14" fill="#a9bed2">12 of 12 repos pushed in the last 7 days · includes automated updates</text>
+</g></svg>

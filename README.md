@@ -49,18 +49,21 @@ I'm interested in IT operations, systems administration, infrastructure and cybe
 
 ## Engineering activity
 
-[Repository growth dashboard & 2026 recap](docs/engineering-dashboard.md) · [Contribution history](https://github.com/Vivekp088#contribution-activity) · [Recently updated repositories](https://github.com/Vivekp088?tab=repositories&sort=updated)
+[Engineering dashboard & 2026 recap](docs/engineering-dashboard.md) · [Contribution history](https://github.com/Vivekp088#contribution-activity) · [Recently updated repositories](https://github.com/Vivekp088?tab=repositories&sort=updated)
 
 <!-- profile-graphics:begin -->
 
-![Public engineering activity and contribution calendar](assets/generated/engineering-metrics.svg)
+<a href="docs/engineering-dashboard.md"><picture><source media="(prefers-color-scheme: light)" srcset="assets/generated/engineering-constellation-light.svg"><img src="assets/generated/engineering-constellation-dark.svg" alt="Engineering constellation: public projects grouped by domain, with recent repository activity" width="760"></picture></a>
+
+<details>
+<summary>Contribution animation</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/generated/contributions-dark.svg">
   <img alt="Animated GitHub contribution history" src="assets/generated/contributions.svg">
 </picture>
 
-Language statistics reflect repository composition, not proficiency.
+</details>
 
 <!-- profile-graphics:end -->
 
