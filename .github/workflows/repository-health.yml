@@ -1,0 +1,30 @@
+name: Repository health inventory
+on:
+  workflow_dispatch:
+  pull_request:
+  schedule:
+    - cron: '37 8 * * 1'
+permissions:
+  contents: read
+jobs:
+  inventory:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Collect public repository metadata
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api --paginate 'users/Vivekp088/repos?per_page=100&type=owner' --jq '.[] | select(.private == false and .archived == false) | {name,html_url,language,pushed_at,open_issues_count,default_branch}' | jq -s 'sort_by(.name)' > repository-health.json
+          jq -e 'length > 0' repository-health.json
+          {
+            echo '## Public repository inventory'
+            echo '| Repository | Primary language | Last push (UTC) | Open issues and PRs |'
+            echo '| --- | --- | --- | --- |'
+            jq -r '.[] | "| [\(.name)](\(.html_url)) | \(.language // "Unspecified") | \(.pushed_at) | \(.open_issues_count) |"' repository-health.json
+          } >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: repository-health
+          path: repository-health.json
+          retention-days: 30

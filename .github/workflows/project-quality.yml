@@ -1,0 +1,158 @@
+name: Project quality checks
+on:
+  pull_request:
+  workflow_dispatch:
+  schedule:
+    - cron: '15 9 * * 1'
+permissions:
+  contents: read
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        repository: [network-infrastructure-lab, soc-detection-lab, power-bi-service-desk, it-automation-toolkit, f1-race-intelligence, network-monitoring-replay, cookie-consent-lab, laboratory-sample-validation, it-onboarding-simulator, infrastructure-assurance, pharma-inventory-intelligence, service-desk-operations]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: Vivekp088/${{ matrix.repository }}
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.repository == 'f1-race-intelligence' && '3.11' || '3.12' }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check documentation and record recent changes
+        run: |
+          test -s README.md
+          git log -10 --format='%h %cs %s' > engineering-changelog.txt
+      - name: Install audit tooling
+        run: python -m pip install pip-audit
+      - name: Audit tracked Python requirements and emit CycloneDX reports
+        run: |
+          mkdir -p engineering-reports
+          python - <<'PY'
+          import json, pathlib, subprocess, sys
+          paths = subprocess.check_output(['git', 'ls-files', '-z']).decode().split('\0')
+          manifests = sorted(p for p in paths if p.endswith('.txt') and
+                             (pathlib.PurePosixPath(p).name.startswith('requirements') or
+                              p.startswith('requirements/')))
+          report = []
+          failures = 0
+          for path in manifests:
+              if path == 'requirements/macos-intel-lock.txt':
+                  report.append({'manifest': path, 'status': 'not-run-platform-specific'})
+                  continue
+              index = len(report)
+              sbom = f'engineering-reports/python-{index}.cdx.json'
+              run = subprocess.run([sys.executable, '-m', 'pip_audit', '-r', path,
+                                    '-f', 'cyclonedx-json', '-o', sbom],
+                                   stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
+              pathlib.Path(f'engineering-reports/python-{index}.log').write_text(run.stdout)
+              print(f'{path}: exit {run.returncode}')
+              print(run.stdout)
+              report.append({'manifest': path, 'exit_code': run.returncode,
+                             'status': 'pass' if run.returncode == 0 else 'failed-or-findings',
+                             'sbom': sbom if pathlib.Path(sbom).is_file() else None})
+              failures += run.returncode != 0
+          pathlib.Path('engineering-reports/python-audit.json').write_text(json.dumps(report, indent=2))
+          if not manifests:
+              print('No tracked Python requirements manifests; no dependency audit performed.')
+          sys.exit(bool(failures))
+          PY
+      - name: Audit JavaScript dependencies
+        if: always()
+        run: |
+          if [ -f package-lock.json ]; then npm audit --package-lock-only --audit-level=high; else echo 'No root npm lockfile'; fi
+      - name: Network regression and runtime measurement
+        if: always() && matrix.repository == 'network-infrastructure-lab'
+        run: |
+          if [ -f requirements.txt ]; then python -m pip install -r requirements.txt; fi
+          python -m pip install pytest
+          /usr/bin/time -p python -m pytest test_lab.py --junitxml=regression.xml 2> benchmark.txt
+          python -m unittest -v
+          node --test studio.test.cjs advanced.test.cjs
+      - name: Endpoint regression
+        if: always() && matrix.repository == 'it-automation-toolkit'
+        shell: pwsh
+        run: ./Test-Support.ps1
+      - name: Validate tracked Python source syntax
+        if: always()
+        run: |
+          python - <<'PY'
+          import ast, pathlib, subprocess
+          paths = subprocess.check_output(['git', 'ls-files', '-z']).decode().split('\0')
+          count = 0
+          for name in paths:
+              if name.endswith('.py'):
+                  ast.parse(pathlib.Path(name).read_bytes(), filename=name)
+                  count += 1
+          print(f'Parsed {count} tracked Python files; syntax check only')
+          PY
+      - name: Project-specific regression suites
+        if: always() && matrix.repository != 'network-infrastructure-lab'
+        env:
+          PROJECT: ${{ matrix.repository }}
+        run: |
+          set -e
+          case "$PROJECT" in
+            cookie-consent-lab)
+              node --test policy.test.mjs web/test.cjs
+              ;;
+            laboratory-sample-validation|it-onboarding-simulator|pharma-inventory-intelligence|infrastructure-assurance)
+              python -m unittest discover -s tests -v
+              node --test web/test.cjs
+              ;;
+            network-monitoring-replay|service-desk-operations)
+              python -m pip install -r requirements.txt
+              python -m unittest -v
+              node --test web/test.cjs
+              ;;
+            soc-detection-lab)
+              python -m unittest -v
+              node sample-library.test.cjs
+              ;;
+            it-automation-toolkit)
+              python -m unittest -v
+              ;;
+            power-bi-service-desk)
+              python check.py
+              python -m unittest -v
+              ;;
+            f1-race-intelligence)
+              python -m pip install -r requirements/dev.txt
+              python -m pytest -q
+              python -m ruff check .
+              ;;
+            *)
+              echo "Unexpected project: $PROJECT"
+              exit 1
+              ;;
+          esac
+      - name: Validate structured sample data
+        if: always()
+        run: |
+          python - <<'PY'
+          import json, pathlib
+          count = 0
+          for p in pathlib.Path('.').rglob('*.jsonl'):
+              if '.git' in p.parts: continue
+              with p.open(encoding='utf-8') as f:
+                  for line in f:
+                      if line.strip(): json.loads(line); count += 1
+          print(f'Validated {count} JSONL records')
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: quality-${{ matrix.repository }}
+          path: |
+            engineering-changelog.txt
+            regression.xml
+            benchmark.txt
+            engineering-reports/
+          retention-days: 30
