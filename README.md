@@ -11,7 +11,7 @@ I work in IT support and business operations. My responsibilities include Window
 ## Featured work
 
 <a href="https://github.com/Vivekp088/it-automation-toolkit"><img src="assets/studio/terminal.svg" width="49%" alt="IT Automation Toolkit — PowerShell, Python and Windows"></a>
-<a href="https://github.com/Vivekp088/soc-detection-lab"><img src="assets/studio/signals.svg" width="49%" alt="SOC Detection Lab — Wazuh, Sigma and Python"></a>
+<a href="https://github.com/Vivekp088/soc-detection-lab"><img src="assets/studio/security.svg" width="49%" alt="SOC Detection Lab — Wazuh, Sigma and Python"></a>
 
 **[IT Automation Toolkit](https://github.com/Vivekp088/it-automation-toolkit)**  
 Built read-only endpoint checks and a service desk workflow for documenting findings. The tests separate the device measurement from the policy that determines when a technician should intervene.  
