@@ -4,36 +4,42 @@
   <a href="https://vivekp088.github.io/"><strong>Portfolio</strong></a>　 /　 <a href="docs/project-catalog.md">Project index</a>　 /　 <a href="https://www.linkedin.com/in/vivekp08/">LinkedIn</a>　 /　 <a href="https://vivekp088.github.io/#contact">Contact</a>
 </p>
 
-I support endpoints and Microsoft 365 users in New Jersey. My favorite part of troubleshooting is turning a one-off fix into a test someone else can run. On race weekends, I bring the same curiosity to Formula 1 timing data.
+I work in IT support and business operations. My responsibilities include Windows endpoint troubleshooting, Microsoft 365 support, user access provisioning, and employee onboarding and offboarding.
+
+**CompTIA A+ and Network+** · Rutgers University–New Brunswick, B.A. in Information Technology and Informatics
 
 ## Featured work
 
+<a href="https://github.com/Vivekp088/it-automation-toolkit"><img src="assets/studio/terminal.svg" width="49%" alt="IT Automation Toolkit — PowerShell, Python and Windows"></a>
 <a href="https://github.com/Vivekp088/soc-detection-lab"><img src="assets/studio/signals.svg" width="49%" alt="SOC Detection Lab — Wazuh, Sigma and Python"></a>
-<a href="https://github.com/Vivekp088/f1-race-intelligence"><img src="assets/studio/apex.svg" width="49%" alt="F1 Race Intelligence — FastF1, Python and Astro"></a>
 
-**[Investigate an alert](https://github.com/Vivekp088/soc-detection-lab)** — Replay synthetic PowerShell events and check where the rules call for review.
+**[IT Automation Toolkit](https://github.com/Vivekp088/it-automation-toolkit)**  
+Built read-only endpoint checks and a service desk workflow for documenting findings. The tests separate the device measurement from the policy that determines when a technician should intervene.  
+[Ticket queue](https://vivekp088.github.io/work/tools/queue.html) · [Diagnostic policy tests](https://github.com/Vivekp088/it-automation-toolkit/blob/main/test_diagnostic_policy.py)
 
-**[Compare two laps](https://github.com/Vivekp088/f1-race-intelligence)** — Follow the timing gap through a corner and compare braking, acceleration and tyre strategy.
+**[SOC Detection Lab](https://github.com/Vivekp088/soc-detection-lab)**  
+Tested PowerShell alert classifications against eight synthetic cases. Three cases lacked enough evidence to clear the alert, so the rules preserved an unknown status for analyst review.  
+[Incident exercise](https://vivekp088.github.io/work/soc/shift.html) · [Expected and actual results](https://github.com/Vivekp088/soc-detection-lab/blob/main/results.json)
 
-### From the lab notebook
+### Infrastructure and analytics
 
-- **[Endpoint triage](https://github.com/Vivekp088/it-automation-toolkit)** · With 15% disk space free, moving the threshold from 15% to 20% changes the result from OK to Review.
-- **[Service desk analytics](https://github.com/Vivekp088/power-bi-service-desk)** · Reconcile 600 synthetic tickets across SQL and Power BI. The sample has 545 resolved and 55 open.
-- **[Network troubleshooting](https://github.com/Vivekp088/network-infrastructure-lab)** · Trace a connectivity problem through VLAN membership, address assignment and DNS.
+**[Network Infrastructure Lab](https://github.com/Vivekp088/network-infrastructure-lab)** · Designed a four-VLAN network and documented how to isolate DHCP, DNS and routing faults. [Trace a connection](https://vivekp088.github.io/work/network/wire.html)
 
-<a href="docs/evidence.md"><strong>Inspect the test evidence →</strong></a>　 [Engineering journal](https://vivekp088.github.io/journal/)　 [Activity report](docs/engineering-dashboard.md)
+**[Service Desk Data Lab](https://github.com/Vivekp088/power-bi-service-desk)** · Validated Power BI measures against SQL using 600 synthetic tickets. Of 545 resolved tickets, 421 met the service target (77.2%). The calculation excludes 55 open tickets. [Benchmark data](https://github.com/Vivekp088/power-bi-service-desk/blob/main/benchmark.csv) · [Data pipeline](https://vivekp088.github.io/work/bi/pipeline.html)
+
+**[F1 Race Intelligence](https://github.com/Vivekp088/f1-race-intelligence)** · Developed an interactive dashboard for comparing driver telemetry, lap times and tyre strategy with Python, FastF1 and OpenF1. [Live application](https://vivekp088.github.io/f1-race-intelligence/)
+
+<a href="docs/evidence.md"><strong>Test methods and limitations</strong></a> · [Engineering journal](https://vivekp088.github.io/journal/) · [Activity report](docs/engineering-dashboard.md)
 
 <details>
-<summary><strong>Tools, certifications &amp; Rutgers coursework</strong></summary>
+<summary><strong>Technical skills and additional training</strong></summary>
 
-**IT operations:** Windows, Linux, PowerShell, Microsoft 365, identity and access, DNS, DHCP, VLANs  
-**Security & software:** Wazuh, Sigma, Wireshark, Python, JavaScript, Docker, GitHub Actions  
-**Data:** SQL, SQLite, Power BI, DAX
+**Systems** · Windows, Linux, Microsoft 365, PowerShell, DNS, DHCP, VLANs  
+**Security** · Wazuh, Sigma, Wireshark, event analysis and incident triage  
+**Development and data** · Python, JavaScript, SQL, Power BI, DAX, Docker, GitHub Actions
 
-**CompTIA A+ · Network+** | IBM Cybersecurity Analyst · Google Cybersecurity · Google IT Support  
-**Rutgers University–New Brunswick** | B.A. Information Technology and Informatics · Minor in Critical Intelligence Studies
-
-[Rutgers security coursework](work/rutgers.md) · [Contribution history](https://github.com/Vivekp088#contribution-activity)
+IBM Cybersecurity Analyst · Google Cybersecurity · Google IT Support  
+Rutgers minor in Critical Intelligence Studies · [Security coursework](work/rutgers.md)
 
 </details>
 
