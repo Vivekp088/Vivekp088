@@ -1,30 +1,30 @@
-<img src="https://www.gitskins.com/api/section/wordmark?username=Vivekp088&amp;theme=aurora&amp;label=Vivek%20Patel" alt="Vivek Patel" width="100%">
+<img src="assets/studio/horizon.svg" alt="Vivek Patel — IT operations, security and data, New Jersey" width="100%">
 
-# IT operations · Security · Data engineering
+<p align="center">
+  <a href="https://vivekp088.github.io/"><strong>Portfolio</strong></a>　 /　 <a href="docs/project-catalog.md">Project index</a>　 /　 <a href="https://www.linkedin.com/in/vivekp08/">LinkedIn</a>　 /　 <a href="https://vivekp088.github.io/#contact">Contact</a>
+</p>
 
-I’m Vivek, based in New Jersey. I support Windows endpoints, manage Microsoft 365 access and troubleshoot business systems. I turn recurring problems into labs where you can reproduce the fault, test a fix and inspect the evidence.
-
-[**Portfolio**](https://vivekp088.github.io/) · [**LinkedIn**](https://www.linkedin.com/in/vivekp08/) · [Engineering journal](https://vivekp088.github.io/journal/) · [Contact](https://vivekp088.github.io/#contact)
+I support endpoints and Microsoft 365 users in New Jersey. My favorite part of troubleshooting is turning a one-off fix into a test someone else can run. On race weekends, I bring the same curiosity to Formula 1 timing data.
 
 ## Featured work
 
-| Project | What you can investigate |
-| --- | --- |
-| [SOC Detection Lab](https://github.com/Vivekp088/soc-detection-lab) | Which PowerShell events should trigger a Wazuh alert? Compare the rule with synthetic cases. |
-| [IT Automation Toolkit](https://github.com/Vivekp088/it-automation-toolkit) | When does low disk space need attention? Change a threshold and compare diagnostic results. |
-| [Network Infrastructure Lab](https://github.com/Vivekp088/network-infrastructure-lab) | Is the fault in DNS, DHCP or a VLAN? Trace the symptoms through the network. |
-| [Service Desk Data Lab](https://github.com/Vivekp088/power-bi-service-desk) | Do the service metrics reconcile? Check the ticket counts against SQL and Power BI. |
-| [F1 Race Intelligence](https://github.com/Vivekp088/f1-race-intelligence) | Where did a driver gain time? Compare laps, telemetry and tyre strategy. |
+<a href="https://github.com/Vivekp088/soc-detection-lab"><img src="assets/studio/signals.svg" width="49%" alt="SOC Detection Lab — Wazuh, Sigma and Python"></a>
+<a href="https://github.com/Vivekp088/f1-race-intelligence"><img src="assets/studio/apex.svg" width="49%" alt="F1 Race Intelligence — FastF1, Python and Astro"></a>
 
-[All projects by domain](docs/project-catalog.md) · [Rutgers security coursework](work/rutgers.md)
+**[Investigate an alert](https://github.com/Vivekp088/soc-detection-lab)** — Replay synthetic PowerShell events and check where the rules call for review.
 
-## Inside the labs
+**[Compare two laps](https://github.com/Vivekp088/f1-race-intelligence)** — Follow the timing gap through a corner and compare braking, acceleration and tyre strategy.
 
-<a href="docs/evidence.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/evidence/lab-notebook-dark.svg"><img src="assets/evidence/lab-notebook-light.svg" alt="Lab notebook: eight synthetic alert cases matched expected outcomes (two review, three clear, three unknown); 600 synthetic tickets comprised 545 resolved and 55 open; diagnostic tests expect 15 percent free storage to be OK with a 15 percent threshold and Review with a 20 percent threshold." width="760"></picture></a>
+### From the lab notebook
 
-[Inspect source artifacts, methods & limitations →](docs/evidence.md)
+- **[Endpoint triage](https://github.com/Vivekp088/it-automation-toolkit)** · With 15% disk space free, moving the threshold from 15% to 20% changes the result from OK to Review.
+- **[Service desk analytics](https://github.com/Vivekp088/power-bi-service-desk)** · Reconcile 600 synthetic tickets across SQL and Power BI. The sample has 545 resolved and 55 open.
+- **[Network troubleshooting](https://github.com/Vivekp088/network-infrastructure-lab)** · Trace a connectivity problem through VLAN membership, address assignment and DNS.
 
-## Skills & credentials
+<a href="docs/evidence.md"><strong>Inspect the test evidence →</strong></a>　 [Engineering journal](https://vivekp088.github.io/journal/)　 [Activity report](docs/engineering-dashboard.md)
+
+<details>
+<summary><strong>Tools, certifications &amp; Rutgers coursework</strong></summary>
 
 **IT operations:** Windows, Linux, PowerShell, Microsoft 365, identity and access, DNS, DHCP, VLANs  
 **Security & software:** Wazuh, Sigma, Wireshark, Python, JavaScript, Docker, GitHub Actions  
@@ -33,9 +33,9 @@ I’m Vivek, based in New Jersey. I support Windows endpoints, manage Microsoft 
 **CompTIA A+ · Network+** | IBM Cybersecurity Analyst · Google Cybersecurity · Google IT Support  
 **Rutgers University–New Brunswick** | B.A. Information Technology and Informatics · Minor in Critical Intelligence Studies
 
-## Development activity
+[Rutgers security coursework](work/rutgers.md) · [Contribution history](https://github.com/Vivekp088#contribution-activity)
 
-[Contribution history](https://github.com/Vivekp088#contribution-activity) · [Engineering dashboard & annual recap](docs/engineering-dashboard.md)
+</details>
 
 <!-- profile-graphics:begin -->
 
