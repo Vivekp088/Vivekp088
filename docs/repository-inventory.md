@@ -1,5 +1,11 @@
 # Repository inventory
 
+## December 28, 2026
+
+The account has 16 public repositories. [Twelve active projects](project-catalog.md) include [ten illustrated case studies](case-studies.md). The [profile](../README.md) and [portfolio](https://github.com/Vivekp088/vivekp088.github.io) are the two publishing repositories. The GitHub training slideshow and Java exercises remain archived.
+
+## Historical file inventory
+
 Observed December 22, 2026. Covers all 16 public repositories. The separate portfolio is inventoried but excluded from changes; archived repositories remain read-only. Presence checks are not a functional, security or legal audit. No license is added without an explicit licensing decision.
 
 [Machine-readable snapshot](repository-inventory.json)
@@ -23,4 +29,4 @@ Observed December 22, 2026. Covers all 16 public repositories. The separate port
 | [Vivekp088](https://github.com/Vivekp088/Vivekp088) | active | Yes | Not detected | Yes | No | No / No | No | 3 |
 | [vivekp088.github.io](https://github.com/Vivekp088/vivekp088.github.io) | inventory only; excluded from changes | Yes | Not detected | Yes | No | No / No | No | 2 |
 
-Next: validate each documented quick start and test suite, inspect dependency manifests, review licenses with the owner, and assess stale branches against open PRs before removal.
+At that review, the next steps were to validate each documented quick start and test suite, inspect dependency manifests, review licenses with the owner, and assess stale branches against open PRs before removal.
