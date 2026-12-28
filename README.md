@@ -1,21 +1,24 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/brand/header-dark.svg"><img src="assets/brand/header-light.svg" alt="Vivek Patel | Engineering and IT Operations" width="760"></picture>
+<img src="https://www.gitskins.com/api/section/wordmark?username=Vivekp088&amp;theme=aurora&amp;label=Vivek%20Patel" alt="Vivek Patel" width="100%">
 
-I'm Vivek, a Rutgers IT graduate based in New Jersey. I work across technical support, identity and access provisioning, and business operations. I build reproducible labs around troubleshooting, automation, security and data validation.
+# IT operations · Security · Data engineering
+
+I’m Vivek, based in New Jersey. I support Windows endpoints, manage Microsoft 365 access and troubleshoot business systems. I turn recurring problems into labs where you can reproduce the fault, test a fix and inspect the evidence.
 
 [**Portfolio**](https://vivekp088.github.io/) · [**LinkedIn**](https://www.linkedin.com/in/vivekp08/) · [Engineering journal](https://vivekp088.github.io/journal/) · [Contact](https://vivekp088.github.io/#contact)
 
 ## Featured work
 
-<a href="https://github.com/Vivekp088/soc-detection-lab"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/brand/project-soc-detection-lab-dark.svg"><img src="assets/brand/project-soc-detection-lab-light.svg" alt="SOC Detection Lab: Wazuh · Sigma · Python. Investigate alerts and test rules" width="360"></picture></a>
-<a href="https://github.com/Vivekp088/it-automation-toolkit"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/brand/project-it-automation-toolkit-dark.svg"><img src="assets/brand/project-it-automation-toolkit-light.svg" alt="IT Automation Toolkit: PowerShell · Python. Diagnose endpoints and automate triage" width="360"></picture></a>
-<a href="https://github.com/Vivekp088/network-infrastructure-lab"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/brand/project-network-infrastructure-lab-dark.svg"><img src="assets/brand/project-network-infrastructure-lab-light.svg" alt="Network Infrastructure: VLANs · DNS · DHCP. Trace network faults and recovery" width="360"></picture></a>
-<a href="https://github.com/Vivekp088/f1-race-intelligence"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/brand/project-f1-race-intelligence-dark.svg"><img src="assets/brand/project-f1-race-intelligence-light.svg" alt="F1 Race Intelligence: Python · FastF1 · Astro. Explore timing and race telemetry" width="360"></picture></a>
-<a href="https://github.com/Vivekp088/power-bi-service-desk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/brand/project-power-bi-service-desk-dark.svg"><img src="assets/brand/project-power-bi-service-desk-light.svg" alt="Service Desk Data Lab: SQL · Power BI · Python. Reconcile service-level metrics" width="360"></picture></a>
-<a href="work/rutgers.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/brand/project-rutgers-security-dark.svg"><img src="assets/brand/project-rutgers-security-light.svg" alt="Rutgers Cybersecurity: Coursework · Simulation. Phishing awareness and incident triage" width="360"></picture></a>
+| Project | What you can investigate |
+| --- | --- |
+| [SOC Detection Lab](https://github.com/Vivekp088/soc-detection-lab) | Which PowerShell events should trigger a Wazuh alert? Compare the rule with synthetic cases. |
+| [IT Automation Toolkit](https://github.com/Vivekp088/it-automation-toolkit) | When does low disk space need attention? Change a threshold and compare diagnostic results. |
+| [Network Infrastructure Lab](https://github.com/Vivekp088/network-infrastructure-lab) | Is the fault in DNS, DHCP or a VLAN? Trace the symptoms through the network. |
+| [Service Desk Data Lab](https://github.com/Vivekp088/power-bi-service-desk) | Do the service metrics reconcile? Check the ticket counts against SQL and Power BI. |
+| [F1 Race Intelligence](https://github.com/Vivekp088/f1-race-intelligence) | Where did a driver gain time? Compare laps, telemetry and tyre strategy. |
 
-[Browse all projects by domain →](docs/project-catalog.md)
+[All projects by domain](docs/project-catalog.md) · [Rutgers security coursework](work/rutgers.md)
 
-## Engineering evidence
+## Inside the labs
 
 <a href="docs/evidence.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/evidence/lab-notebook-dark.svg"><img src="assets/evidence/lab-notebook-light.svg" alt="Lab notebook: eight synthetic alert cases matched expected outcomes (two review, three clear, three unknown); 600 synthetic tickets comprised 545 resolved and 55 open; diagnostic tests expect 15 percent free storage to be OK with a 15 percent threshold and Review with a 20 percent threshold." width="760"></picture></a>
 
