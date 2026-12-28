@@ -1,12 +1,14 @@
 <img src="assets/studio/horizon.svg" alt="Vivek Patel — IT operations, security and data, New Jersey" width="100%">
 
 <p align="center">
-  <a href="https://vivekp088.github.io/"><strong>Portfolio</strong></a>　 /　 <a href="docs/project-catalog.md">Project index</a>　 /　 <a href="https://www.linkedin.com/in/vivekp08/">LinkedIn</a>　 /　 <a href="https://vivekp088.github.io/#contact">Contact</a>
+  <a href="https://vivekp088.github.io/"><strong>Portfolio</strong></a>　 /　 <a href="docs/case-studies.md">Demos and case studies</a>　 /　 <a href="https://www.linkedin.com/in/vivekp08/">LinkedIn</a>　 /　 <a href="https://vivekp088.github.io/#contact">Contact</a>
 </p>
 
 I work in IT support and business operations. My responsibilities include Windows endpoint troubleshooting, Microsoft 365 support, user access provisioning, and employee onboarding and offboarding.
 
 **CompTIA A+ and Network+** · Rutgers University–New Brunswick, B.A. in Information Technology and Informatics
+
+**Start here**　 [Triage a ticket](https://vivekp088.github.io/work/tools/queue.html) · [Investigate an alert](https://vivekp088.github.io/work/soc/shift.html) · [All 10 demos](docs/case-studies.md) · [Architecture](docs/case-studies.md#architecture)
 
 ## Featured work · 10 projects
 
