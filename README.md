@@ -6,7 +6,7 @@ I’m Vivek, based in New Jersey. I support Windows endpoints, manage Microsoft 
 
 [**Portfolio**](https://vivekp088.github.io/) · [**LinkedIn**](https://www.linkedin.com/in/vivekp08/) · [Engineering journal](https://vivekp088.github.io/journal/) · [Contact](https://vivekp088.github.io/#contact)
 
-## Start with a question
+## Featured work
 
 | Project | What you can investigate |
 | --- | --- |
