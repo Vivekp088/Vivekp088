@@ -10,7 +10,9 @@
       "description": "A browser-based consent and cookie classification demo inspired by my WordPress project. Includes automated policy tests.",
       "default_branch": "main",
       "license": null,
-      "primary_language": "JavaScript"
+      "primary_language": "JavaScript",
+      "demo_url": "https://vivekp088.github.io/apps/consent/",
+      "review_question": "Does withdrawing analytics consent stop optional measurement while keeping essential storage available?"
     },
     {
       "name": "f1-race-intelligence",
@@ -19,7 +21,10 @@
       "description": "An open-source Formula 1 intelligence dashboard for race replay, driver telemetry, timing, team radio, tyre strategy, and season calendars. Built with Python, Streamlit, FastF1, and OpenF1.",
       "default_branch": "main",
       "license": "MIT",
-      "primary_language": "JavaScript"
+      "primary_language": "JavaScript",
+      "demo_url": "https://vivekp088.github.io/f1-race-intelligence/",
+      "review_question": "Where did one driver gain time relative to another?",
+      "case_study_url": "https://github.com/Vivekp088/Vivekp088/blob/main/docs/race-study/README.md"
     },
     {
       "name": "infrastructure-assurance",
@@ -28,7 +33,10 @@
       "description": "Endpoint health reporting, backup integrity checks and a Terraform network lab with offline tests.",
       "default_branch": "main",
       "license": null,
-      "primary_language": "JavaScript"
+      "primary_language": "JavaScript",
+      "demo_url": "https://vivekp088.github.io/apps/assurance/",
+      "review_question": "Can two backup inventories contain the same number of files and still disagree?",
+      "case_study_url": "https://github.com/Vivekp088/infrastructure-assurance/blob/40d2d35ce481f09f7d12771c68be53f34f89fc1e/docs/case-study/README.md"
     },
     {
       "name": "it-automation-toolkit",
@@ -37,7 +45,10 @@
       "description": "PowerShell tools for service desk triage with repeatable tests on Windows and Linux.",
       "default_branch": "main",
       "license": null,
-      "primary_language": "HTML"
+      "primary_language": "HTML",
+      "demo_url": "https://vivekp088.github.io/work/tools/queue.html",
+      "review_question": "How should a technician decide whether a low disk reading warrants escalation?",
+      "case_study_url": "https://github.com/Vivekp088/it-automation-toolkit/blob/9c2f9477b5327206eea7b3543cf80346b198ae4b/docs/case-study/README.md"
     },
     {
       "name": "it-onboarding-simulator",
@@ -46,7 +57,10 @@
       "description": "Local Python and SQLite onboarding simulator with six readiness checks, exception history and technician handoffs.",
       "default_branch": "main",
       "license": null,
-      "primary_language": "JavaScript"
+      "primary_language": "JavaScript",
+      "demo_url": "https://vivekp088.github.io/apps/onboarding/",
+      "review_question": "Can a technician hand off an account while the device check is still failing?",
+      "case_study_url": "https://github.com/Vivekp088/it-onboarding-simulator/blob/08f446feec1526159ab0da67b99ada6ddf689a50/docs/case-study/README.md"
     },
     {
       "name": "laboratory-sample-validation",
@@ -55,7 +69,10 @@
       "description": "Python and SQLite workflow for sample intake, validation, exception tracking and audit history using synthetic records.",
       "default_branch": "main",
       "license": null,
-      "primary_language": "JavaScript"
+      "primary_language": "JavaScript",
+      "demo_url": "https://vivekp088.github.io/apps/samples/",
+      "review_question": "How should sample intake handle duplicates and records that need review?",
+      "case_study_url": "https://github.com/Vivekp088/laboratory-sample-validation/blob/3f9d1a890730510bc650f4328b328f7f13107124/docs/case-study/README.md"
     },
     {
       "name": "network-infrastructure-lab",
@@ -64,7 +81,10 @@
       "description": "A four-VLAN network design with an IPv4 addressing plan, topology diagram and reproducible fault exercises.",
       "default_branch": "main",
       "license": null,
-      "primary_language": "JavaScript"
+      "primary_language": "JavaScript",
+      "demo_url": "https://vivekp088.github.io/work/network/wire.html",
+      "review_question": "Where does a client lose connectivity between its first address request and a remote service?",
+      "case_study_url": "https://github.com/Vivekp088/network-infrastructure-lab/blob/3e6f68e790f68b34c5b285002c749ec9183759e3/docs/case-study/README.md"
     },
     {
       "name": "network-monitoring-replay",
@@ -73,7 +93,10 @@
       "description": "Replay synthetic network telemetry in Python to separate short spikes from sustained latency and recovery.",
       "default_branch": "main",
       "license": null,
-      "primary_language": "JavaScript"
+      "primary_language": "JavaScript",
+      "demo_url": "https://vivekp088.github.io/apps/monitor/",
+      "review_question": "When does a short latency spike become a sustained incident?",
+      "case_study_url": "https://github.com/Vivekp088/network-monitoring-replay/blob/9a6e929da13f538a9165f812bf59e66e6595a2fc/docs/case-study/README.md"
     },
     {
       "name": "pharma-inventory-intelligence",
@@ -82,7 +105,9 @@
       "description": "Lot-level inventory, expiry, quarantine and transactional allocation with Python and SQLite. Synthetic training data.",
       "default_branch": "main",
       "license": null,
-      "primary_language": "JavaScript"
+      "primary_language": "JavaScript",
+      "demo_url": "https://vivekp088.github.io/apps/inventory/",
+      "review_question": "Why can a 45-unit order fail when the warehouse has 60 units on hand?"
     },
     {
       "name": "power-bi-service-desk",
@@ -91,7 +116,10 @@
       "description": "Power BI service desk report with 600 synthetic tickets, DAX measures and independent SQL checks.",
       "default_branch": "main",
       "license": null,
-      "primary_language": "Python"
+      "primary_language": "Python",
+      "demo_url": "https://vivekp088.github.io/work/bi/pipeline.html",
+      "review_question": "Which tickets belong in the service target denominator?",
+      "case_study_url": "https://github.com/Vivekp088/power-bi-service-desk/blob/6f3820ab13da24f302255eaa3f5f28d04ba79277/docs/case-study/README.md"
     },
     {
       "name": "service-desk-operations",
@@ -100,7 +128,10 @@
       "description": "Local IT service desk with SLA tracking, asset assignments, identity lifecycle and an event dashboard. Python, Flask and SQLite.",
       "default_branch": "main",
       "license": null,
-      "primary_language": "JavaScript"
+      "primary_language": "JavaScript",
+      "demo_url": "https://vivekp088.github.io/apps/desk/",
+      "review_question": "What happens to a departure request when the employee still owns a ticket?",
+      "case_study_url": "https://github.com/Vivekp088/service-desk-operations/blob/079c311c9b5f9e890c42f91ecc728c92fd67a92e/docs/case-study/README.md"
     },
     {
       "name": "soc-detection-lab",
@@ -109,7 +140,12 @@
       "description": "Investigate PowerShell alerts with synthetic events, reproducible Python tests and a triage guide.",
       "default_branch": "main",
       "license": null,
-      "primary_language": "Python"
+      "primary_language": "Python",
+      "demo_url": "https://vivekp088.github.io/work/soc/shift.html",
+      "review_question": "Which PowerShell events need review, and which lack enough context to classify?",
+      "case_study_url": "https://github.com/Vivekp088/soc-detection-lab/blob/f7a59f13e5d72ed020196cea143a2fdf28f6653b/docs/case-study/README.md"
     }
-  ]
+  ],
+  "review_date": "2026-12-28",
+  "review_scope": "Demo routes and questions checked against public repository documentation. Original metadata retains its observation date."
 }
