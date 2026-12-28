@@ -10,8 +10,23 @@ I work in IT support and business operations. My responsibilities include Window
 
 ## Featured work · 10 projects
 
-<a href="https://github.com/Vivekp088/it-automation-toolkit"><img src="assets/studio/terminal.svg" width="49%" alt="IT Automation Toolkit — PowerShell, Python and Windows"></a>
-<a href="https://github.com/Vivekp088/soc-detection-lab"><img src="assets/studio/security.svg" width="49%" alt="SOC Detection Lab — Wazuh, Sigma and Python"></a>
+<a href="https://github.com/Vivekp088/it-automation-toolkit"><img src="assets/studio/terminal.svg" width="49%" alt="IT Automation Toolkit"></a>
+<a href="https://github.com/Vivekp088/soc-detection-lab"><img src="assets/studio/security.svg" width="49%" alt="SOC Detection Lab"></a>
+
+<a href="https://github.com/Vivekp088/it-onboarding-simulator"><img src="assets/studio/onboarding.svg" width="49%" alt="IT Onboarding Simulator"></a>
+<a href="https://github.com/Vivekp088/service-desk-operations"><img src="assets/studio/desk.svg" width="49%" alt="Service Desk Operations"></a>
+
+<a href="https://github.com/Vivekp088/infrastructure-assurance"><img src="assets/studio/assurance.svg" width="49%" alt="Infrastructure Assurance"></a>
+<a href="https://github.com/Vivekp088/network-infrastructure-lab"><img src="assets/studio/lan.svg" width="49%" alt="Network Infrastructure Lab"></a>
+
+<a href="https://github.com/Vivekp088/network-monitoring-replay"><img src="assets/studio/latency.svg" width="49%" alt="Network Monitoring Replay"></a>
+<a href="https://github.com/Vivekp088/power-bi-service-desk"><img src="assets/studio/bi.svg" width="49%" alt="Service Desk Data Lab"></a>
+
+<a href="https://github.com/Vivekp088/laboratory-sample-validation"><img src="assets/studio/sample.svg" width="49%" alt="Laboratory Sample Validation"></a>
+<a href="https://github.com/Vivekp088/f1-race-intelligence"><img src="assets/studio/race.svg" width="49%" alt="F1 Race Intelligence"></a>
+
+<details>
+<summary><strong>Project summaries, demos and test results</strong></summary>
 
 **[IT Automation Toolkit](https://github.com/Vivekp088/it-automation-toolkit)**  
 Built read-only endpoint checks and a service desk workflow for documenting findings. The tests separate the device measurement from the policy that determines when a technician should intervene.  
@@ -40,6 +55,8 @@ Tested PowerShell alert classifications against eight synthetic cases. Three cas
 **[Laboratory Sample Validation](https://github.com/Vivekp088/laboratory-sample-validation)** · Validates synthetic intake records in Python and SQLite, with an audit trail for exceptions and corrections.
 
 **[F1 Race Intelligence](https://github.com/Vivekp088/f1-race-intelligence)** · Developed an interactive dashboard for comparing driver telemetry, lap times and tyre strategy with Python, FastF1 and OpenF1. [Live application](https://vivekp088.github.io/f1-race-intelligence/)
+
+</details>
 
 <a href="docs/evidence.md"><strong>Test methods and limitations</strong></a> · [Engineering journal](https://vivekp088.github.io/journal/) · [Activity report](docs/engineering-dashboard.md)
 
