@@ -1,0 +1,66 @@
+name: Public repository signature checks
+on:
+  schedule:
+    - cron: '43 5 * * *'
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - .github/workflows/public-signatures.yml
+permissions: {}
+concurrency:
+  group: public-signatures-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: false
+jobs:
+  signatures:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - name: Install antivirus and refresh signatures
+        run: |
+          set -eu
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends clamav clamav-freshclam
+          sudo systemctl stop clamav-freshclam || true
+          sudo freshclam --quiet
+      - name: Check public main snapshots
+        working-directory: ${{ runner.temp }}
+        env:
+          GIT_TERMINAL_PROMPT: '0'
+          GIT_LFS_SKIP_SMUDGE: '1'
+        run: |
+          set -eu
+          work="$(mktemp -d)"
+          trap 'rm -rf -- "$work"' EXIT
+          repos=(
+            Vivekp088
+            f1-race-intelligence
+            vivekp088.github.io
+            soc-detection-lab
+            it-automation-toolkit
+            network-infrastructure-lab
+            power-bi-service-desk
+            network-monitoring-replay
+            cookie-consent-lab
+            laboratory-sample-validation
+            it-onboarding-simulator
+            infrastructure-assurance
+            pharma-inventory-intelligence
+            service-desk-operations
+          )
+          passed=0
+          for repo in "${repos[@]}"; do
+            dest="$work/$repo"
+            if ! timeout 90 git -c protocol.allow=never -c protocol.https.allow=always -c http.followRedirects=false clone --quiet --no-tags --depth=1 --single-branch --branch main "https://github.com/Vivekp088/$repo.git" "$dest" >"$work/git.log" 2>&1; then
+              continue
+            fi
+            echo "$repo $(git -C "$dest" rev-parse HEAD)"
+            if clamscan --recursive --infected --alert-exceeds-max=yes --exclude-dir='(^|/)\.git$' "$dest" >"$work/result.log" 2>&1 &&
+               grep -Eq '^Scanned files: [1-9][0-9]*' "$work/result.log"; then
+              passed=$((passed+1))
+            fi
+          done
+          if [[ "$passed" != "${#repos[@]}" ]]; then
+            echo 'Signature checks incomplete or need review. Repeat locally to investigate privately.'
+            exit 1
+          fi
+          echo "$passed public main snapshots checked."
