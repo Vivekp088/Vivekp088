@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="414" viewBox="0 0 760 414" role="img" aria-labelledby="title desc">
+<title id="title">Lab notebook</title>
+<desc id="desc">Recorded synthetic results and regression expectations. Eight alert cases: two review, three clear, three unknown. Six hundred service tickets: 545 resolved and 55 open. For 15 percent storage free, tests expect OK with a 15 percent threshold and Review with a 20 percent threshold.</desc>
+<rect x="1" y="1" width="758" height="412" rx="16" fill="#101c2b" stroke="#35475a"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="26" y="38" fill="#f0f6fc" font-size="30" font-weight="700" text-anchor="start">Lab notebook</text>
+<text x="26" y="63" fill="#bebfd1" font-size="19" font-weight="400" text-anchor="start">Synthetic results &amp; regression cases</text>
+<path d="M26 80 H734" stroke="#35475a" fill="none"/>
+<text x="26" y="111" fill="#f0f6fc" font-size="23" font-weight="700" text-anchor="start">Alert triage</text>
+<text x="26" y="137" fill="#bebfd1" font-size="20" font-weight="400" text-anchor="start">8 labeled cases</text>
+<text x="26" y="160" fill="#bebfd1" font-size="16" font-weight="400" text-anchor="start">All matched expectations</text>
+<rect x="335" y="100" width="23" height="23" rx="4" fill="#f7c67e"/>
+<rect x="364" y="100" width="23" height="23" rx="4" fill="#f7c67e"/>
+<text x="335" y="150" fill="#f7c67e" font-size="19" font-weight="700" text-anchor="start">2 review</text>
+<rect x="474" y="100" width="23" height="23" rx="4" fill="#77dbc0"/>
+<rect x="503" y="100" width="23" height="23" rx="4" fill="#77dbc0"/>
+<rect x="532" y="100" width="23" height="23" rx="4" fill="#77dbc0"/>
+<text x="474" y="150" fill="#77dbc0" font-size="19" font-weight="700" text-anchor="start">3 clear</text>
+<rect x="611" y="100" width="23" height="23" rx="4" fill="#9eacc0"/>
+<rect x="640" y="100" width="23" height="23" rx="4" fill="#9eacc0"/>
+<rect x="669" y="100" width="23" height="23" rx="4" fill="#9eacc0"/>
+<text x="611" y="150" fill="#9eacc0" font-size="19" font-weight="700" text-anchor="start">3 unknown</text>
+<path d="M26 181 H734" stroke="#35475a" fill="none"/>
+<text x="26" y="214" fill="#f0f6fc" font-size="23" font-weight="700" text-anchor="start">Service analytics</text>
+<text x="26" y="240" fill="#bebfd1" font-size="20" font-weight="400" text-anchor="start">600 synthetic tickets</text>
+<text x="26" y="263" fill="#bebfd1" font-size="16" font-weight="400" text-anchor="start">Separate open from resolved</text>
+<rect x="335" y="205" width="398" height="20" rx="0" fill="#9eacc0"/>
+<rect x="335" y="205" width="361.52" height="20" rx="0" fill="#97c5ff"/>
+<text x="335" y="251" fill="#97c5ff" font-size="21" font-weight="700" text-anchor="start">545 resolved</text>
+<text x="733" y="251" fill="#9eacc0" font-size="21" font-weight="700" text-anchor="end">55 open</text>
+<path d="M26 283 H734" stroke="#35475a" fill="none"/>
+<text x="26" y="317" fill="#f0f6fc" font-size="23" font-weight="700" text-anchor="start">Endpoint policy</text>
+<text x="26" y="343" fill="#bebfd1" font-size="20" font-weight="400" text-anchor="start">15% free storage</text>
+<text x="26" y="366" fill="#bebfd1" font-size="16" font-weight="400" text-anchor="start">Regression expectations</text>
+<text x="335" y="323" fill="#bebfd1" font-size="20" font-weight="400" text-anchor="start">15% threshold</text>
+<text x="335" y="356" fill="#bebfd1" font-size="20" font-weight="400" text-anchor="start">20% threshold</text>
+<path d="M500 316 H557 M500 349 H557" stroke="#35475a" stroke-width="2"/>
+<text x="575" y="323" fill="#77dbc0" font-size="21" font-weight="700" text-anchor="start">OK</text>
+<text x="575" y="356" fill="#f7c67e" font-size="21" font-weight="700" text-anchor="start">Review</text>
+<path d="M26 383 H734" stroke="#35475a" fill="none"/>
+<text x="26" y="402" fill="#bebfd1" font-size="16" font-weight="400" text-anchor="start">Source artifacts, interpretation and limitations ↗</text>
+</g>
+</svg>

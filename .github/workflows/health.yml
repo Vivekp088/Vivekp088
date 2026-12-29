@@ -1,0 +1,26 @@
+name: Public project health
+on:
+  schedule:
+    - cron: '23 13 * * 5'
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - '.github/workflows/health.yml'
+      - 'scripts/public_health.py'
+      - 'docs/project-catalog.json'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  report:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - run: python3 scripts/public_health.py --test
+      - run: python3 scripts/public_health.py | tee -a "$GITHUB_STEP_SUMMARY"
+        shell: bash
+        env:
+          REPORT_TOKEN: ${{ github.token }}

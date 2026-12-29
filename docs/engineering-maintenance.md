@@ -6,8 +6,8 @@ Each tracked Python requirements file is audited independently on Ubuntu, with a
 
 Reports are available under Actions. A passing inventory is not evidence that every project passes its tests. Network runtime is a test-suite measurement, not a production performance benchmark. JSONL validation checks syntax, not dataset provenance or correctness. Dataset refresh requires a project-specific authorized source and schema; no external data is imported automatically.
 
-No private repository data, backdated commits or artificial professional activity is generated. Automated activity is not personal engineering experience. Workflow dependencies should be reviewed and pinned to verified upstream commit SHAs before production use.
+No private repository data, backdated commits or artificial professional activity is generated. Automated activity is not personal engineering experience. Workflow actions are pinned to upstream commits. Each quality artifact records the tested revision. Python audit reports distinguish findings from scanner errors and count distinct advisory IDs per manifest. Either outcome blocks the job. Raw scanner logs are excluded from artifacts.
 
 ## Merge gate
 
-PR #5 remains blocked until the dependency failures are resolved and the complete revised matrix has been verified. The previous run (51107264420) reported Pillow CVE-2026-137940 in F1 Race Intelligence and Power BI Service Desk. The advisory identifies no published patched version as of December 22, 2026. See [security advisories](security-advisories.md). Successful regression execution does not waive a failed security audit.
+PR #5 remains blocked until the dependency failures are resolved and the complete revised matrix has been verified. Check the latest run before acting on historical dependency findings. See [security advisories](security-advisories.md). Successful regression execution does not waive a failed security audit.

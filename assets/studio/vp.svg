@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="512" height="512" role="img" aria-label="Vivek Patel">
+  <rect width="256" height="256" fill="#0a1122"/>
+  <circle cx="128" cy="128" r="114" fill="none" stroke="#263552" stroke-width="2"/>
+  <path d="M44 81l42 99 42-99" fill="none" stroke="#a8adff" stroke-width="19" stroke-linejoin="round"/>
+  <path d="M117 189l45-108h22a29 29 0 0 1 0 58h-26" fill="none" stroke="#7ef0da" stroke-width="19"/>
+</svg>

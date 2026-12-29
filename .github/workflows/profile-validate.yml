@@ -25,3 +25,13 @@ jobs:
           assert readme.count('<!-- profile-graphics:end -->') == 1
           print('Local links, SVG XML and graphics markers passed')
           PY
+
+      - name: Validate brand and catalog
+        run: python scripts/validate_brand.py
+
+      - name: Verify reproducible repository dashboard
+        run: |
+          python scripts/render_repository_dashboard.py
+          python -m unittest discover -s tests -v
+          python scripts/embed_graphics.py
+          git diff --exit-code -- assets/generated/engineering-constellation-light.svg assets/generated/engineering-constellation-dark.svg README.md
