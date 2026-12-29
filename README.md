@@ -16,6 +16,8 @@ A service goes offline after a deployment. Would you roll back the release or ch
 
 The desktop also includes **Mission Control** for arranging windows and **System Monitor** for inspecting browser performance. [Review the build and tests](https://github.com/Vivekp088/vivekp088.github.io/pull/35).
 
+[Engineering notes](docs/engineering-notes.md) · [Recent merges](https://github.com/pulls?q=is%3Apr+is%3Amerged+is%3Apublic+user%3AVivekp088+sort%3Aupdated-desc) · [Weekly checks](https://github.com/Vivekp088/Vivekp088/actions/workflows/health.yml)
+
 ## Featured work · 10 projects
 
 <a href="https://github.com/Vivekp088/it-automation-toolkit"><img src="assets/studio/terminal.svg" width="49%" alt="IT Automation Toolkit"></a>
