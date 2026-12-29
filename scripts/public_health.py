@@ -1,17 +1,28 @@
-"""Read-only public GitHub workflow sample. No authentication or writes."""
+"""Read-only public GitHub workflow sample. No repository writes."""
 import json
 import re
 import sys
 from pathlib import Path
 from urllib.parse import urlencode
-from urllib.request import urlopen
+import os
+from http.client import HTTPSConnection, HTTPException
 
 OWNER = "Vivekp088"
 
 
 def fetch(path):
-    with urlopen("https://api.github.com/repos/" + OWNER + "/" + path, timeout=7) as response:
+    conn = HTTPSConnection("api.github.com", timeout=10)
+    headers = {"User-Agent": "profile-health"}
+    if os.getenv("REPORT_TOKEN"):
+        headers["Authorization"] = "Bearer " + os.environ["REPORT_TOKEN"]
+    try:
+        conn.request("GET", "/repos/" + OWNER + "/" + path, headers=headers)
+        response = conn.getresponse()
+        if response.status != 200:
+            raise OSError(response.status, "GitHub HTTP error")
         return json.load(response)
+    finally:
+        conn.close()
 
 
 def row(name, get=fetch):
@@ -64,7 +75,8 @@ if __name__ == "__main__":
             line = row(name)
             if line:
                 print(line)
-        except (OSError, ValueError, TypeError, KeyError):
+        except (OSError, HTTPException, ValueError, TypeError, KeyError) as exc:
+            print(name, type(exc).__name__, getattr(exc, "errno", None), file=sys.stderr)
             missing += 1
     if missing:
         print(f"\nUnavailable readings: {missing}. Check API availability and rate limits.")

@@ -10,6 +10,7 @@ on:
       - 'docs/project-catalog.json'
 permissions:
   contents: read
+  actions: read
 jobs:
   report:
     runs-on: ubuntu-24.04
@@ -19,4 +20,7 @@ jobs:
         with:
           persist-credentials: false
       - run: python3 scripts/public_health.py --test
-      - run: python3 scripts/public_health.py >> "$GITHUB_STEP_SUMMARY"
+      - run: python3 scripts/public_health.py | tee -a "$GITHUB_STEP_SUMMARY"
+        shell: bash
+        env:
+          REPORT_TOKEN: ${{ github.token }}
