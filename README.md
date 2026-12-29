@@ -8,7 +8,13 @@ I work in IT support and business operations. My responsibilities include Window
 
 **CompTIA A+ and Network+** · Rutgers University–New Brunswick, B.A. in Information Technology and Informatics
 
-**Start here**　 [Triage a ticket](https://vivekp088.github.io/work/tools/queue.html) · [Investigate an alert](https://vivekp088.github.io/work/soc/shift.html) · [All 10 demos](docs/case-studies.md) · [Architecture](docs/case-studies.md#architecture)
+**Start here**　 [Triage a ticket](https://vivekp088.github.io/work/tools/queue.html) · [Investigate an alert](https://vivekp088.github.io/work/soc/shift.html) · [Project field guide](docs/case-studies.md) · [Architecture](docs/case-studies.md#architecture)
+
+## In development · [VivekOS](https://github.com/Vivekp088/vivekp088.github.io/blob/146c2cf106639556f3d5ead5f16648973b9e22b4/README.md#vivekos)
+
+A service goes offline after a deployment. Would you roll back the release or check DNS first? I built [The Night Shift](https://github.com/Vivekp088/vivekp088.github.io/blob/146c2cf106639556f3d5ead5f16648973b9e22b4/night/night.js) so visitors can test a diagnosis, verify recovery and review what they missed.
+
+The desktop also includes **Mission Control** for arranging windows and **System Monitor** for inspecting browser performance. [Review the build and tests](https://github.com/Vivekp088/vivekp088.github.io/pull/35).
 
 ## Featured work · 10 projects
 
