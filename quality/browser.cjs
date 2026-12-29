@@ -15,6 +15,8 @@ const pages = [
     for (const width of [390, 1440]) {
       const mobile = width === 390;
       const context = await browser.newContext({viewport:{width,height:900},isMobile:mobile,hasTouch:mobile,serviceWorkers:'block',acceptDownloads:false});
+      // Load the test harness before navigation. Keep production CSP intact.
+      await context.addInitScript({content:axe.source});
       await context.route('**/*', r => new URL(r.request().url()).origin===origin && r.request().method()==='GET' ? r.continue() : r.abort());
       for (const [path, title] of pages) {
         const page = await context.newPage();
@@ -32,9 +34,8 @@ const pages = [
             const link = page.locator('a[href="#work"]').first();
             await link.focus();
             await page.keyboard.press('Enter');
-            await page.waitForURL('**/#work',{timeout:2000}).catch(()=>{if(new URL(page.url()).hash!=='#work') issues.add('skip link')});
+            await page.waitForURL(url=>url.hash==='#work',{timeout:2000}).catch(()=>{if(new URL(page.url()).hash!=='#work') issues.add('skip link')});
           }
-          await page.addScriptTag({content:axe.source});
           const ids = await page.evaluate(async()=> (await window.axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21aa']}})).violations.filter(v=>['serious','critical'].includes(v.impact)).map(v=>v.id));
           rules = ids.filter(id=>/^[a-z0-9-]+$/.test(id)).join(', ') || 'none';
           if(ids.length)issues.add('accessibility');
