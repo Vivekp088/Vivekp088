@@ -6,7 +6,7 @@
 
 I’m **Vivek Patel**. I work in IT operations. I build small labs around questions I want to test. Why does a laptop keep calling the old server? When does a fresh set of tyres pay for a pit stop?
 
-[Open the DNS terminal](https://vivekp088.github.io/?open=netlab) · [Try six hands-on labs](https://vivekp088.github.io/practice/) · [F1 calendar](https://vivekp088.github.io/calendar/)
+[Open the DNS terminal](https://vivekp088.github.io/?open=netlab) · [Try six hands-on labs](https://vivekp088.github.io/practice/) · [F1 calendar](https://vivekp088.github.io/calendar/) · [Engineering monitor](https://vivekp088.github.io/monitor/)
 
 **CompTIA A+ · Network+**　 /　 Rutgers University–New Brunswick
 
