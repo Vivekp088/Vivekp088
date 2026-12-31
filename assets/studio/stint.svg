@@ -1,20 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 290" width="480" height="290" role="img">
-<title>Compare a clean lap against a pit entry in a simulated race</title>
-<defs>
-<linearGradient id="sky" x2="1" y2="1"><stop stop-color="#352645"/><stop offset="1" stop-color="#12162e"/></linearGradient>
-<pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M0 26V0H26" fill="none" stroke="#d1d7ff" opacity=".14"/></pattern>
-</defs>
-<rect width="480" height="290" rx="26" fill="url(#sky)"/>
-<path d="M0 40H480V190H0z" fill="url(#grid)"/>
-<g font-family="system-ui,sans-serif" fill="#f6fbff">
-<g fill="#ffc897" font-family="monospace" font-size="16"><text x="25" y="36">02 / PIT WALL</text><text x="363" y="36">SIMULATED</text></g>
-<g fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
-<path d="M125 166H67Q29 166 53 138L129 71Q148 56 168 72L231 123Q253 139 282 117L366 63Q385 52 400 73L434 134Q449 160 408 151L331 135Q307 131 295 149Q286 166 259 166Z" stroke="#ccaaff"/>
-<path d="M163 69L214 89Q244 102 286 93L357 69" stroke="#ffb888" stroke-dasharray="7 8"/>
-<circle cx="235" cy="95" r="6" fill="#ffd6ab" stroke="#ffac71"/>
-<circle cx="282" cy="117" r="6" fill="#dccfff" stroke="#bc9bff"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="244" viewBox="0 0 480 244" role="img">
+<title>Race Intelligence</title><style>@media(prefers-reduced-motion:no-preference){.car{animation:lap 4.8s linear}}@keyframes lap{from{stroke-dashoffset:520}to{stroke-dashoffset:-480}}</style>
+<rect x="1" y="1" width="478" height="242" rx="17" fill="#0a0e12" stroke="#36404b" stroke-width="2"/>
+<g fill="none" stroke-linejoin="round" stroke-linecap="round">
+<path id="track" pathLength="1000" d="M113 154C21 154 58 118 108 105L185 88C229 78 209 42 246 42H387C428 42 432 80 391 85C307 94 345 154 256 154Z" stroke="#ddd" stroke-width="9"/>
+<use href="#track" stroke="#11171b" stroke-width="5"/>
+<use href="#track" class="car" stroke="#ff873d" stroke-width="11" stroke-dasharray="4 996" stroke-dashoffset="-480"/>
 </g>
-<text x="24" y="220" font-weight="700" font-size="27" letter-spacing="-1">The faster lap</text>
-<text x="24" y="256" font-size="18" fill="#e6d8f1">Decide which time to keep</text>
-<path d="M411 244h34m-12-12 12 12-12 12" fill="none" stroke-width="3" stroke="#ffca9d"/>
-</g></svg>
+<text x="26" y="214" font-family="system-ui,sans-serif" font-size="27" font-weight="600" letter-spacing="-.7" fill="#f4f8fc">Race Intelligence</text>
+<path d="M422 211l22-22m-21 0h21v21" fill="none" stroke-width="3" stroke="#99a9b9"/>
+</svg>

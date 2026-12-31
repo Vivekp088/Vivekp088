@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="240" viewBox="0 0 940 240" role="img">
+<title>Vivek Patel · IT operations, security and automation</title>
+
+<defs>
+<pattern id="grid" width="36" height="32" patternUnits="userSpaceOnUse"><path d="M0 32V0H36" stroke="#a2decb" opacity=".11" fill="none"/></pattern>
+<linearGradient id="fade"><stop stop-color="#090d10"/><stop offset="1" stop-color="#090d10" stop-opacity="0"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#0c302d"/><stop offset="1" stop-color="#080c0f"/></radialGradient>
+</defs>
+<rect width="940" height="240" rx="17" fill="#080c0f"/>
+<ellipse cx="715" cy="124" rx="223" ry="116" fill="url(#glow)"/>
+<path d="M445 8H930V230H445Z" fill="url(#grid)"/>
+<g stroke-width="2.5" fill="none">
+<path stroke="#97f5d5" d="M436 179C539 179 556 94 634 128S693 77 763 77S834 139 925 74"/>
+<path stroke="#ff8644" d="M436 201C541 201 562 149 627 169S714 130 763 130S840 165 925 114"/>
+</g>
+<path d="M432 0H560V240H432Z" fill="url(#fade)"/>
+<g class="scan"><path d="M763 33V206" stroke="#ffffff" opacity=".65"/><circle cx="763" cy="77" r="5.5" fill="white"/><circle cx="763" cy="130" r="4.5" fill="#ff9949"/></g>
+<g font-family="monospace" font-size="21" fill="#93f8d1">
+<text x="36" y="58" textLength="235" lengthAdjust="spacingAndGlyphs">vivek@os ~ $ whoami</text>
+<rect class="cursor" x="279" y="41" width="10" height="19"/>
+<text x="32" y="143" font-family="system-ui,sans-serif" font-size="73" letter-spacing="-4" font-weight="650" fill="#fafcfe">Vivek Patel</text>
+<text x="36" y="193" textLength="431" lengthAdjust="spacingAndGlyphs" fill="#e3e8ee">IT operations · Security · Automation</text>
+</g></svg>
