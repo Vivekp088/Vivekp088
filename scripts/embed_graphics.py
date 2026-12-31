@@ -1,3 +1,4 @@
+import json
 import os
 from datetime import date
 from pathlib import Path
@@ -36,6 +37,25 @@ def embed(root=Path(".")):
         )
         if count != 1:
             raise ValueError("Expected one weekly feature")
+    # The dashboard workflow already filters the snapshot to public project repositories.
+    snapshot = json.loads((assets / "project-activity.json").read_text(encoding="utf-8"))
+    catalog = json.loads((root / "docs/project-catalog.json").read_text(encoding="utf-8"))
+    names = {row["name"] for row in catalog["projects"]}
+    recent = sorted(snapshot["projects"], key=lambda row: row["pushed_at"], reverse=True)[:3]
+    activity = ["<!-- activity:begin -->", ""]
+    for row in recent:
+        repo = row["name"]
+        if repo not in names or not re.fullmatch(r"[a-zA-Z0-9._-]+", repo):
+            raise ValueError("Unexpected project")
+        pushed = date.fromisoformat(row["pushed_at"][:10])
+        activity.append(f"- [{repo}](https://github.com/Vivekp088/{repo}) · pushed {pushed} UTC")
+    activity.extend(["", "<!-- activity:end -->"])
+    source, count = re.subn(
+        r"<!-- activity:begin -->.*?<!-- activity:end -->",
+        lambda _: "\n".join(activity), source, flags=re.S,
+    )
+    if count != 1:
+        raise ValueError("Expected one activity block")
     start, end = "<!-- profile-graphics:begin -->", "<!-- profile-graphics:end -->"
     if source.count(start) != 1 or source.count(end) != 1:
         raise ValueError("Expected one graphics region")
