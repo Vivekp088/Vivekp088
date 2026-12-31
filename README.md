@@ -4,18 +4,29 @@
   <strong><a href="https://vivekp088.github.io/?view=terminal">VivekOS</a></strong>　 /　 <a href="https://vivekp088.github.io/brief/">Overview</a>　 /　 <a href="https://vivekp088.github.io/Vivek-Patel.pdf">Resume</a>　 /　 <a href="https://www.linkedin.com/in/vivekp08/">LinkedIn</a>　 /　 <a href="https://vivekp088.github.io/#contact">Contact</a>
 </p>
 
-I’m **Vivek Patel**. I work in IT operations. I build small labs around questions I want to test. Why does a laptop keep calling the old server? When does a fresh set of tyres pay for a pit stop?
-
-[Open the DNS terminal](https://vivekp088.github.io/?open=netlab) · [Try six hands-on labs](https://vivekp088.github.io/practice/) · [F1 calendar](https://vivekp088.github.io/calendar/) · [Engineering monitor](https://vivekp088.github.io/monitor/)
+I’m **Vivek Patel**. I work in IT operations and build tools for troubleshooting Windows, networks and access issues. I also use race data to explore how a single decision changes a lap.
 
 **CompTIA A+ · Network+**　 /　 Rutgers University–New Brunswick
+
+## Featured work
+
+| Project | What I tested | Evidence |
+| --- | --- | --- |
+| [SOC Detection Lab](https://github.com/Vivekp088/soc-detection-lab) | When does a PowerShell event need more context? | [Classification results](https://github.com/Vivekp088/soc-detection-lab/blob/main/results.json) |
+| [IT Automation Toolkit](https://github.com/Vivekp088/it-automation-toolkit) | Can a policy change trigger an alert on an unchanged device? | [Policy tests](https://github.com/Vivekp088/it-automation-toolkit/blob/main/test_diagnostic_policy.py) |
+| [F1 Race Intelligence](https://github.com/Vivekp088/f1-race-intelligence) | How does pit entry affect a pace comparison? | [Lap analysis](https://vivekp088.github.io/journal/pace/) |
+| [Network Infrastructure](https://github.com/Vivekp088/network-infrastructure-lab) | Where does a packet stop when a route is missing? | [Trace a packet](https://vivekp088.github.io/work/network/wire.html) |
+
+## Try a lab
 
 <!-- weekly:begin -->
 **This week** · [Trace a PowerShell alert](https://vivekp088.github.io/?case=security)
 <!-- weekly:end -->
 
-<a href="https://vivekp088.github.io/?case=security"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/studio/incident-still.svg"><img src="assets/studio/incident.svg" width="49%" alt="Investigate a suspicious PowerShell command"></picture></a>
-<a href="https://vivekp088.github.io/?case=pace"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/studio/stint-still.svg"><img src="assets/studio/stint.svg" width="49%" alt="Decide whether to include the faster lap"></picture></a>
+[Engineering labs](https://vivekp088.github.io/practice/) · [DNS terminal](https://vivekp088.github.io/?open=netlab) · [F1 calendar](https://vivekp088.github.io/calendar/)
+
+<details>
+<summary>Try the DNS puzzle here on GitHub</summary>
 
 **A quick DNS puzzle.** An office laptop can reach a service by IP after a deployment, but the site name fails. Choose a first move.
 
@@ -37,8 +48,6 @@ That’s where I’d start. In this case the office resolver reports no such nam
 
 </details>
 
-[Check a disk alert](https://vivekp088.github.io/?case=support)　 /　 [Audit a 95% score](https://vivekp088.github.io/?case=data)　 /　 [Explore all projects](https://vivekp088.github.io/apps/)
-
 <details>
 <summary>Follow the DNS ticket through the lab</summary>
 
@@ -56,17 +65,11 @@ flowchart TD
 
 </details>
 
-## Featured work
+</details>
 
-| Project | What I tested | Evidence |
-| --- | --- | --- |
-| [SOC Detection Lab](https://github.com/Vivekp088/soc-detection-lab) | When does a PowerShell event need more context? | [Classification results](https://github.com/Vivekp088/soc-detection-lab/blob/main/results.json) |
-| [IT Automation Toolkit](https://github.com/Vivekp088/it-automation-toolkit) | Can a policy change trigger an alert on an unchanged device? | [Policy tests](https://github.com/Vivekp088/it-automation-toolkit/blob/main/test_diagnostic_policy.py) |
-| [F1 Race Intelligence](https://github.com/Vivekp088/f1-race-intelligence) | How does pit entry affect a pace comparison? | [Lap analysis](https://vivekp088.github.io/journal/pace/) |
+## Engineering activity
 
-[Engineering notes](docs/engineering-notes.md)　 /　 [Case studies](docs/case-studies.md)　 /　 [Project pulse](https://vivekp088.github.io/brief/#activity)
-
-### From my workbench
+[Engineering monitor](https://vivekp088.github.io/monitor/) · [Journal](https://vivekp088.github.io/journal/) · [Case studies](docs/case-studies.md)
 
 <!-- activity:begin -->
 
