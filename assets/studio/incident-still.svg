@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="244" viewBox="0 0 480 244" role="img">
+<title>SOC Detection Lab</title>
+<rect x="1" y="1" width="478" height="242" rx="17" fill="#0a0e12" stroke="#36404b" stroke-width="2"/>
+<g fill="none" stroke="#8debc8" stroke-width="2.5" stroke-linejoin="round">
+<path class="route" d="M240 64V86H98Q90 86 90 94V122M240 86V122M240 86H382Q390 86 390 94V122"/>
+<rect x="223" y="30" width="34" height="34" rx="7"/>
+<rect x="73" y="122" width="34" height="34" rx="7"/>
+<rect x="223" y="122" width="34" height="34" rx="7"/>
+<rect x="373" y="122" width="34" height="34" rx="7"/>
+</g><circle cx="240" cy="86" r="6" fill="#98ffdb"/>
+<text x="26" y="214" font-family="system-ui,sans-serif" font-size="27" font-weight="600" letter-spacing="-.7" fill="#f4f8fc">SOC Detection Lab</text>
+<path d="M422 211l22-22m-21 0h21v21" fill="none" stroke-width="3" stroke="#99a9b9"/>
+</svg>

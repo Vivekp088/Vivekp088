@@ -1,19 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 290" width="480" height="290" role="img">
-<title>Investigate a simulated PowerShell alert</title>
-<defs>
-<linearGradient id="sky" x2="1" y2="1"><stop stop-color="#163849"/><stop offset="1" stop-color="#0a1427"/></linearGradient>
-<pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M0 26V0H26" fill="none" stroke="#7de1fb" opacity=".15"/></pattern>
-</defs>
-<rect width="480" height="290" rx="26" fill="url(#sky)"/>
-<path d="M0 40H480V190H0z" fill="url(#grid)"/>
-<g font-family="system-ui,sans-serif" fill="#f6fbff">
-<g fill="#82f1d3" font-family="monospace" font-size="16"><text x="25" y="36">01 / SOC LAB</text><text x="363" y="36">SIMULATED</text></g>
-<g fill="none" stroke="#8cd4dd" stroke-width="2"><path d="M101 125H238M238 75V133L370 87M238 133l145 17" stroke-dasharray="5 5"/>
-<circle cx="238" cy="133" r="37" opacity=".4"/><circle cx="238" cy="133" r="26" stroke="#ffb587" fill="#422e34"/>
-<circle cx="101" cy="125" r="18" fill="#0f2036"/><circle cx="238" cy="75" r="7" fill="#84ebdf"/><circle cx="370" cy="87" r="10" fill="#84ebdf"/><circle cx="383" cy="150" r="7" fill="#84ebdf"/>
-<path d="M94 119l6 6-6 6m9 0h6" stroke-width="3"/>
-<path d="M238 120v15m0 9v1" stroke="#ffbf96" stroke-linecap="round" stroke-width="5"/></g>
-<text x="24" y="220" font-weight="700" font-size="27" letter-spacing="-1">A suspicious command</text>
-<text x="24" y="256" font-size="18" fill="#b2dcee">Find the missing evidence</text>
-<path d="M411 244h34m-12-12 12 12-12 12" fill="none" stroke-width="3" stroke="#87f3e1"/>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="244" viewBox="0 0 480 244" role="img">
+<title>SOC Detection Lab</title><style>@media(prefers-reduced-motion:no-preference){.route{animation:send 2s ease-out 2}}@keyframes send{from{stroke-dasharray:6 14;stroke-dashoffset:60}to{stroke-dasharray:20 0;stroke-dashoffset:0}}</style>
+<rect x="1" y="1" width="478" height="242" rx="17" fill="#0a0e12" stroke="#36404b" stroke-width="2"/>
+<g fill="none" stroke="#8debc8" stroke-width="2.5" stroke-linejoin="round">
+<path class="route" d="M240 64V86H98Q90 86 90 94V122M240 86V122M240 86H382Q390 86 390 94V122"/>
+<rect x="223" y="30" width="34" height="34" rx="7"/>
+<rect x="73" y="122" width="34" height="34" rx="7"/>
+<rect x="223" y="122" width="34" height="34" rx="7"/>
+<rect x="373" y="122" width="34" height="34" rx="7"/>
+</g><circle cx="240" cy="86" r="6" fill="#98ffdb"/>
+<text x="26" y="214" font-family="system-ui,sans-serif" font-size="27" font-weight="600" letter-spacing="-.7" fill="#f4f8fc">SOC Detection Lab</text>
+<path d="M422 211l22-22m-21 0h21v21" fill="none" stroke-width="3" stroke="#99a9b9"/>
+</svg>

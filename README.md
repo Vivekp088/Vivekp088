@@ -1,19 +1,21 @@
-<a href="https://vivekp088.github.io/?case=security"><img src="assets/studio/console.svg" alt="Vivek Patel · IT operations, cybersecurity and automation · Open VivekOS" width="100%"></a>
+<a href="https://vivekp088.github.io/?view=terminal"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/studio/console-still.svg"><img src="assets/studio/console.svg" alt="Vivek Patel · IT operations, cybersecurity and automation · Open VivekOS" width="100%"></picture></a>
 
 <p align="center">
   <strong><a href="https://vivekp088.github.io/?view=terminal">VivekOS</a></strong>　 /　 <a href="https://vivekp088.github.io/brief/">Overview</a>　 /　 <a href="https://vivekp088.github.io/Vivek-Patel.pdf">Resume</a>　 /　 <a href="https://www.linkedin.com/in/vivekp08/">LinkedIn</a>　 /　 <a href="https://vivekp088.github.io/#contact">Contact</a>
 </p>
 
-I’m **Vivek Patel**. I help people get back into their accounts, troubleshoot networks and automate the checks I keep repeating. My labs let you try the same decisions with simulated data.
+I’m **Vivek Patel**. I work in IT operations and build security labs and motorsport tools. I like questions you can answer by following the evidence, whether it’s a PowerShell process or eight tenths of a second on a race track.
 
 **CompTIA A+ · Network+**　 /　 Rutgers University–New Brunswick
 
-## What would you check first?
+<!-- weekly:begin -->
+**This week** · [Trace a PowerShell alert](https://vivekp088.github.io/?case=security)
+<!-- weekly:end -->
 
-<a href="https://vivekp088.github.io/?case=security"><img src="assets/studio/incident.svg" width="49%" alt="Investigate a suspicious PowerShell command"></a>
-<a href="https://vivekp088.github.io/?case=pace"><img src="assets/studio/stint.svg" width="49%" alt="Decide whether to include the faster lap"></a>
+<a href="https://vivekp088.github.io/?case=security"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/studio/incident-still.svg"><img src="assets/studio/incident.svg" width="49%" alt="Investigate a suspicious PowerShell command"></picture></a>
+<a href="https://vivekp088.github.io/?case=pace"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/studio/stint-still.svg"><img src="assets/studio/stint.svg" width="49%" alt="Decide whether to include the faster lap"></picture></a>
 
-**Try one here.** An office laptop can reach a service by IP after a deployment, but the site name fails. Choose a first move.
+**A quick DNS puzzle.** An office laptop can reach a service by IP after a deployment, but the site name fails. Choose a first move.
 
 <details>
 <summary>Roll back the deployment</summary>
@@ -44,6 +46,18 @@ That’s where I’d start. In this case the office resolver reports no such nam
 | [F1 Race Intelligence](https://github.com/Vivekp088/f1-race-intelligence) | How does pit entry affect a pace comparison? | [Lap analysis](https://vivekp088.github.io/journal/pace/) |
 
 [Engineering notes](docs/engineering-notes.md)　 /　 [Case studies](docs/case-studies.md)　 /　 [Project pulse](https://vivekp088.github.io/brief/#activity)
+
+### Contribution trail
+
+<!-- profile-graphics:begin -->
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/generated/contributions-static.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/generated/contributions-dark.svg">
+  <img width="100%" alt="Vivek’s GitHub contributions" src="assets/generated/contributions.svg">
+</picture>
+
+<!-- profile-graphics:end -->
 
 <details>
 <summary><strong>Project summaries, demos and test results</strong></summary>
@@ -91,17 +105,3 @@ IBM Cybersecurity Analyst · Google Cybersecurity · Google IT Support
 Rutgers minor in Critical Intelligence Studies · [Security coursework](work/rutgers.md)
 
 </details>
-
-<!-- profile-graphics:begin -->
-
-<details>
-<summary>Contribution animation</summary>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/generated/contributions-dark.svg">
-  <img alt="Animated GitHub contribution history" src="assets/generated/contributions.svg">
-</picture>
-
-</details>
-
-<!-- profile-graphics:end -->
