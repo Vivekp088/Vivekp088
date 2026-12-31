@@ -8,7 +8,7 @@
 
 I troubleshoot Windows and Microsoft 365 issues, manage user access and build small labs around the decisions I make on the job.
 
-**CompTIA A+ and Network+** · Rutgers University–New Brunswick · [Experience and résumé](https://vivekp088.github.io/profile/)
+**CompTIA A+ and Network+** · Rutgers University–New Brunswick · [Experience](https://vivekp088.github.io/profile/) · [Resume](https://vivekp088.github.io/Vivek-Patel.pdf)
 
 ## You’re on call. What do you check first?
 
@@ -32,9 +32,18 @@ That’s my first move. I’d compare the office resolver with a working one and
 
 </details>
 
-[Try all three cases](https://vivekp088.github.io/triage/) · [Explore VivekOS](https://vivekp088.github.io/) · [Project field guide](docs/case-studies.md) · [Architecture](docs/case-studies.md#architecture)
+[Try all five cases](https://vivekp088.github.io/triage/) · [Explore VivekOS](https://vivekp088.github.io/) · [Project field guide](docs/case-studies.md) · [Architecture](docs/case-studies.md#architecture)
 
 [Engineering notes](docs/engineering-notes.md) · [Recent merges](https://github.com/pulls?q=is%3Apr+is%3Amerged+is%3Apublic+user%3AVivekp088+sort%3Aupdated-desc) · [Weekly checks](https://github.com/Vivekp088/Vivekp088/actions/workflows/health.yml)
+
+## Pick a challenge
+
+| If you like… | Make a decision | Follow the evidence |
+| --- | --- | --- |
+| IT support | [Does this disk need attention?](https://vivekp088.github.io/triage/#support) | [Work the ticket queue](https://vivekp088.github.io/work/tools/queue.html) |
+| Security | [Can you close a PowerShell alert?](https://vivekp088.github.io/triage/#security) | [Open the incident room](https://vivekp088.github.io/work/soc/shift.html) |
+| Analytics | [Which tickets count?](https://vivekp088.github.io/triage/#data) | [Trace the calculation](https://vivekp088.github.io/journal/queues/) |
+| Motorsport | [Should you keep the fastest lap?](https://vivekp088.github.io/triage/#pace) | [Read the lap analysis](https://vivekp088.github.io/journal/pace/) |
 
 ## Featured work · 10 projects
 
