@@ -1,77 +1,49 @@
-<a href="https://vivekp088.github.io/?case=support"><img src="assets/studio/console.svg" alt="Vivek Patel · Open the VivekOS case console" width="100%"></a>
-
+<a href="https://vivekp088.github.io/?case=security"><img src="assets/studio/console.svg" alt="Vivek Patel · IT operations, cybersecurity and automation · Open VivekOS" width="100%"></a>
 
 <p align="center">
-  <a href="https://vivekp088.github.io/"><strong>VivekOS</strong></a>　 /　 <a href="https://vivekp088.github.io/brief/">Recruiter view</a>　 /　 <a href="https://vivekp088.github.io/brief/#activity">Project pulse</a>　 /　 <a href="https://www.linkedin.com/in/vivekp08/">LinkedIn</a>　 /　 <a href="https://vivekp088.github.io/#contact">Contact</a>
+  <strong><a href="https://vivekp088.github.io/?view=terminal">VivekOS</a></strong>　 /　 <a href="https://vivekp088.github.io/brief/">Overview</a>　 /　 <a href="https://vivekp088.github.io/Vivek-Patel.pdf">Resume</a>　 /　 <a href="https://www.linkedin.com/in/vivekp08/">LinkedIn</a>　 /　 <a href="https://vivekp088.github.io/#contact">Contact</a>
 </p>
 
-# Vivek Patel · IT support & security
+I’m **Vivek Patel**. I help people get back into their accounts, troubleshoot networks and automate the checks I keep repeating. My labs let you try the same decisions with simulated data.
 
-I troubleshoot Windows and Microsoft 365 issues, manage user access and build small labs around the decisions I make on the job.
+**CompTIA A+ · Network+**　 /　 Rutgers University–New Brunswick
 
-**CompTIA A+ and Network+** · Rutgers University–New Brunswick · [Experience](https://vivekp088.github.io/profile/) · [Resume](https://vivekp088.github.io/Vivek-Patel.pdf)
+## What would you check first?
 
-## You’re on call. What do you check first?
+<a href="https://vivekp088.github.io/?case=security"><img src="assets/studio/incident.svg" width="49%" alt="Investigate a suspicious PowerShell command"></a>
+<a href="https://vivekp088.github.io/?case=pace"><img src="assets/studio/stint.svg" width="49%" alt="Decide whether to include the faster lap"></a>
 
-A deployment just finished. The service responds at its IP address, but an office laptop can’t resolve the site name.
+**Try one here.** An office laptop can reach a service by IP after a deployment, but the site name fails. Choose a first move.
 
 <details>
-<summary><strong>Roll back the release</strong></summary>
+<summary>Roll back the deployment</summary>
 
-I’d hold off. The application answered a direct check. Before interrupting it, I’d find out whether the laptop gets the right DNS answer.
+The timing makes the release suspicious. A rollback would affect every user, though, and the service still responds directly. I’d check what the office resolver returns first.
 
-[Try the outage simulator →](https://vivekp088.github.io/night/)
+[See what the office laptop sees →](https://vivekp088.github.io/?case=outage)
 
 </details>
 
 <details>
-<summary><strong>Compare DNS answers</strong></summary>
+<summary>Compare two DNS resolvers</summary>
 
-That’s my first move. I’d compare the office resolver with a working one and record both answers. Once the name resolves, I’d retest the site from the affected laptop.
+That’s where I’d start. In this case the office resolver reports no such name, while a backup returns an address. I’d compare the records and cache before changing the service.
 
-[Take the next case →](https://vivekp088.github.io/?case=support)
+[Run the lookup →](https://vivekp088.github.io/?case=outage) · [Trace a packet →](https://vivekp088.github.io/work/network/wire.html)
 
 </details>
 
-[Try all five cases](https://vivekp088.github.io/?case=support) · [Explore VivekOS](https://vivekp088.github.io/) · [Project field guide](docs/case-studies.md) · [Architecture](docs/case-studies.md#architecture)
+[Check a disk alert](https://vivekp088.github.io/?case=support)　 /　 [Audit a 95% score](https://vivekp088.github.io/?case=data)　 /　 [Explore all projects](https://vivekp088.github.io/apps/)
 
-[Engineering notes](docs/engineering-notes.md) · [Recent merges](https://github.com/pulls?q=is%3Apr+is%3Amerged+is%3Apublic+user%3AVivekp088+sort%3Aupdated-desc) · [Weekly checks](https://github.com/Vivekp088/Vivekp088/actions/workflows/health.yml)
+## Featured work
 
-## Choose your station
-
-| If you like… | Make a decision | Follow the evidence |
+| Project | What I tested | Evidence |
 | --- | --- | --- |
-| IT support | [Does this disk need attention?](https://vivekp088.github.io/?case=support) | [Work the ticket queue](https://vivekp088.github.io/work/tools/queue.html) |
-| Security | [Can you close a PowerShell alert?](https://vivekp088.github.io/?case=security) | [Open the incident room](https://vivekp088.github.io/work/soc/shift.html) |
-| Networking | [Why is the site unreachable?](https://vivekp088.github.io/?case=outage) | [Trace the packet](https://vivekp088.github.io/work/network/wire.html) |
-| Analytics | [Which tickets count?](https://vivekp088.github.io/?case=data) | [Trace the calculation](https://vivekp088.github.io/journal/queues/) |
-| Motorsport | [Should you keep the fastest lap?](https://vivekp088.github.io/?case=pace) | [Read the lap analysis](https://vivekp088.github.io/journal/pace/) |
+| [SOC Detection Lab](https://github.com/Vivekp088/soc-detection-lab) | When does a PowerShell event need more context? | [Classification results](https://github.com/Vivekp088/soc-detection-lab/blob/main/results.json) |
+| [IT Automation Toolkit](https://github.com/Vivekp088/it-automation-toolkit) | Can a policy change trigger an alert on an unchanged device? | [Policy tests](https://github.com/Vivekp088/it-automation-toolkit/blob/main/test_diagnostic_policy.py) |
+| [F1 Race Intelligence](https://github.com/Vivekp088/f1-race-intelligence) | How does pit entry affect a pace comparison? | [Lap analysis](https://vivekp088.github.io/journal/pace/) |
 
-<details>
-<summary><strong>Bonus round · Which driver is faster?</strong></summary>
-
-One driver clocks 87.4 seconds on a pit entry lap. Another clocks 88.2 seconds on a normal lap. I’d separate them before comparing pace because they covered different routes.
-
-[Change the lap filter](https://vivekp088.github.io/?case=pace) · [Read the engineering journal](https://vivekp088.github.io/journal/)
-
-</details>
-
-## Featured work · 10 projects
-
-<a href="https://github.com/Vivekp088/it-automation-toolkit"><img src="assets/studio/terminal.svg" width="49%" alt="IT Automation Toolkit"></a>
-<a href="https://github.com/Vivekp088/soc-detection-lab"><img src="assets/studio/security.svg" width="49%" alt="SOC Detection Lab"></a>
-
-<a href="https://github.com/Vivekp088/it-onboarding-simulator"><img src="assets/studio/onboarding.svg" width="49%" alt="IT Onboarding Simulator"></a>
-<a href="https://github.com/Vivekp088/service-desk-operations"><img src="assets/studio/desk.svg" width="49%" alt="Service Desk Operations"></a>
-
-<a href="https://github.com/Vivekp088/infrastructure-assurance"><img src="assets/studio/assurance.svg" width="49%" alt="Infrastructure Assurance"></a>
-<a href="https://github.com/Vivekp088/network-infrastructure-lab"><img src="assets/studio/lan.svg" width="49%" alt="Network Infrastructure Lab"></a>
-
-<a href="https://github.com/Vivekp088/network-monitoring-replay"><img src="assets/studio/latency.svg" width="49%" alt="Network Monitoring Replay"></a>
-<a href="https://github.com/Vivekp088/power-bi-service-desk"><img src="assets/studio/bi.svg" width="49%" alt="Service Desk Data Lab"></a>
-
-<a href="https://github.com/Vivekp088/laboratory-sample-validation"><img src="assets/studio/sample.svg" width="49%" alt="Laboratory Sample Validation"></a>
-<a href="https://github.com/Vivekp088/f1-race-intelligence"><img src="assets/studio/race.svg" width="49%" alt="F1 Race Intelligence"></a>
+[Engineering notes](docs/engineering-notes.md)　 /　 [Case studies](docs/case-studies.md)　 /　 [Project pulse](https://vivekp088.github.io/brief/#activity)
 
 <details>
 <summary><strong>Project summaries, demos and test results</strong></summary>
