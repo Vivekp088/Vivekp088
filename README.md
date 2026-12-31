@@ -1,8 +1,6 @@
 <a href="https://vivekp088.github.io/?view=terminal"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/studio/console-still.svg"><img src="assets/studio/console.svg" alt="Vivek Patel · IT operations, cybersecurity and automation · Open VivekOS" width="100%"></picture></a>
 
-<p align="center">
-  <strong><a href="https://vivekp088.github.io/?view=terminal">VivekOS</a></strong>　 /　 <a href="https://vivekp088.github.io/brief/">Overview</a>　 /　 <a href="https://vivekp088.github.io/Vivek-Patel.pdf">Resume</a>　 /　 <a href="https://www.linkedin.com/in/vivekp08/">LinkedIn</a>　 /　 <a href="https://vivekp088.github.io/#contact">Contact</a>
-</p>
+[Portfolio](https://vivekp088.github.io/) · [Projects](https://vivekp088.github.io/apps/) · [Labs](https://vivekp088.github.io/practice/) · [Build status](https://vivekp088.github.io/monitor/) · [F1 calendar](https://vivekp088.github.io/calendar/)
 
 I’m **Vivek Patel**. I work in IT operations and build tools for troubleshooting Windows, networks and access issues. I also use race data to explore how a single decision changes a lap.
 
@@ -23,7 +21,7 @@ I’m **Vivek Patel**. I work in IT operations and build tools for troubleshooti
 **This week** · [Trace a PowerShell alert](https://vivekp088.github.io/?case=security)
 <!-- weekly:end -->
 
-[Engineering labs](https://vivekp088.github.io/practice/) · [DNS terminal](https://vivekp088.github.io/?open=netlab) · [F1 calendar](https://vivekp088.github.io/calendar/)
+[Troubleshoot a DNS failure in the terminal](https://vivekp088.github.io/?open=netlab)
 
 <details>
 <summary>Try the DNS puzzle here on GitHub</summary>
@@ -69,7 +67,7 @@ flowchart TD
 
 ## Engineering activity
 
-[Engineering monitor](https://vivekp088.github.io/monitor/) · [Journal](https://vivekp088.github.io/journal/) · [Case studies](docs/case-studies.md)
+[Journal](https://vivekp088.github.io/journal/) · [Case studies](docs/case-studies.md)
 
 <!-- activity:begin -->
 
@@ -139,3 +137,5 @@ IBM Cybersecurity Analyst · Google Cybersecurity · Google IT Support
 Rutgers minor in Critical Intelligence Studies · [Security coursework](work/rutgers.md)
 
 </details>
+
+[Resume](https://vivekp088.github.io/Vivek-Patel.pdf) · [LinkedIn](https://www.linkedin.com/in/vivekp08/) · [Contact](https://vivekp088.github.io/#contact)
