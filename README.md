@@ -4,17 +4,35 @@
   <a href="https://vivekp088.github.io/"><strong>Portfolio</strong></a>　 /　 <a href="docs/case-studies.md">Demos and case studies</a>　 /　 <a href="https://www.linkedin.com/in/vivekp08/">LinkedIn</a>　 /　 <a href="https://vivekp088.github.io/#contact">Contact</a>
 </p>
 
-I work in IT support and business operations. My responsibilities include Windows endpoint troubleshooting, Microsoft 365 support, user access provisioning, and employee onboarding and offboarding.
+# Vivek Patel · IT support & security
 
-**CompTIA A+ and Network+** · Rutgers University–New Brunswick, B.A. in Information Technology and Informatics
+I troubleshoot Windows and Microsoft 365 issues, manage user access and build small labs around the decisions I make on the job.
 
-**Start here**　 [Triage a ticket](https://vivekp088.github.io/work/tools/queue.html) · [Investigate an alert](https://vivekp088.github.io/work/soc/shift.html) · [Project field guide](docs/case-studies.md) · [Architecture](docs/case-studies.md#architecture)
+**CompTIA A+ and Network+** · Rutgers University–New Brunswick · [Experience and résumé](https://vivekp088.github.io/profile/)
 
-## In development · [VivekOS](https://github.com/Vivekp088/vivekp088.github.io/blob/146c2cf106639556f3d5ead5f16648973b9e22b4/README.md#vivekos)
+## You’re on call. What do you check first?
 
-A service goes offline after a deployment. Would you roll back the release or check DNS first? I built [The Night Shift](https://github.com/Vivekp088/vivekp088.github.io/blob/146c2cf106639556f3d5ead5f16648973b9e22b4/night/night.js) so visitors can test a diagnosis, verify recovery and review what they missed.
+A deployment just finished. The service responds at its IP address, but an office laptop can’t resolve the site name.
 
-The desktop also includes **Mission Control** for arranging windows and **System Monitor** for inspecting browser performance. [Review the build and tests](https://github.com/Vivekp088/vivekp088.github.io/pull/35).
+<details>
+<summary><strong>Roll back the release</strong></summary>
+
+I’d hold off. The application answered a direct check. Before interrupting it, I’d find out whether the laptop gets the right DNS answer.
+
+[Try the outage simulator →](https://vivekp088.github.io/night/)
+
+</details>
+
+<details>
+<summary><strong>Compare DNS answers</strong></summary>
+
+That’s my first move. I’d compare the office resolver with a working one and record both answers. Once the name resolves, I’d retest the site from the affected laptop.
+
+[Take the next case →](https://vivekp088.github.io/triage/#support)
+
+</details>
+
+[Try all three cases](https://vivekp088.github.io/triage/) · [Explore VivekOS](https://vivekp088.github.io/) · [Project field guide](docs/case-studies.md) · [Architecture](docs/case-studies.md#architecture)
 
 [Engineering notes](docs/engineering-notes.md) · [Recent merges](https://github.com/pulls?q=is%3Apr+is%3Amerged+is%3Apublic+user%3AVivekp088+sort%3Aupdated-desc) · [Weekly checks](https://github.com/Vivekp088/Vivekp088/actions/workflows/health.yml)
 
