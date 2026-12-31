@@ -4,7 +4,9 @@
   <strong><a href="https://vivekp088.github.io/?view=terminal">VivekOS</a></strong>　 /　 <a href="https://vivekp088.github.io/brief/">Overview</a>　 /　 <a href="https://vivekp088.github.io/Vivek-Patel.pdf">Resume</a>　 /　 <a href="https://www.linkedin.com/in/vivekp08/">LinkedIn</a>　 /　 <a href="https://vivekp088.github.io/#contact">Contact</a>
 </p>
 
-I’m **Vivek Patel**. I work in IT operations and build security labs and motorsport tools. I like questions you can answer by following the evidence, whether it’s a PowerShell process or eight tenths of a second on a race track.
+I’m **Vivek Patel**. I work in IT operations. I build small labs around questions I want to test. Why does a laptop keep calling the old server? When does a fresh set of tyres pay for a pit stop?
+
+[Open the DNS terminal](https://vivekp088.github.io/?open=netlab) · [Try six hands-on labs](https://vivekp088.github.io/practice/) · [F1 calendar](https://vivekp088.github.io/calendar/) · [Engineering monitor](https://vivekp088.github.io/monitor/)
 
 **CompTIA A+ · Network+**　 /　 Rutgers University–New Brunswick
 
@@ -37,6 +39,23 @@ That’s where I’d start. In this case the office resolver reports no such nam
 
 [Check a disk alert](https://vivekp088.github.io/?case=support)　 /　 [Audit a 95% score](https://vivekp088.github.io/?case=data)　 /　 [Explore all projects](https://vivekp088.github.io/apps/)
 
+<details>
+<summary>Follow the DNS ticket through the lab</summary>
+
+```mermaid
+flowchart TD
+  A[Portal fails by name] --> B{New IP responds?}
+  B -->|No| C[Check the network path]
+  B -->|Yes| D[Compare the cache with the resolver]
+  D --> E{Local address outdated?}
+  E -->|Yes| F[Clear the simulated cache and retest]
+  E -->|No| G[Inspect the application response]
+```
+
+[Try it in VivekOS](https://vivekp088.github.io/?open=netlab) · [Read the explanation](https://vivekp088.github.io/journal/#cache)
+
+</details>
+
 ## Featured work
 
 | Project | What I tested | Evidence |
@@ -46,6 +65,18 @@ That’s where I’d start. In this case the office resolver reports no such nam
 | [F1 Race Intelligence](https://github.com/Vivekp088/f1-race-intelligence) | How does pit entry affect a pace comparison? | [Lap analysis](https://vivekp088.github.io/journal/pace/) |
 
 [Engineering notes](docs/engineering-notes.md)　 /　 [Case studies](docs/case-studies.md)　 /　 [Project pulse](https://vivekp088.github.io/brief/#activity)
+
+### From my workbench
+
+<!-- activity:begin -->
+
+- [f1-race-intelligence](https://github.com/Vivekp088/f1-race-intelligence) · pushed 2026-12-31 UTC
+- [soc-detection-lab](https://github.com/Vivekp088/soc-detection-lab) · pushed 2026-12-29 UTC
+- [power-bi-service-desk](https://github.com/Vivekp088/power-bi-service-desk) · pushed 2026-12-29 UTC
+
+<!-- activity:end -->
+
+[All public repositories](https://vivekp088.github.io/apps/#repos) · [Upcoming projects](https://vivekp088.github.io/apps/#coming-soon)
 
 ### Contribution trail
 
