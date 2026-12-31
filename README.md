@@ -1,7 +1,8 @@
-<img src="assets/studio/horizon.svg" alt="Vivek Patel — IT operations, security and data, New Jersey" width="100%">
+<a href="https://vivekp088.github.io/?case=support"><img src="assets/studio/console.svg" alt="Vivek Patel · Open the VivekOS case console" width="100%"></a>
+
 
 <p align="center">
-  <a href="https://vivekp088.github.io/"><strong>Portfolio</strong></a>　 /　 <a href="docs/case-studies.md">Demos and case studies</a>　 /　 <a href="https://www.linkedin.com/in/vivekp08/">LinkedIn</a>　 /　 <a href="https://vivekp088.github.io/#contact">Contact</a>
+  <a href="https://vivekp088.github.io/"><strong>VivekOS</strong></a>　 /　 <a href="https://vivekp088.github.io/brief/">Recruiter view</a>　 /　 <a href="https://vivekp088.github.io/brief/#activity">Project pulse</a>　 /　 <a href="https://www.linkedin.com/in/vivekp08/">LinkedIn</a>　 /　 <a href="https://vivekp088.github.io/#contact">Contact</a>
 </p>
 
 # Vivek Patel · IT support & security
@@ -28,22 +29,32 @@ I’d hold off. The application answered a direct check. Before interrupting it,
 
 That’s my first move. I’d compare the office resolver with a working one and record both answers. Once the name resolves, I’d retest the site from the affected laptop.
 
-[Take the next case →](https://vivekp088.github.io/triage/#support)
+[Take the next case →](https://vivekp088.github.io/?case=support)
 
 </details>
 
-[Try all five cases](https://vivekp088.github.io/triage/) · [Explore VivekOS](https://vivekp088.github.io/) · [Project field guide](docs/case-studies.md) · [Architecture](docs/case-studies.md#architecture)
+[Try all five cases](https://vivekp088.github.io/?case=support) · [Explore VivekOS](https://vivekp088.github.io/) · [Project field guide](docs/case-studies.md) · [Architecture](docs/case-studies.md#architecture)
 
 [Engineering notes](docs/engineering-notes.md) · [Recent merges](https://github.com/pulls?q=is%3Apr+is%3Amerged+is%3Apublic+user%3AVivekp088+sort%3Aupdated-desc) · [Weekly checks](https://github.com/Vivekp088/Vivekp088/actions/workflows/health.yml)
 
-## Pick a challenge
+## Choose your station
 
 | If you like… | Make a decision | Follow the evidence |
 | --- | --- | --- |
-| IT support | [Does this disk need attention?](https://vivekp088.github.io/triage/#support) | [Work the ticket queue](https://vivekp088.github.io/work/tools/queue.html) |
-| Security | [Can you close a PowerShell alert?](https://vivekp088.github.io/triage/#security) | [Open the incident room](https://vivekp088.github.io/work/soc/shift.html) |
-| Analytics | [Which tickets count?](https://vivekp088.github.io/triage/#data) | [Trace the calculation](https://vivekp088.github.io/journal/queues/) |
-| Motorsport | [Should you keep the fastest lap?](https://vivekp088.github.io/triage/#pace) | [Read the lap analysis](https://vivekp088.github.io/journal/pace/) |
+| IT support | [Does this disk need attention?](https://vivekp088.github.io/?case=support) | [Work the ticket queue](https://vivekp088.github.io/work/tools/queue.html) |
+| Security | [Can you close a PowerShell alert?](https://vivekp088.github.io/?case=security) | [Open the incident room](https://vivekp088.github.io/work/soc/shift.html) |
+| Networking | [Why is the site unreachable?](https://vivekp088.github.io/?case=outage) | [Trace the packet](https://vivekp088.github.io/work/network/wire.html) |
+| Analytics | [Which tickets count?](https://vivekp088.github.io/?case=data) | [Trace the calculation](https://vivekp088.github.io/journal/queues/) |
+| Motorsport | [Should you keep the fastest lap?](https://vivekp088.github.io/?case=pace) | [Read the lap analysis](https://vivekp088.github.io/journal/pace/) |
+
+<details>
+<summary><strong>Bonus round · Which driver is faster?</strong></summary>
+
+One driver clocks 87.4 seconds on a pit entry lap. Another clocks 88.2 seconds on a normal lap. I’d separate them before comparing pace because they covered different routes.
+
+[Change the lap filter](https://vivekp088.github.io/?case=pace) · [Read the engineering journal](https://vivekp088.github.io/journal/)
+
+</details>
 
 ## Featured work · 10 projects
 
