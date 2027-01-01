@@ -24,6 +24,11 @@ I removed a route in a simulated office. My first test missed the fault because 
 **[F1 Race Intelligence](https://github.com/Vivekp088/f1-race-intelligence)** · [Compare two laps](https://vivekp088.github.io/?case=pace)<br>
 I use Python to compare laps and check whether traffic or a pit stop explains a gap between drivers.
 
+### Open source
+
+- [ING](https://github.com/uniqueopensource/ING/pull/32) · I changed the validator so you can see several task errors in one run.
+- [Unique SheetReview](https://github.com/uniqueopensource/unique-sheetreview/pull/36) · I fixed a CSV import that read the whole header as one column when the file used semicolons or tabs.
+
 ## On the job
 
 During my Amazon internship, I used **SQL, Excel and Power BI** to investigate recurring defects across 15+ quality audits. At Amerise, I use **Odoo** to track orders, invoices and supplier follow-ups.
