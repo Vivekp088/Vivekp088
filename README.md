@@ -2,33 +2,40 @@
 
 [Portfolio](https://vivekp088.github.io/)　[Resume](https://vivekp088.github.io/Vivek-Patel.pdf)　[LinkedIn](https://www.linkedin.com/in/vivekp08/)　[Contact](https://vivekp088.github.io/#contact)
 
-**Hi, I’m Vivek.** I work in IT support. My favorite part of a tricky ticket is the moment someone says, “Wait, it works on *this* laptop.” Now we have something to compare.
+**Hi, I’m Vivek.** My favorite part of a tricky support ticket is hearing, “Wait, it works on *this* laptop.” Now we have something to compare.
 
-I help people with Windows, Microsoft 365 and network issues. After hours, I like to recreate the parts I didn’t quite understand. Sometimes that turns into a PowerShell script. Sometimes it’s a diagram I wish I’d had the first time around.
+I help people troubleshoot Windows, Microsoft 365 and network issues. When I get something working but can’t quite explain why, I try to recreate it in a lab. That’s how a lot of these projects start.
 
-I’m learning to ask better questions before I reach for a fix. If you’d try a different first step in one of these labs, I’d love to hear why.
+## In the field
+
+<a href="https://vivekp088.github.io/Vivek-Patel.pdf"><img src="assets/studio/experience.svg" alt="Resume covering 150+ client installations, 15+ quality audits and a five-person analytics team" width="100%"></a>
+
+- **Network installations** · I worked on 150+ client installations as part of a two-person crew. I set up routers, switches and Wi-Fi and showed customers how to recover a lost connection.
+- **Amazon** · I completed 15+ quality audits during my internship, using Excel, SQL and Power BI to trace recurring defects.
+- **Rutgers × Infragistics** · I coordinated a five-person analytics team and built dashboards around questions our partners needed answered.
+- **Amerise Pharmaceuticals** · I standardized shared trackers and checklists with my team. Repeat follow-ups fell by about 20% in the workflows we tracked.
 
 ## Featured work
 
 **[SOC Detection Lab](https://github.com/Vivekp088/soc-detection-lab)**　`Wazuh` `Sysmon`<br>
 Who started PowerShell? I built eight simulated cases to practice tracing an alert back to its parent process. In three of them, I still needed more context.<br>
-[Investigate an alert →](https://vivekp088.github.io/work/soc/shift.html)
+[Investigate an alert](https://vivekp088.github.io/work/soc/shift.html)
 
 **[IT Automation Toolkit](https://github.com/Vivekp088/it-automation-toolkit)**　`PowerShell` `Python`<br>
 Would you open a ticket for a laptop with 15% free space? I kept the reading fixed and changed the warning threshold so you can see what the policy decides.<br>
-[Try the ticket queue →](https://vivekp088.github.io/work/tools/queue.html)
+[Try the ticket queue](https://vivekp088.github.io/work/tools/queue.html)
 
 **[Network Infrastructure Lab](https://github.com/Vivekp088/network-infrastructure-lab)**　`VLANs` `DNS`<br>
 A guest can get online. Can they also reach a staff computer? I mapped a small office network so you can follow the packet to the exact point where access stops.<br>
-[Trace a packet →](https://vivekp088.github.io/work/network/wire.html)
+[Trace a packet](https://vivekp088.github.io/work/network/wire.html)
 
 **[F1 Race Intelligence](https://github.com/Vivekp088/f1-race-intelligence)**　`Python` `Telemetry`<br>
 I love the little mysteries in a race. In this example, a driver lost eight tenths. Was it pace, or did one car take the pit entry? I built a comparison so you can check my reasoning.<br>
-[Compare two laps →](https://vivekp088.github.io/?case=pace)
+[Compare two laps](https://vivekp088.github.io/?case=pace)
 
 ## Technical skills
 
-**CompTIA A+ · Network+**　Rutgers University–New Brunswick
+**CompTIA A+ · Network+**　[Education and training](https://vivekp088.github.io/profile/#education)
 
 - **Support and infrastructure** · Windows, Microsoft 365, Linux, DNS, DHCP
 - **Detection and automation** · Wazuh, Sigma, Wireshark, PowerShell, Python
@@ -36,10 +43,12 @@ I love the little mysteries in a race. In this example, a driver lost eight tent
 
 ## Recent lab results
 
+If you’d check something else first, I’d love to hear why.
+
 | Experiment | What I found |
 | --- | --- |
 | [PowerShell triage](https://github.com/Vivekp088/soc-detection-lab/blob/main/results.json) | All 8 simulated events matched their expected labels. Three lacked enough context for a verdict. |
-| [Service desk SLA](https://github.com/Vivekp088/power-bi-service-desk/blob/main/benchmark.csv) | 421 of 545 resolved tickets met the target (77.2%). I excluded 55 open tickets from the synthetic dataset. |
+| [Enterprise Data Lab](https://github.com/Vivekp088/enterprise-data-lab) | [421 of 545 resolved tickets](https://github.com/Vivekp088/enterprise-data-lab/blob/main/benchmark.csv) met the target (77.2%). I excluded 55 open tickets from the synthetic dataset. |
 
 <a href="docs/evidence.md">Methods and limitations</a>
 
@@ -68,7 +77,7 @@ flowchart TD
 
 ### More projects
 
-[Power BI Service Desk](https://github.com/Vivekp088/power-bi-service-desk) · [Infrastructure Assurance](https://github.com/Vivekp088/infrastructure-assurance) · [Cookie Consent Lab](https://github.com/Vivekp088/cookie-consent-lab) · [Onboarding Simulator](https://github.com/Vivekp088/it-onboarding-simulator)
+[Enterprise Data Lab](https://github.com/Vivekp088/enterprise-data-lab) · [Infrastructure Assurance](https://github.com/Vivekp088/infrastructure-assurance) · [Cookie Consent Lab](https://github.com/Vivekp088/cookie-consent-lab) · [Onboarding Simulator](https://github.com/Vivekp088/it-onboarding-simulator)
 
 [Project catalog](docs/project-catalog.md) · [Case studies](docs/case-studies.md) · [Rutgers security coursework](work/rutgers.md) · [All demos](https://vivekp088.github.io/apps/)
 
