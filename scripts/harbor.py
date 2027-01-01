@@ -90,7 +90,7 @@ def render(period, sky, week, light=False, motion=True):
         outside.append('<g class="fall" stroke="#f5fbff" stroke-linecap="round" opacity=".74">')
         for _ in range(205):
             x,y = rng.randrange(1080),rng.randrange(335)
-            if x < 417 and y < 170:
+            if x < 417 and y < 231:
                 continue
             line = 'l-3 10' if sky == "rain" else 'h.1'
             width = 1.6 if sky == "rain" else rng.choice([3,4,6])
