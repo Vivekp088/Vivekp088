@@ -46,8 +46,10 @@ def validate():
         for tree in (a, b):
             assert not any(e.tag in {SVG+"script", SVG+"foreignObject"} for e in tree.iter())
             assert all(not k.lower().startswith("on") for e in tree.iter() for k in e.attrib)
-    assert readme.count("<!-- profile-graphics:begin -->") == 1
-    assert readme.count("<!-- profile-graphics:end -->") == 1
+    if re.search(r"<!--\s*(weekly|activity|profile-graphics):|contributions(?:-dark|-static)?\.svg", readme):
+        raise ValueError("Retired generated README content")
+    for asset in (ROOT / "assets").rglob("*.svg"):
+        assert ET.parse(asset).getroot().tag == SVG + "svg", asset
     catalog = json.loads((ROOT / "docs/project-catalog.json").read_text())["projects"]
     inventory = json.loads((ROOT / "docs/repository-inventory.json").read_text())["repositories"]
     names = {p["name"] for p in catalog}
