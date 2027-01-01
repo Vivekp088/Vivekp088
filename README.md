@@ -2,21 +2,23 @@
 
 [Portfolio](https://vivekp088.github.io/)　[Resume](https://vivekp088.github.io/Vivek-Patel.pdf)　[LinkedIn](https://www.linkedin.com/in/vivekp08/)　[Contact](https://vivekp088.github.io/#contact)
 
-**The site loads by IP. Would you restart the server?** <a href="https://vivekp088.github.io/triage/#outage">Try the DNS case →</a>
+I’m Vivek. At Amerise Pharmaceuticals, I coordinate orders and shipments, and I help coworkers when they can’t sign in to Microsoft 365.
 
-I’m Vivek. I’ve worked on **150+ client installations** as part of a two-person crew. Before we pack up, I walk the customer through the setup and what to check if the Wi-Fi drops.
+I also install networks with a teammate. Before we leave, I walk the customer through what to check if their Wi-Fi drops.
 
-At Amerise Pharmaceuticals, I help coworkers set up devices and troubleshoot Microsoft 365 alongside my work coordinating orders and shipments.
+<a href="https://vivekp088.github.io/triage/#outage">Try the DNS case above</a> or <a href="#dns-answer">see how I’d check it</a>.
 
 **CompTIA A+ and Network+** · Rutgers University–New Brunswick · <a href="https://vivekp088.github.io/profile/#career">Work history</a>
 
 ## Featured work
 
 **[SOC Detection Lab](https://github.com/Vivekp088/soc-detection-lab)** · [Investigate an alert](https://vivekp088.github.io/work/soc/shift.html)<br>
-I used Wazuh and Sysmon to review eight simulated alerts. Three lacked enough context to clear.
+Three of eight simulated alerts came back as “unknown.” The logs didn’t have enough detail to tell me what happened.
 
 **[IT Automation Toolkit](https://github.com/Vivekp088/it-automation-toolkit)** · [Compare the thresholds](work/threshold.md)<br>
-I packaged my ticket checks for PowerShell and Python. You can try them on a sample laptop or compare two copies of a file.
+One sample laptop passed a disk check and triggered a warning in another. The only difference was the warning threshold.
+
+[![A disk with 15% free passes a 15% threshold and needs review at 20%.](assets/studio/disk.svg)](work/threshold.md)
 
 **[Network Infrastructure Lab](https://github.com/Vivekp088/network-infrastructure-lab)** · [Trace the packet](https://vivekp088.github.io/work/network/wire.html)<br>
 I removed a route in a simulated office. My first test missed the fault because the router still had a default route.
@@ -26,25 +28,26 @@ I use Python to compare laps and check whether traffic or a pit stop explains a 
 
 ### Open source
 
-- [ING](https://github.com/uniqueopensource/ING/pull/32) · I changed the validator so you can see several task errors in one run.
-- [Unique SheetReview](https://github.com/uniqueopensource/unique-sheetreview/pull/36) · I fixed a CSV import that read the whole header as one column when the file used semicolons or tabs.
+- [ING](https://github.com/uniqueopensource/ING/pull/32) · The validator now reports several task errors in one run.
+- [Unique SheetReview](https://github.com/uniqueopensource/unique-sheetreview/pull/36) · Fixed a CSV reader that treated a whole row of tab-separated headers as one column.
 
 ## On the job
 
-During my Amazon internship, I used **SQL, Excel and Power BI** to investigate recurring defects across 15+ quality audits. At Amerise, I use **Odoo** to track orders, invoices and supplier follow-ups.
+During my Amazon internship, I looked for defects that kept turning up across quality audits. I used SQL, Excel and Power BI to check the records and wrote down what the next shift needed to look for.
 
 ## Asteron Supply
 
 [Explore the dashboard](https://vivekp088.github.io/work/bi/enterprise/) · [Follow order 4112](https://vivekp088.github.io/work/bi/enterprise/#guide) · [Compare models](https://vivekp088.github.io/work/bi/enterprise/#ml) · [Source](https://github.com/Vivekp088/enterprise-data-lab)
 
-I built a purchasing and service desk workspace where you can trace an $800 invoice discrepancy from a support ticket to the accounting journal. I used SQL to reconcile the records and compared four ways to flag tickets at risk of missing a deadline.
+The sample order was for 50 sensors. The supplier billed for 52. At $400 each, that left an $800 difference to trace from the ticket to the journal entry.
 
 ## Why did the same report say 70.2% and 77.2%?
 
-I counted 421 tickets resolved on time in a simulated service desk. Dividing by all 600 tickets gave me 70.2%. Excluding 55 open tickets raised it to 77.2%. [Check the calculation](https://vivekp088.github.io/journal/queues/)
+In my sample queue, 421 tickets were resolved on time. That’s 70.2% of all 600 tickets, or 77.2% of the 545 that were closed. [Check the calculation](https://vivekp088.github.io/journal/queues/)
 
 <a href="docs/evidence.md">Test records</a> · [Project catalog](docs/project-catalog.md) · [Case studies](docs/case-studies.md)
 
+<a id="dns-answer"></a>
 <details>
 <summary>My answer to the DNS case</summary>
 
@@ -74,8 +77,8 @@ flowchart TD
 
 [Download DeskChecks](https://github.com/Vivekp088/it-automation-toolkit/releases/tag/v2.2.0) · [Public roadmap](https://github.com/users/Vivekp088/projects/2)
 
-<img src="assets/studio/restore.gif" width="100%" alt="A CSV restore with the right file size and the wrong quantity. The second comparison matches.">
+[Watch the restore check](assets/studio/restore.gif) · Two files can be the same size and still have different quantities.
 
-- [Why did one disk report pass and the other fail?](work/threshold.md) The percentage on screen rounds up before you see it.
+- [Why did one disk report pass and the other fail?](work/threshold.md) Compare the raw reading with the warning threshold.
 - [The file size matches. Why is the order wrong?](https://github.com/Vivekp088/it-automation-toolkit/blob/main/docs/troubleshooting/restore.md) A one-digit change in a restored CSV.
 - [The print alert disappeared. Can I close the ticket?](https://github.com/Vivekp088/it-automation-toolkit/blob/main/docs/troubleshooting/spooler.md) Three snapshots of the Windows Print Spooler.

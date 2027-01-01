@@ -3,20 +3,23 @@
 <defs>
 <linearGradient id="ink" x2="1" y2=".65"><stop stop-color="#0b1423"/><stop offset="1" stop-color="#15283c"/></linearGradient>
 <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#a6d3ff" opacity=".16"/></pattern>
-</defs>
+<radialGradient id="bloom"><stop stop-color="#2acabc" stop-opacity=".18"/><stop offset="1" stop-color="#2acabc" stop-opacity="0"/></radialGradient>
+<clipPath id="edge"><rect width="1000" height="365" rx="28"/></clipPath></defs>
 <rect width="1000" height="365" rx="28" fill="url(#ink)"/>
 <rect width="1000" height="365" rx="28" fill="url(#grid)"/>
+<g clip-path="url(#edge)"><ellipse fill="url(#bloom)" cx="110" cy="285" rx="310" ry="256"/>
+<path stroke="#82ebda" opacity=".65" stroke-width="3" fill="none" d="M686 46h31l6-9 7 19 11-36 10 49 11-23h41"/></g>
 <g font-family="Arial, sans-serif" fill="#f5f8ff">
 <text x="40" y="56" font-size="33" font-weight="bold">Vivek Patel</text>
 <text x="956" y="54" font-size="23" text-anchor="end" fill="#96e1ff" letter-spacing="2">DNS LAB</text>
-<text x="38" y="126" font-size="49" font-weight="bold" letter-spacing="-1.4">One website. Two different answers.</text>
+<text x="38" y="126" font-size="46" font-weight="bold" letter-spacing="-1.4">Why does the site only load by IP?</text>
 <g fill="none" stroke="#8babc8" stroke-width="4">
 <rect x="60" y="201" width="128" height="90" rx="10"/><path d="M42 303h163l-9 8H51Z"/>
 <path d="M96 230l18 16-18 16m26 0h27" stroke="#e7f3ff"/>
-<path class="flow" d="M188 246H250Q269 246 269 227V211Q269 192 288 192H341M188 246H250Q269 246 269 265V281Q269 300 288 300H341" stroke-dasharray="12 10"/>
+<path class="flow" d="M188 246H250Q269 246 269 227V211Q269 192 288 192H341M188 246H250Q269 246 269 265V281Q269 300 288 300H341" stroke-dasharray="8 12" stroke-linecap="round" stroke="#a8e6fe"/>
 </g>
-<rect x="341" y="155" width="618" height="75" rx="18" fill="#322631" stroke="#9c6455"/>
-<rect x="341" y="262" width="618" height="75" rx="18" fill="#103435" stroke="#34756d"/>
+<rect class="office" x="341" y="155" width="618" height="75" rx="18" fill="#322631" stroke="#9c6455"/>
+<rect class="backup" x="341" y="262" width="618" height="75" rx="18" fill="#103435" stroke="#34756d"/>
 <g font-size="32"><text x="370" y="204">Office DNS</text><text x="370" y="311">Backup DNS</text>
 <g text-anchor="end" font-family="monospace" font-weight="bold"><text x="928" y="204" fill="#ffb791">NXDOMAIN</text><text x="928" y="311" fill="#79f1cb">192.0.2.18</text></g></g></g>
 </svg>
