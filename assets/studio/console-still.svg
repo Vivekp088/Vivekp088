@@ -1,35 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 260" width="1000" height="260" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 240" width="1080" height="240" role="img">
 <title>Vivek Patel · IT operations, security and automation</title>
 <defs>
- <radialGradient id="sky" cx="79%" cy="62%" r="58%"><stop stop-color="#ffc587"/><stop offset=".2" stop-color="#e47675"/><stop offset=".48" stop-color="#574287"/><stop offset=".8" stop-color="#18294f"/><stop offset="1" stop-color="#0b1529"/></radialGradient>
- <linearGradient id="shade"><stop stop-color="#071120"/><stop offset=".36" stop-color="#071120" stop-opacity=".95"/><stop offset=".7" stop-color="#071120" stop-opacity="0"/></linearGradient>
- <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#fffad9"/><stop offset="1" stop-color="#ffad68"/></linearGradient>
- <clipPath id="screen"><rect width="1000" height="260" rx="23"/></clipPath>
- <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" stroke="#98ceff" opacity=".05" fill="none"/></pattern>
- <path id="tree" d="M0 0l-5 20 3-2-7 18 5-3-8 20h24L4 33l5 3-7-18 3 2Z"/>
+<linearGradient id="bg"><stop stop-color="#091122"/><stop offset="1" stop-color="#142749"/></linearGradient>
+<linearGradient id="wire"><stop stop-color="#63baff"/><stop offset=".5" stop-color="#57f3d0"/><stop offset="1" stop-color="#c6a4ff"/></linearGradient>
+<pattern id="grid" width="80" height="40" patternUnits="userSpaceOnUse"><path d="M0 20 40 0 80 20 40 40Z" stroke="#7eb1e6" fill="none" opacity=".14"/></pattern>
 </defs>
-<g clip-path="url(#screen)">
- <rect width="1000" height="260" fill="url(#sky)"/>
- <g fill="#ffefd6"><circle cx="724" cy="35" r="1.5"/><circle cx="558" cy="65" r="1"/><circle cx="655" cy="43" r="2"/><circle cx="906" cy="42" r="1"/><circle cx="595" cy="24" r="1"/><circle cx="941" cy="24" r="1.6"/><circle cx="847" cy="18" r="1"/><circle cx="619" cy="77" r="1"/></g>
- <circle cx="795" cy="130" r="68" fill="url(#sun)"/>
- <path d="M600 99l84-4 65 4zm220-13 75-4 52 4zm-117 30 175-2-25 3z" fill="#ffdfbb"/>
- <path d="M420 70l172 23 104 54 47-20 60 31 63-41 24 5 110-57v158H400Z" fill="#7d5083"/>
- <path d="M452 49l120 41 43-10 115 72 40 22 99-32 41-41 90-45v175H450Z" fill="#3b3768"/>
- <path d="M522 107l97 19 146 51 123-27 112-62v122H500Z" fill="#1e2950"/>
- <path d="M0 95l540 7 90 49 130 29 153-31 87-23v134H0Z" fill="#0a162c"/>
- <g fill="#0a162c"><use href="#tree" transform="translate(960 37) scale(2)"/><use href="#tree" x="928" y="97"/><use href="#tree" transform="translate(997 10) scale(2.6)"/><use href="#tree" x="900" y="107"/><use href="#tree" x="617" y="104"/><use href="#tree" transform="translate(570 55) scale(1.8)"/></g>
- <path d="M772 178Q951 192 763 203T777 276H552Q501 213 715 200T772 178" fill="#253958"/>
- <g fill="none" stroke-linecap="round">
-  <path d="M772 178Q951 192 763 203T777 276" stroke="#ff8663" stroke-width="3"/>
-  <path d="M772 178Q921 190 715 200T552 276" stroke="#75f4db" stroke-width="3"/>
-  <path class="signal" d="M772 178Q951 192 763 203T777 276" stroke="#fff6ce" stroke-width="5" stroke-dasharray="15 700"/>
-  <path d="M796 181Q915 194 730 202T628 269" stroke="#dce7ff" stroke-dasharray="8 13" stroke-width="1.6"/>
- </g>
- <rect width="1000" height="260" fill="url(#shade)"/>
- <rect width="1000" height="260" fill="url(#grid)"/>
- <text x="52" y="64" font-family="monospace" font-size="21" fill="#85f4da">vivek@os ~ $ whoami</text>
- <rect class="caret" x="298" y="45" width="11" height="22" fill="#85f4da"/>
- <text x="48" y="150" font-family="Arial, sans-serif" font-size="80" font-weight="700" letter-spacing="-3" fill="#fbfcff">Vivek Patel</text>
- <text x="52" y="203" font-family="Arial, sans-serif" font-size="25" fill="#d3e3ff">IT operations · Security · Automation</text>
-</g>
-</svg>
+<rect width="1080" height="240" rx="20" fill="url(#bg)"/><path d="M546 0H1060Q1080 0 1080 20V220Q1080 240 1060 240H546Z" fill="url(#grid)"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<text x="44" y="113" fill="#f5faff" font-weight="700" font-size="78" letter-spacing="-3">Vivek Patel</text>
+<text x="48" y="169" fill="#c1d7ed" font-size="28">IT operations · Security · Automation</text></g>
+<path d="M48 201h102" stroke="#54e5d2" stroke-width="5" stroke-linecap="round"/>
+<g transform="translate(652,146)" stroke="#65bcff" stroke-width="2" stroke-linejoin="round"><path d="M-68 0V22L0 56 68 22V0" fill="#0b1729"/><path d="M-68 0L0 -34 68 0 0 34Z" fill="#183155"/><path d="M-38 0L0 -19 38 0 0 19Z" fill="#65bcff" opacity=".25"/><path d="M-51 20l19 9" stroke-width="4"/><circle r="7" fill="#65bcff"/></g><g transform="translate(817,84)" stroke="#56efd3" stroke-width="2" stroke-linejoin="round"><path d="M-68 0V22L0 56 68 22V0" fill="#0b1729"/><path d="M-68 0L0 -34 68 0 0 34Z" fill="#183155"/><path d="M-38 0L0 -19 38 0 0 19Z" fill="#56efd3" opacity=".25"/><path d="M-51 20l19 9" stroke-width="4"/><circle r="7" fill="#56efd3"/></g><g transform="translate(978,153)" stroke="#bcabff" stroke-width="2" stroke-linejoin="round"><path d="M-68 0V22L0 56 68 22V0" fill="#0b1729"/><path d="M-68 0L0 -34 68 0 0 34Z" fill="#183155"/><path d="M-38 0L0 -19 38 0 0 19Z" fill="#bcabff" opacity=".25"/><path d="M-51 20l19 9" stroke-width="4"/><circle r="7" fill="#bcabff"/></g><path d="M652 146L736 104 749 110.5 817 76.5 905 120.5 913 116.5 978 149" fill="none" stroke="url(#wire)" stroke-width="3" stroke-linejoin="round"/></svg>
