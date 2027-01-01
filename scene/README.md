@@ -12,7 +12,7 @@ The key has three digits. The first is 7. The other two are 9 and 1, smaller one
 <details>
 <summary>One more thing to find</summary>
 
-Look closely at the coffee cup on the desk. This week it has a **anchor**.
+Look closely at the coffee cup on the desk. This week’s symbol is the **anchor**.
 
 </details>
 
