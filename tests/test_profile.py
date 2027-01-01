@@ -17,14 +17,14 @@ class ProfileTests(unittest.TestCase):
         intro, rest = source.split("## Featured work")
         self.assertEqual(re.findall(r"\[([^]]+)\]\(", intro),
                          ["Portfolio", "Resume", "LinkedIn", "Contact"])
-        featured, rest = rest.split("## Technical skills")
+        featured, rest = rest.split("## On the job")
         self.assertEqual(re.findall(r"^\*\*\[([^]]+)\]", featured, re.M),
                          ["SOC Detection Lab", "IT Automation Toolkit",
                           "Network Infrastructure Lab", "F1 Race Intelligence"])
         self.assertEqual(source.count("<details>"), 1)
         self.assertEqual(source.count("</details>"), 1)
         results, archive = rest.split("<details>")
-        self.assertIn("## Recent lab results", results)
+        self.assertIn("## Why did the same report say 70.2% and 77.2%?", results)
         for term in ("NXDOMAIN", "Stale address", "Negative cache"):
             self.assertIn(term, archive.split("```mermaid")[0])
         self.assertNotRegex(source, r"<!--\s*(weekly|activity|profile-graphics):|This week|· pushed|contributions.*\.svg")
