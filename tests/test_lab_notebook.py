@@ -34,7 +34,7 @@ class LabNotebookChecks(unittest.TestCase):
         self.assertNotIn("Explore additional labs", readme)
         self.assertEqual(readme.count("## Featured work"), 1)
         self.assertEqual(readme.count('href="docs/evidence.md"'), 1)
-        self.assertIn("contributions-dark.svg", readme)
+        self.assertNotIn("contributions", readme)
         for domain in ("cybersecurity", "it-operations", "infrastructure", "data-software"):
             for theme in ("light", "dark"):
                 self.assertIn(f"domain-{domain}-{theme}.svg", catalog)
