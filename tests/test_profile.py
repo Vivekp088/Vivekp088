@@ -15,7 +15,7 @@ class ProfileTests(unittest.TestCase):
     def test_navigation_and_archive(self):
         source = (ROOT / "README.md").read_text(encoding="utf-8")
         intro, rest = source.split("## Featured work")
-        self.assertEqual(re.findall(r"\[([^]]+)\]\(", intro),
+        self.assertEqual(re.findall(r"\[([^]]+)\]\(", intro.split("**The site")[0]),
                          ["Portfolio", "Resume", "LinkedIn", "Contact"])
         featured, rest = rest.split("## On the job")
         self.assertEqual(re.findall(r"^\*\*\[([^]]+)\]", featured, re.M),
@@ -23,7 +23,8 @@ class ProfileTests(unittest.TestCase):
                           "Network Infrastructure Lab", "F1 Race Intelligence"])
         self.assertEqual(source.count("<details>"), 1)
         self.assertEqual(source.count("</details>"), 1)
-        results, archive = rest.split("<details>")
+        archive = intro.split("<details>")[1].split("</details>")[0]
+        results = rest
         self.assertIn("## Why did the same report say 70.2% and 77.2%?", results)
         for term in ("NXDOMAIN", "Stale address", "Negative cache"):
             self.assertIn(term, archive.split("```mermaid")[0])

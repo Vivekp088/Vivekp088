@@ -6,6 +6,7 @@ on:
       - '.github/workflows/profile-metrics.yml'
       - 'scripts/render_repository_dashboard.py'
       - 'scripts/embed_graphics.py'
+      - 'scripts/journal_card.py'
       - 'docs/project-catalog.json'
   schedule:
     - cron: '23 6 * * *'
@@ -31,8 +32,9 @@ jobs:
       - name: Verify dashboard against snapshot
         run: |
           python scripts/embed_graphics.py
+          python scripts/journal_card.py
           mkdir -p dist
-          cp assets/generated/engineering-constellation-*.svg assets/generated/project-activity.json dist/
+          cp assets/generated/engineering-constellation-*.svg assets/generated/project-activity.json assets/generated/journal.svg dist/
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
           name: profile-graphics
@@ -54,10 +56,11 @@ jobs:
         run: |
           python scripts/embed_graphics.py
           python scripts/validate_brand.py
+          python scripts/journal_card.py --check
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add assets/generated/engineering-constellation-{light,dark}.svg assets/generated/project-activity.json
+          git add assets/generated/engineering-constellation-{light,dark}.svg assets/generated/project-activity.json assets/generated/journal.svg
           if ! git diff --cached --quiet; then
-            git commit -m "chore(profile): refresh public project constellation"
+            git commit -m "chore(profile): refresh project graphics and journal"
             git push
           fi
