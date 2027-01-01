@@ -136,7 +136,7 @@ def puzzle(week):
 <details>
 <summary>One more thing to find</summary>
 
-Look closely at the coffee cup on the desk. This week it has a **{CHARMS[index][0]}**.
+Look closely at the coffee cup on the desk. This week’s symbol is the **{CHARMS[index][0]}**.
 
 </details>
 
