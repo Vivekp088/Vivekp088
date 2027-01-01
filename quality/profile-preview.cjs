@@ -60,6 +60,7 @@ async function build() {
       },diagrams[0][1].trim());
       const body = marked.parse(md).replace(/<pre><code class="language-mermaid">[\s\S]*?<\/code><\/pre>/,()=>'<figure>'+svg+'</figure>')
         .replace(/(srcset|src)="(assets\/[\w./-]+\.svg)"/g,(_,attr,file)=>attr+'="data:image/svg+xml;base64,'+read(file).toString('base64')+'"')
+        .replace('src="assets/studio/restore.gif"',()=> 'src="data:image/gif;base64,'+read('assets/studio/restore.gif').toString('base64')+'"')
         .replace(/href="((?:docs|work)\/[\w./-]+\.md)"/g,localHref);
       const html = `<!doctype html><html lang="en"><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><title>Vivek Patel · Private profile preview · ${stage}</title><style>${style}</style><main><header><span>Vivekp088 / README.md</span><span>Local preview</span></header>${body}</main></html>`;
       fs.writeFileSync(path.join(out,stage+'.html'),html);

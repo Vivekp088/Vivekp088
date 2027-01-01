@@ -15,8 +15,8 @@ At Amerise Pharmaceuticals, I help coworkers set up devices and troubleshoot Mic
 **[SOC Detection Lab](https://github.com/Vivekp088/soc-detection-lab)** · [Investigate an alert](https://vivekp088.github.io/work/soc/shift.html)<br>
 I used Wazuh and Sysmon to review eight simulated alerts. Three lacked enough context to clear.
 
-**[IT Automation Toolkit](https://github.com/Vivekp088/it-automation-toolkit)** · [Compare the thresholds](https://github.com/Vivekp088/it-automation-toolkit/blob/main/test_diagnostic_policy.py)<br>
-I wrote read-only checks in PowerShell and Python. A laptop with 15% free space passes one policy and fails another.
+**[IT Automation Toolkit](https://github.com/Vivekp088/it-automation-toolkit)** · [Compare the thresholds](work/threshold.md)<br>
+I packaged my ticket checks for PowerShell and Python. You can try them on a sample laptop or compare two copies of a file.
 
 **[Network Infrastructure Lab](https://github.com/Vivekp088/network-infrastructure-lab)** · [Trace the packet](https://vivekp088.github.io/work/network/wire.html)<br>
 I removed a route in a simulated office. My first test missed the fault because the router still had a default route.
@@ -61,5 +61,10 @@ flowchart TD
 
 ## Troubleshooting notes
 
+[Download DeskChecks](https://github.com/Vivekp088/it-automation-toolkit/releases/tag/v2.2.0) · [Public roadmap](https://github.com/users/Vivekp088/projects/2)
+
+<img src="assets/studio/restore.gif" width="100%" alt="A CSV restore with the right file size and the wrong quantity. The second comparison matches.">
+
+- [Why did one disk report pass and the other fail?](work/threshold.md) The percentage on screen rounds up before you see it.
 - [The file size matches. Why is the order wrong?](https://github.com/Vivekp088/it-automation-toolkit/blob/main/docs/troubleshooting/restore.md) A one-digit change in a restored CSV.
 - [The print alert disappeared. Can I close the ticket?](https://github.com/Vivekp088/it-automation-toolkit/blob/main/docs/troubleshooting/spooler.md) Three snapshots of the Windows Print Spooler.
