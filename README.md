@@ -58,3 +58,8 @@ flowchart TD
 [More labs](https://vivekp088.github.io/apps/) · [Rutgers security coursework](work/rutgers.md)
 
 </details>
+
+## Troubleshooting notes
+
+- [The file size matches. Why is the order wrong?](https://github.com/Vivekp088/it-automation-toolkit/blob/main/docs/troubleshooting/restore.md) A one-digit change in a restored CSV.
+- [The print alert disappeared. Can I close the ticket?](https://github.com/Vivekp088/it-automation-toolkit/blob/main/docs/troubleshooting/spooler.md) Three snapshots of the Windows Print Spooler.
