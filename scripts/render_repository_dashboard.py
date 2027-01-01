@@ -26,8 +26,8 @@ LABELS = {
     "network-monitoring-replay": "Latency Watch",
     "infrastructure-assurance": "Infrastructure Assurance",
     "f1-race-intelligence": "F1 Race Intelligence",
-    "power-bi-service-desk": "Service Desk Data Lab",
-    "enterprise-data-lab": "Enterprise Data Lab",
+    "power-bi-service-desk": "Asteron Supply",
+    "enterprise-data-lab": "Asteron Supply",
     "laboratory-sample-validation": "Laboratory Validation",
     "pharma-inventory-intelligence": "Inventory Intelligence",
 }

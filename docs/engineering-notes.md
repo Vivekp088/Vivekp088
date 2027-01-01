@@ -23,7 +23,7 @@ The first desktop screenshots showed empty tiles even though the tests found bot
 | Stage | Technology | Practical question |
 | --- | --- | --- |
 | In use | Python and SQLite | Which intake checks should block a sample? [Validation lab](https://github.com/Vivekp088/laboratory-sample-validation) |
-| In use | SQL and Power BI | Which tickets belong in the service target calculation? [Service desk](https://github.com/Vivekp088/power-bi-service-desk) |
+| In use | SQL and Power BI | Which tickets belong in the service target calculation? [Service desk](https://github.com/Vivekp088/enterprise-data-lab) |
 | Evaluating | Browser performance APIs | How much can a browser measure consistently across devices? [VivekOS](https://github.com/Vivekp088/vivekp088.github.io/pull/35) |
 
 ## Weekly checks
