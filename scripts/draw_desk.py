@@ -92,13 +92,14 @@ def draw(day=False, motion=True):
     return "\n".join(parts)+"\n"
 
 
-def crossing(arrival=False):
+def crossing(arrival=False, motion=True):
     """Reuse the harbor without the foreground desk or profile text."""
-    scene = draw().split('<g fill="#fff3db" font-family=')[0]
+    scene = draw(motion=motion).split('<g fill="#fff3db" font-family=')[0]
     scene = scene.replace('1080" height="368"', '680" height="333"').replace('0 0 1080 368', '0 0 680 333')
     scene = scene.replace('Vivek Patel · IT support and networking', 'Last ferry')
     if arrival:
-        scene += """<style>@media(prefers-reduced-motion:no-preference){
+        if motion:
+            scene += """<style>@media(prefers-reduced-motion:no-preference){
         .burst{animation:bloom 1.55s ease-out both;transform-origin:center;transform-box:fill-box}
         @keyframes bloom{0%{transform:scale(.04);opacity:0}25%{opacity:1}100%{transform:scale(1);opacity:.45}}
         }</style>"""
@@ -115,5 +116,6 @@ def crossing(arrival=False):
 if __name__ == "__main__":
     for name in ("crossing","arrival"):
         (OUT/f"{name}.svg").write_text(crossing(name=="arrival"), encoding="utf-8")
+        (OUT/f"{name}-still.svg").write_text(crossing(name=="arrival", False), encoding="utf-8")
     for suffix,day,motion in [("",False,True),("-day",True,True),("-still",False,False)]:
         (OUT/f"console{suffix}.svg").write_text(draw(day,motion),encoding="utf-8")

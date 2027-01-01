@@ -43,7 +43,7 @@ Three of eight simulated alerts came back as “unknown.” The logs didn’t ha
 **[IT Automation Toolkit](https://github.com/Vivekp088/it-automation-toolkit)** · [Compare the thresholds](work/threshold.md)<br>
 I ran the same disk reading through two policies. Only one flagged it.
 
-[![A disk with 15% free passes a 15% threshold and needs review at 20%.](assets/studio/disk.svg)](work/threshold.md)
+<a href="work/threshold.md"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/studio/disk-still.svg"><img src="assets/studio/disk.svg" alt="A disk with 15% free passes a 15% threshold and needs review at 20%." width="100%"></picture></a>
 
 **[Network Infrastructure Lab](https://github.com/Vivekp088/network-infrastructure-lab)** · [Trace the packet](https://vivekp088.github.io/work/network/wire.html)<br>
 I removed a route in a simulated office. My first test missed the fault because the router still had a default route.
@@ -72,7 +72,7 @@ In my sample queue, 421 tickets were resolved on time. That’s 70.2% of all 600
 
 <a href="docs/evidence.md">Test records</a> · [Project catalog](docs/project-catalog.md) · [Case studies](docs/case-studies.md)
 
-[![Latest note from my engineering journal](assets/generated/journal.svg)](https://vivekp088.github.io/journal/)
+<a href="https://vivekp088.github.io/journal/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/generated/journal-still.svg"><img src="assets/generated/journal.svg" alt="Latest note from my engineering journal" width="100%"></picture></a>
 
 ## Troubleshooting notes
 

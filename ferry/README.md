@@ -1,6 +1,6 @@
 # Last ferry
 
-![A ferry approaching the city at sunset](../assets/studio/crossing.svg)
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="../assets/studio/crossing-still.svg"><img src="../assets/studio/crossing.svg" alt="A ferry approaching the city at sunset" width="100%"></picture>
 
 The last boat leaves in six minutes. The ticket machine at Pier 3 says **offline**. The one next to it is still selling tickets.
 

@@ -65,8 +65,11 @@ if __name__ == "__main__":
     with urlopen("https://vivekp088.github.io/journal/", timeout=15) as response:
         card = render(response.read(512000).decode("utf-8"))
     ElementTree.fromstring(card)
-    if "--check" in sys.argv:
-        if OUT.read_text(encoding="utf-8") != card:
-            raise SystemExit("Journal changed during refresh")
-    else:
-        OUT.write_text(card, encoding="utf-8")
+    import re
+    still = re.sub(r"<style>.*?</style>", "", card, flags=re.S)
+    for path, data in [(OUT, card), (OUT.with_name("journal-still.svg"), still)]:
+        if "--check" in sys.argv:
+            if path.read_text(encoding="utf-8") != data:
+                raise SystemExit(f"Journal changed during refresh ({path.name})")
+        else:
+            path.write_text(data, encoding="utf-8")

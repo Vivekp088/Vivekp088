@@ -1,6 +1,6 @@
 # You made the last ferry
 
-![The ferry sails past the pier as fireworks light up the skyline.](../assets/studio/arrival.svg)
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="../assets/studio/arrival-still.svg"><img src="../assets/studio/arrival.svg" alt="The ferry sails past the pier as fireworks light up the skyline." width="100%"></picture>
 
 A18 scanned twice. A81 and B18 scanned once each. Four scans, three passengers.
 
