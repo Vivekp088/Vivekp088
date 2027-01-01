@@ -6,7 +6,7 @@ I’m **Vivek Patel**. I work in IT support. When a ticket comes back, I look fo
 
 **CompTIA A+ · Network+** · Rutgers University–New Brunswick
 
-## Pick an investigation
+## Featured work
 
 <!-- weekly:begin -->
 **This week** · [Trace a PowerShell alert](https://vivekp088.github.io/?case=security)
