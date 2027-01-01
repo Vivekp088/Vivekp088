@@ -1,32 +1,33 @@
 <a href="https://vivekp088.github.io/?view=terminal"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/studio/console-still.svg"><img src="assets/studio/console.svg" alt="Vivek Patel · IT operations, cybersecurity and automation · Open VivekOS" width="100%"></picture></a>
 
-[Portfolio](https://vivekp088.github.io/) · [Projects](https://vivekp088.github.io/apps/) · [Labs](https://vivekp088.github.io/practice/) · [Build status](https://vivekp088.github.io/monitor/) · [F1 calendar](https://vivekp088.github.io/calendar/)
+[Portfolio](https://vivekp088.github.io/) · [Resume](https://vivekp088.github.io/Vivek-Patel.pdf) · [LinkedIn](https://www.linkedin.com/in/vivekp08/) · [Contact](https://vivekp088.github.io/#contact)
 
-I’m **Vivek Patel**. I work in IT operations and build tools for troubleshooting Windows, networks and access issues. I also use race data to explore how a single decision changes a lap.
+I’m **Vivek Patel**. I work in IT support. When a ticket comes back, I look for the check I can automate. I build small labs so you can try the same investigation with simulated data.
 
-**CompTIA A+ · Network+**　 /　 Rutgers University–New Brunswick
+**CompTIA A+ · Network+** · Rutgers University–New Brunswick
 
-## Featured work
-
-| Project | What I tested | Evidence |
-| --- | --- | --- |
-| [SOC Detection Lab](https://github.com/Vivekp088/soc-detection-lab) | When does a PowerShell event need more context? | [Classification results](https://github.com/Vivekp088/soc-detection-lab/blob/main/results.json) |
-| [IT Automation Toolkit](https://github.com/Vivekp088/it-automation-toolkit) | Can a policy change trigger an alert on an unchanged device? | [Policy tests](https://github.com/Vivekp088/it-automation-toolkit/blob/main/test_diagnostic_policy.py) |
-| [F1 Race Intelligence](https://github.com/Vivekp088/f1-race-intelligence) | How does pit entry affect a pace comparison? | [Lap analysis](https://vivekp088.github.io/journal/pace/) |
-| [Network Infrastructure](https://github.com/Vivekp088/network-infrastructure-lab) | Where does a packet stop when a route is missing? | [Trace a packet](https://vivekp088.github.io/work/network/wire.html) |
-
-## Try a lab
+## Pick an investigation
 
 <!-- weekly:begin -->
 **This week** · [Trace a PowerShell alert](https://vivekp088.github.io/?case=security)
 <!-- weekly:end -->
 
-[Troubleshoot a DNS failure in the terminal](https://vivekp088.github.io/?open=netlab)
+**[Should you close this security alert?](https://vivekp088.github.io/work/soc/shift.html)**  
+In three of eight test cases, there wasn’t enough evidence to clear a PowerShell alert. See which details were missing and decide what to investigate next.  
+[Detection rules and code](https://github.com/Vivekp088/soc-detection-lab) · [Expected vs. actual results](https://github.com/Vivekp088/soc-detection-lab/blob/main/results.json)
+
+**[Why did a healthy laptop get flagged?](https://vivekp088.github.io/work/tools/queue.html)**  
+Keep disk space at 15% free and change the warning threshold. The ticket changes even though the laptop hasn’t.  
+[IT Automation Toolkit](https://github.com/Vivekp088/it-automation-toolkit) · [Policy tests](https://github.com/Vivekp088/it-automation-toolkit/blob/main/test_diagnostic_policy.py)
+
+**[Where did the driver lose 0.8 seconds?](https://vivekp088.github.io/?case=pace)**  
+On weekends I use the same approach with racing data. Compare two laps and check whether both drivers took the same route into the pits.  
+[F1 Race Intelligence](https://github.com/Vivekp088/f1-race-intelligence) · [Lap analysis](https://vivekp088.github.io/journal/pace/) · [Race calendar](https://vivekp088.github.io/calendar/)
 
 <details>
-<summary>Try the DNS puzzle here on GitHub</summary>
+<summary>Try a network puzzle without leaving GitHub</summary>
 
-**A quick DNS puzzle.** An office laptop can reach a service by IP after a deployment, but the site name fails. Choose a first move.
+An office laptop can reach a service by IP after a deployment, but the site name fails. Choose a first move.
 
 <details>
 <summary>Roll back the deployment</summary>
@@ -65,9 +66,9 @@ flowchart TD
 
 </details>
 
-## Engineering activity
+[All projects](https://vivekp088.github.io/apps/) · [More labs](https://vivekp088.github.io/practice/) · [Open terminal](https://vivekp088.github.io/?view=terminal)
 
-[Journal](https://vivekp088.github.io/journal/) · [Case studies](docs/case-studies.md)
+## What I’m building
 
 <!-- activity:begin -->
 
@@ -77,9 +78,7 @@ flowchart TD
 
 <!-- activity:end -->
 
-[All public repositories](https://vivekp088.github.io/apps/#repos) · [Upcoming projects](https://vivekp088.github.io/apps/#coming-soon)
-
-### Contribution trail
+[Build status](https://vivekp088.github.io/monitor/) · [Journal](https://vivekp088.github.io/journal/) · [Upcoming projects](https://vivekp088.github.io/apps/#coming-soon)
 
 <!-- profile-graphics:begin -->
 
@@ -124,7 +123,7 @@ Tested PowerShell alert classifications against eight synthetic cases. Three cas
 
 </details>
 
-<a href="docs/evidence.md"><strong>Test methods and limitations</strong></a> · [Engineering journal](https://vivekp088.github.io/journal/) · [Activity report](docs/engineering-dashboard.md)
+<a href="docs/evidence.md"><strong>Test methods and limitations</strong></a> · [Case studies](docs/case-studies.md) · [Activity report](docs/engineering-dashboard.md)
 
 <details>
 <summary><strong>Technical skills and additional training</strong></summary>
@@ -137,5 +136,3 @@ IBM Cybersecurity Analyst · Google Cybersecurity · Google IT Support
 Rutgers minor in Critical Intelligence Studies · [Security coursework](work/rutgers.md)
 
 </details>
-
-[Resume](https://vivekp088.github.io/Vivek-Patel.pdf) · [LinkedIn](https://www.linkedin.com/in/vivekp08/) · [Contact](https://vivekp088.github.io/#contact)
