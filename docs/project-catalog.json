@@ -110,16 +110,16 @@
       "review_question": "Why can a 45-unit order fail when the warehouse has 60 units on hand?"
     },
     {
-      "name": "power-bi-service-desk",
+      "name": "enterprise-data-lab",
       "domain": "data-software",
-      "url": "https://github.com/Vivekp088/power-bi-service-desk",
+      "url": "https://github.com/Vivekp088/enterprise-data-lab",
       "description": "Power BI service desk report with 600 synthetic tickets, DAX measures and independent SQL checks.",
       "default_branch": "main",
       "license": null,
       "primary_language": "Python",
       "demo_url": "https://vivekp088.github.io/work/bi/pipeline.html",
       "review_question": "Which tickets belong in the service target denominator?",
-      "case_study_url": "https://github.com/Vivekp088/power-bi-service-desk/blob/6f3820ab13da24f302255eaa3f5f28d04ba79277/docs/case-study/README.md"
+      "case_study_url": "https://github.com/Vivekp088/enterprise-data-lab/blob/6f3820ab13da24f302255eaa3f5f28d04ba79277/docs/case-study/README.md"
     },
     {
       "name": "service-desk-operations",

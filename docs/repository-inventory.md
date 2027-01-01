@@ -23,7 +23,7 @@ Observed December 22, 2026. Covers all 16 public repositories. The separate port
 | [network-infrastructure-lab](https://github.com/Vivekp088/network-infrastructure-lab) | active | Yes | Not detected | Yes | No | No / No | Yes | 1 |
 | [network-monitoring-replay](https://github.com/Vivekp088/network-monitoring-replay) | active | Yes | Not detected | Yes | No | No / No | No | 2 |
 | [pharma-inventory-intelligence](https://github.com/Vivekp088/pharma-inventory-intelligence) | active | Yes | Not detected | Yes | No | No / No | No | 2 |
-| [power-bi-service-desk](https://github.com/Vivekp088/power-bi-service-desk) | active | Yes | Not detected | Yes | No | No / No | Yes | 1 |
+| [enterprise-data-lab](https://github.com/Vivekp088/enterprise-data-lab) | active | Yes | Not detected | Yes | No | No / No | Yes | 1 |
 | [service-desk-operations](https://github.com/Vivekp088/service-desk-operations) | active | Yes | Not detected | Yes | No | No / No | No | 2 |
 | [soc-detection-lab](https://github.com/Vivekp088/soc-detection-lab) | active | Yes | Not detected | Yes | No | No / No | Yes | 1 |
 | [Vivekp088](https://github.com/Vivekp088/Vivekp088) | active | Yes | Not detected | Yes | No | No / No | No | 3 |

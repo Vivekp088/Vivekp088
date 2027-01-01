@@ -27,6 +27,7 @@ LABELS = {
     "infrastructure-assurance": "Infrastructure Assurance",
     "f1-race-intelligence": "F1 Race Intelligence",
     "power-bi-service-desk": "Service Desk Data Lab",
+    "enterprise-data-lab": "Enterprise Data Lab",
     "laboratory-sample-validation": "Laboratory Validation",
     "pharma-inventory-intelligence": "Inventory Intelligence",
 }
@@ -56,6 +57,9 @@ def summarize(data, catalog):
     names = {p["name"]: p["domain"] for p in catalog}
     if len(names) != len(catalog) or any(d not in {x[0] for x in DOMAINS} for d in names.values()):
         raise ValueError("Invalid catalog domains")
+    # Older snapshots retain the repository name used when they were recorded.
+    if "enterprise-data-lab" in names:
+        names["power-bi-service-desk"] = names["enterprise-data-lab"]
     now = timestamp(data["observed_at"])
     groups = {d[0]: [] for d in DOMAINS}
     seen = set()
