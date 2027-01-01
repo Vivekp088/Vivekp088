@@ -27,6 +27,10 @@ def draw(day=False, motion=True):
     if motion:
         put("""<style>@media(prefers-reduced-motion:no-preference){
         .boat{animation:sail 4.8s ease-out both} @keyframes sail{from{transform:translateX(-100px)}}
+        .beacon{animation:signal 4.8s steps(1,end) both}
+        @keyframes signal{
+            0%,8.333%,16.667%,25%,50%,58.333%,75%,91.667%{opacity:1}
+            4.167%,12.5%,20.833%,37.5%,54.167%,70.833%,87.5%,95.833%,100%{opacity:.1}}
         .vapor{animation:rise 2.3s ease-out 2} @keyframes rise{0%{opacity:0;transform:translateY(8px)}45%{opacity:.8}100%{opacity:0;transform:translateY(-12px)}}
         .packet{animation:flow 1.45s linear 3} @keyframes flow{to{stroke-dashoffset:-108}}
         .glint{animation:shine 2s ease-in-out 2} @keyframes shine{50%{opacity:.12}}
@@ -64,7 +68,8 @@ def draw(day=False, motion=True):
     for _ in range(52):
         x,y=rng.randrange(580),rng.randrange(255,365)
         put(f'<path stroke="{sun if 496<x<587 else sub}" opacity=".36" stroke-width="2" d="M{x} {y}h{rng.randrange(7,46)}"/>')
-    put(f"""<g class="boat"><path fill="#151e37" d="M243 296h109l-17 12h-81Z"/><path fill="#ffe7bf" d="M258 295v-11h15v-9h39l11 9h11l5 11Z"/><path stroke="#374464" stroke-width="5" stroke-dasharray="7 3" d="M264 290h66m-51-10h30"/><path d="M243 307h-86m98 6h-50" stroke="#f4c3a4" stroke-width="2"/></g>
+    put(f"""<g class="boat"><path stroke="#232344" stroke-width="3" d="M282 275v-10"/>
+<g class="beacon"><circle cx="282" cy="265" r="13" fill="#ffba50" opacity=".32"/><circle cx="282" cy="265" r="5" fill="#fff6a6"/></g><path fill="#151e37" d="M243 296h109l-17 12h-81Z"/><path fill="#ffe7bf" d="M258 295v-11h15v-9h39l11 9h11l5 11Z"/><path stroke="#374464" stroke-width="5" stroke-dasharray="7 3" d="M264 290h66m-51-10h30"/><path d="M243 307h-86m98 6h-50" stroke="#f4c3a4" stroke-width="2"/></g>
 <g fill="{ink}" font-family="system-ui, sans-serif"><text x="45" y="103" font-size="69" font-weight="730" letter-spacing="-3">Vivek Patel</text><text x="49" y="151" font-size="30" font-weight="500">IT support &amp; networking</text></g>
 <path fill="#16182c" d="M0 337h1080v31H0Z"/><path fill="#15192f" d="M1018 0h14v315h-14zM653 0h10v286h-10z"/>
 <path fill="url(#wood)" d="M530 282H1080V368H401Z"/><path d="M530 282H1080" stroke="#ffc391" stroke-width="3"/>
@@ -87,6 +92,28 @@ def draw(day=False, motion=True):
     return "\n".join(parts)+"\n"
 
 
+def crossing(arrival=False):
+    """Reuse the harbor without the foreground desk or profile text."""
+    scene = draw().split('<g fill="#fff3db" font-family=')[0]
+    scene = scene.replace('1080" height="368"', '680" height="333"').replace('0 0 1080 368', '0 0 680 333')
+    scene = scene.replace('Vivek Patel · IT support and networking', 'Last ferry')
+    if arrival:
+        scene += """<style>@media(prefers-reduced-motion:no-preference){
+        .burst{animation:bloom 1.55s ease-out both;transform-origin:center;transform-box:fill-box}
+        @keyframes bloom{0%{transform:scale(.04);opacity:0}25%{opacity:1}100%{transform:scale(1);opacity:.45}}
+        }</style>"""
+        for x,y,r,color,delay in [(95,109,49,"#ffb581",0),(323,93,74,"#89fff2",.5),(189,66,57,"#ffe6a2",1.2)]:
+            scene += f'<g transform="translate({x} {y})"><g class="burst" style="animation-delay:{delay}s" stroke="{color}" stroke-width="3" stroke-linecap="round">'
+            for angle in range(0,360,20):
+                scene += f'<path transform="rotate({angle})" d="M0 {r//3}V{r-11}m0 9v2"/>'
+            scene += '</g></g>'
+    else:
+        scene += '<text x="40" y="105" font-family="system-ui, sans-serif" font-weight="700" font-size="56" fill="#fff3db">Pier 3</text>'
+    return scene + "</g></svg>"
+
+
 if __name__ == "__main__":
+    for name in ("crossing","arrival"):
+        (OUT/f"{name}.svg").write_text(crossing(name=="arrival"), encoding="utf-8")
     for suffix,day,motion in [("",False,True),("-day",True,True),("-still",False,False)]:
         (OUT/f"console{suffix}.svg").write_text(draw(day,motion),encoding="utf-8")

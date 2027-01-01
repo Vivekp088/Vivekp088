@@ -1,6 +1,6 @@
-<a href="https://vivekp088.github.io/triage/#outage"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/studio/console-still.svg"><source media="(prefers-color-scheme: light)" srcset="assets/studio/console-day.svg"><img src="assets/studio/console.svg" alt="Vivek Patel · IT support and networking. A desk overlooking the waterfront. Open the DNS case." width="100%"></picture></a>
+<a href="https://github.com/Vivekp088/Vivekp088/blob/main/ferry/README.md"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/studio/console-still.svg"><source media="(prefers-color-scheme: light)" srcset="assets/studio/console-day.svg"><img src="assets/studio/console.svg" alt="Vivek Patel · IT support and networking. A desk overlooking the waterfront. Play Last Ferry." width="100%"></picture></a>
 
-[Portfolio](https://vivekp088.github.io/)　[Resume](https://vivekp088.github.io/Vivek-Patel.pdf)　[LinkedIn](https://www.linkedin.com/in/vivekp08/)　[Contact](https://vivekp088.github.io/#contact)
+[Portfolio](https://vivekp088.github.io/)　[Resume](https://vivekp088.github.io/Vivek-Patel.pdf)　[LinkedIn](https://www.linkedin.com/in/vivekp08/)　[Contact](https://vivekp088.github.io/#contact)　<a href="https://github.com/Vivekp088/Vivekp088/blob/main/ferry/README.md" title="Play Last Ferry" aria-label="Play Last Ferry">⛴</a>
 
 I’m Vivek. I coordinate orders and shipments at Amerise Pharmaceuticals. If a coworker gets locked out of Microsoft 365, I help them figure out why.
 

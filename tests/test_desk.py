@@ -23,3 +23,17 @@ class DeskTests(unittest.TestCase):
     def test_missing_entry(self):
         with self.assertRaises(ValueError):
             journal_card.render("<h2>Missing</h2>")
+
+    def test_ferry(self):
+        import re
+        root = draw_desk.OUT.parents[1]
+        self.assertEqual((root/'README.md').read_text().count('/main/ferry/README.md'), 2)
+        for page in (root/'ferry').glob('*.md'):
+            for link in re.findall(r'\]\(([^)]+)\)', page.read_text()):
+                if not link.startswith('https://'):
+                    self.assertTrue((page.parent/link).is_file(), link)
+        for name in ('crossing', 'arrival'):
+            scene = draw_desk.crossing(name == 'arrival')
+            ET.fromstring(scene)
+            self.assertIn('prefers-reduced-motion', scene)
+            self.assertEqual(scene, (draw_desk.OUT/f'{name}.svg').read_text())
