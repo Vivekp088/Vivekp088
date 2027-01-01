@@ -198,8 +198,8 @@
       "topics": []
     },
     {
-      "repository": "power-bi-service-desk",
-      "url": "https://github.com/Vivekp088/power-bi-service-desk",
+      "repository": "enterprise-data-lab",
+      "url": "https://github.com/Vivekp088/enterprise-data-lab",
       "archived": false,
       "scope": "active",
       "snapshot_commit": "871013f1b77bdbf736aa9908d036f72f87a40010",

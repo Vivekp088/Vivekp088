@@ -1,10 +1,6 @@
-# Engineering evidence
+# Lab results
 
-Evidence links point to repository artifacts; a link is not an independent certification or a claim that the latest tests passed.
-
-## Lab notebook — recorded evidence
-
-The profile notebook highlights distinct engineering questions rather than repository popularity. These are educational, synthetic examples, not production performance metrics.
+I used simulated tickets, endpoint readings and security events for these checks. The links below show the inputs and expected results.
 
 | Observation | Interpretation | Source |
 | --- | --- | --- |
