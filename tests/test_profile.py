@@ -29,8 +29,8 @@ class ProfileTests(unittest.TestCase):
         for term in ("NXDOMAIN", "Stale address", "Negative cache"):
             self.assertIn(term, archive.split("```mermaid")[0])
         self.assertNotRegex(source, r"<!--\s*(weekly|activity|profile-graphics):|This week|· pushed|contributions.*\.svg")
-        self.assertIn('(prefers-reduced-motion: reduce)" srcset="assets/studio/console-still.svg"', intro)
-        self.assertIn('src="assets/studio/console.svg" alt="Vivek Patel', intro)
+        self.assertIn('(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Vivekp088/Vivekp088/harbor/scene/console-still.svg"', intro)
+        self.assertIn('src="https://raw.githubusercontent.com/Vivekp088/Vivekp088/harbor/scene/console.svg" alt="Vivek Patel', intro)
         self.assertNotRegex((ROOT / "assets/studio/console-still.svg").read_text(),
                             r"@keyframes|animation:|<animate")
 
