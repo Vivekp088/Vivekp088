@@ -1,14 +1,39 @@
-<a href="https://vivekp088.github.io/triage/#outage"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/studio/console-still.svg"><img src="assets/studio/console.svg" alt="Vivek Patel | DNS lab. Office DNS returns NXDOMAIN, backup DNS returns 192.0.2.18. Open the case" width="100%"></picture></a>
+<a href="https://vivekp088.github.io/triage/#outage"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/studio/console-still.svg"><source media="(prefers-color-scheme: light)" srcset="assets/studio/console-day.svg"><img src="assets/studio/console.svg" alt="Vivek Patel · IT support and networking. A desk overlooking the waterfront. Open the DNS case." width="100%"></picture></a>
 
 [Portfolio](https://vivekp088.github.io/)　[Resume](https://vivekp088.github.io/Vivek-Patel.pdf)　[LinkedIn](https://www.linkedin.com/in/vivekp08/)　[Contact](https://vivekp088.github.io/#contact)
 
-I’m Vivek. At Amerise Pharmaceuticals, I coordinate orders and shipments, and I help coworkers when they can’t sign in to Microsoft 365.
+I’m Vivek. I coordinate orders and shipments at Amerise Pharmaceuticals. If a coworker gets locked out of Microsoft 365, I help them figure out why.
 
 I also install networks with a teammate. Before we leave, I walk the customer through what to check if their Wi-Fi drops.
 
-<a href="https://vivekp088.github.io/triage/#outage">Try the DNS case above</a> or <a href="#dns-answer">see how I’d check it</a>.
-
 **CompTIA A+ and Network+** · Rutgers University–New Brunswick · <a href="https://vivekp088.github.io/profile/#career">Work history</a>
+
+**The site loads by IP but not by name.** [Try the DNS case →](https://vivekp088.github.io/triage/#outage)
+
+<details>
+<summary>What I’d check first</summary>
+
+The office DNS server says the name doesn’t exist. The backup returns 192.0.2.18. I’d compare the office response with the authoritative record for that network first.
+
+- **NXDOMAIN** means the resolver says the name doesn’t exist. Check the spelling and the authoritative zone.
+- **Stale address** means the lookup succeeded but returned the old IP. Compare the address and remaining time to live (TTL) with the updated record.
+- **Negative cache** can preserve an earlier NXDOMAIN after the record is restored. If the authority now returns the right IP, check the cached denial’s TTL and retry after it expires.
+
+```mermaid
+flowchart TD
+  A["Office DNS reply"] --> B["Old IP"]
+  A --> C["NXDOMAIN"]
+  B --> D["Check address TTL"]
+  C --> E["Name restored?"]
+  E -->|Yes| F["Check negative TTL"]
+  E -->|No| G["Check name and zone"]
+```
+
+[Try the DNS case](https://vivekp088.github.io/?case=outage) · [Open the network lab](https://vivekp088.github.io/?open=netlab)
+
+[More labs](https://vivekp088.github.io/apps/) · [Rutgers security coursework](work/rutgers.md)
+
+</details>
 
 ## Featured work
 
@@ -16,7 +41,7 @@ I also install networks with a teammate. Before we leave, I walk the customer th
 Three of eight simulated alerts came back as “unknown.” The logs didn’t have enough detail to tell me what happened.
 
 **[IT Automation Toolkit](https://github.com/Vivekp088/it-automation-toolkit)** · [Compare the thresholds](work/threshold.md)<br>
-One sample laptop passed a disk check and triggered a warning in another. The only difference was the warning threshold.
+I ran the same disk reading through two policies. Only one flagged it.
 
 [![A disk with 15% free passes a 15% threshold and needs review at 20%.](assets/studio/disk.svg)](work/threshold.md)
 
@@ -47,38 +72,12 @@ In my sample queue, 421 tickets were resolved on time. That’s 70.2% of all 600
 
 <a href="docs/evidence.md">Test records</a> · [Project catalog](docs/project-catalog.md) · [Case studies](docs/case-studies.md)
 
-<a id="dns-answer"></a>
-<details>
-<summary>My answer to the DNS case</summary>
-
-I’d hold off on the restart. The server answered by IP, and the two resolvers disagree. I’d compare the office response with the authoritative record for that network first.
-
-- **NXDOMAIN** means the resolver says the name doesn’t exist. Check the spelling and the authoritative zone.
-- **Stale address** means the lookup succeeded but returned the old IP. Compare the address and remaining time to live (TTL) with the updated record.
-- **Negative cache** can preserve an earlier NXDOMAIN after the record is restored. If the authority now returns the right IP, check the cached denial’s TTL and retry after it expires.
-
-```mermaid
-flowchart TD
-  A["Office DNS reply"] --> B["Old IP"]
-  A --> C["NXDOMAIN"]
-  B --> D["Check address TTL"]
-  C --> E["Name restored?"]
-  E -->|Yes| F["Check negative TTL"]
-  E -->|No| G["Check name and zone"]
-```
-
-[Try the DNS case](https://vivekp088.github.io/?case=outage) · [Open the network lab](https://vivekp088.github.io/?open=netlab)
-
-[More labs](https://vivekp088.github.io/apps/) · [Rutgers security coursework](work/rutgers.md)
-
-</details>
+[![Latest note from my engineering journal](assets/generated/journal.svg)](https://vivekp088.github.io/journal/)
 
 ## Troubleshooting notes
 
 [Download DeskChecks](https://github.com/Vivekp088/it-automation-toolkit/releases/tag/v2.2.0) · [Public roadmap](https://github.com/users/Vivekp088/projects/2)
 
-[Watch the restore check](assets/studio/restore.gif) · Two files can be the same size and still have different quantities.
-
 - [Why did one disk report pass and the other fail?](work/threshold.md) Compare the raw reading with the warning threshold.
-- [The file size matches. Why is the order wrong?](https://github.com/Vivekp088/it-automation-toolkit/blob/main/docs/troubleshooting/restore.md) A one-digit change in a restored CSV.
+- [The file size matches. Why is the order wrong?](https://github.com/Vivekp088/it-automation-toolkit/blob/main/docs/troubleshooting/restore.md) [Watch the comparison](assets/studio/restore.gif).
 - [The print alert disappeared. Can I close the ticket?](https://github.com/Vivekp088/it-automation-toolkit/blob/main/docs/troubleshooting/spooler.md) Three snapshots of the Windows Print Spooler.
