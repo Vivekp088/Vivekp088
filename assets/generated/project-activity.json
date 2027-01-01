@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "observed_at": "2026-12-31T14:42:49.240230Z",
+  "observed_at": "2027-01-01T15:07:46.194735Z",
   "projects": [
     {
       "name": "cookie-consent-lab",
@@ -8,9 +8,14 @@
       "pushed_at": "2026-12-28T20:15:26Z"
     },
     {
+      "name": "enterprise-data-lab",
+      "created_at": "2026-12-14T18:14:53Z",
+      "pushed_at": "2027-01-01T08:56:46Z"
+    },
+    {
       "name": "f1-race-intelligence",
       "created_at": "2026-12-13T04:14:45Z",
-      "pushed_at": "2026-12-31T04:26:07Z"
+      "pushed_at": "2027-01-01T09:49:50Z"
     },
     {
       "name": "infrastructure-assurance",
@@ -20,7 +25,7 @@
     {
       "name": "it-automation-toolkit",
       "created_at": "2026-12-14T18:14:40Z",
-      "pushed_at": "2026-12-29T05:24:09Z"
+      "pushed_at": "2027-01-01T08:45:34Z"
     },
     {
       "name": "it-onboarding-simulator",
@@ -46,11 +51,6 @@
       "name": "pharma-inventory-intelligence",
       "created_at": "2026-12-15T00:16:40Z",
       "pushed_at": "2026-12-28T20:15:00Z"
-    },
-    {
-      "name": "power-bi-service-desk",
-      "created_at": "2026-12-14T18:14:53Z",
-      "pushed_at": "2026-12-29T05:24:17Z"
     },
     {
       "name": "service-desk-operations",

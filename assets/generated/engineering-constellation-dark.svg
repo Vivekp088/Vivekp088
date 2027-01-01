@@ -4,7 +4,7 @@
 <rect x="1" y="1" width="758" height="490" rx="18" fill="#0d1726" stroke="#31445b"/>
 <g font-family="Arial, Helvetica, sans-serif" fill="#f2f7ff">
 <text x="26" y="35" font-size="26" font-weight="700">Engineering constellation</text>
-<text x="26" y="60" font-size="16" fill="#a9bed2">Public projects · updated 2026-12-31 UTC</text>
+<text x="26" y="60" font-size="16" fill="#a9bed2">Public projects · updated 2027-01-01 UTC</text>
 <path d="M380 257 H334 V170.5 H308" fill="none" stroke="#62d5c5" stroke-width="2" opacity=".8"/>
 <path d="M380 257 H334 V343.5 H308" fill="none" stroke="#8fb8fd" stroke-width="2" opacity=".8"/>
 <path d="M380 257 H426 V170.5 H452" fill="none" stroke="#b19aff" stroke-width="2" opacity=".8"/>
@@ -46,13 +46,13 @@
 <text x="478" y="311" font-size="13" fill="#a9bed2">Analytics · applications</text>
 <text x="715" y="294" font-size="17" font-weight="700" fill="#f4b478" text-anchor="end">4</text>
 <circle cx="477" cy="330" r="3" fill="#f4b478"/>
-<text x="489" y="335" font-size="15">F1 Race Intelligence</text>
+<text x="489" y="335" font-size="15">Asteron Supply</text>
 <circle cx="477" cy="353" r="3" fill="#f4b478"/>
-<text x="489" y="358" font-size="15">Laboratory Validation</text>
+<text x="489" y="358" font-size="15">F1 Race Intelligence</text>
 <circle cx="477" cy="376" r="3" fill="#f4b478"/>
-<text x="489" y="381" font-size="15">Inventory Intelligence</text>
+<text x="489" y="381" font-size="15">Laboratory Validation</text>
 <circle cx="477" cy="399" r="3" fill="#f4b478"/>
-<text x="489" y="404" font-size="15">Asteron Supply</text>
+<text x="489" y="404" font-size="15">Inventory Intelligence</text>
 <circle cx="380" cy="257" r="54" fill="#0d1726" stroke="#31445b" stroke-width="2"/>
 <circle cx="380" cy="257" r="45" fill="#142337" stroke="#20324a"/>
 <text x="380" y="256" text-anchor="middle" font-size="34" font-weight="700">12</text>
