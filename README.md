@@ -1,30 +1,34 @@
-<a href="https://vivekp088.github.io/?view=terminal"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/studio/console-still.svg"><img src="assets/studio/console.svg" alt="Vivek Patel · IT operations, security and automation · Open the VivekOS terminal" width="100%"></picture></a>
+<a href="https://vivekp088.github.io/?view=terminal"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/studio/console-still.svg"><img src="assets/studio/console.svg" alt="Vivek Patel · After hours at my desk with a DNS lookup and a lap trace. Open the VivekOS terminal" width="100%"></picture></a>
 
 [Portfolio](https://vivekp088.github.io/)　[Resume](https://vivekp088.github.io/Vivek-Patel.pdf)　[LinkedIn](https://www.linkedin.com/in/vivekp08/)　[Contact](https://vivekp088.github.io/#contact)
 
-I work in IT support, troubleshooting Windows, Microsoft 365 and network issues. When a ticket keeps coming back, I write a check that the next technician can run.
+**Hi, I’m Vivek.** I work in IT support. My favorite part of a tricky ticket is the moment someone says, “Wait, it works on *this* laptop.” Now we have something to compare.
 
-**CompTIA A+ · Network+**　Rutgers University–New Brunswick
+I help people with Windows, Microsoft 365 and network issues. After hours, I like to recreate the parts I didn’t quite understand. Sometimes that turns into a PowerShell script. Sometimes it’s a diagram I wish I’d had the first time around.
+
+I’m learning to ask better questions before I reach for a fix. If you’d try a different first step in one of these labs, I’d love to hear why.
 
 ## Featured work
 
 **[SOC Detection Lab](https://github.com/Vivekp088/soc-detection-lab)**　`Wazuh` `Sysmon`<br>
-A signed deployment agent and an unknown process can both launch PowerShell. I built a lab where you use the process tree to decide which alerts need a closer look.<br>
-[Investigate the alert →](https://vivekp088.github.io/work/soc/shift.html)
+Who started PowerShell? I built eight simulated cases to practice tracing an alert back to its parent process. In three of them, I still needed more context.<br>
+[Investigate an alert →](https://vivekp088.github.io/work/soc/shift.html)
 
 **[IT Automation Toolkit](https://github.com/Vivekp088/it-automation-toolkit)**　`PowerShell` `Python`<br>
-One laptop, 15% free space, two different ticket outcomes. I separated the disk check from the warning threshold so a technician can explain why the ticket opened.<br>
+Would you open a ticket for a laptop with 15% free space? I kept the reading fixed and changed the warning threshold so you can see what the policy decides.<br>
 [Try the ticket queue →](https://vivekp088.github.io/work/tools/queue.html)
 
 **[Network Infrastructure Lab](https://github.com/Vivekp088/network-infrastructure-lab)**　`VLANs` `DNS`<br>
-I designed a four-VLAN office network. Follow a guest device’s traffic to see where it can reach the internet and where access to staff systems stops.<br>
+A guest can get online. Can they also reach a staff computer? I mapped a small office network so you can follow the packet to the exact point where access stops.<br>
 [Trace a packet →](https://vivekp088.github.io/work/network/wire.html)
 
 **[F1 Race Intelligence](https://github.com/Vivekp088/f1-race-intelligence)**　`Python` `Telemetry`<br>
-On weekends I study racing data. Before blaming a driver for losing 0.8 seconds, I check whether both cars actually took the same route into the pits.<br>
+I love the little mysteries in a race. In this example, a driver lost eight tenths. Was it pace, or did one car take the pit entry? I built a comparison so you can check my reasoning.<br>
 [Compare two laps →](https://vivekp088.github.io/?case=pace)
 
 ## Technical skills
+
+**CompTIA A+ · Network+**　Rutgers University–New Brunswick
 
 - **Support and infrastructure** · Windows, Microsoft 365, Linux, DNS, DHCP
 - **Detection and automation** · Wazuh, Sigma, Wireshark, PowerShell, Python
