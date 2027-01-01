@@ -28,9 +28,15 @@ I use Python to compare laps and check whether traffic or a pit stop explains a 
 
 During my Amazon internship, I used **SQL, Excel and Power BI** to investigate recurring defects across 15+ quality audits. At Amerise, I use **Odoo** to track orders, invoices and supplier follow-ups.
 
+## Asteron Supply
+
+[Explore the dashboard](https://vivekp088.github.io/work/bi/enterprise/) · [Follow order 4112](https://vivekp088.github.io/work/bi/enterprise/#guide) · [Compare models](https://vivekp088.github.io/work/bi/enterprise/#ml) · [Source](https://github.com/Vivekp088/enterprise-data-lab)
+
+I built a purchasing and service desk workspace where you can trace an $800 invoice discrepancy from a support ticket to the accounting journal. I used SQL to reconcile the records and compared four ways to flag tickets at risk of missing a deadline.
+
 ## Why did the same report say 70.2% and 77.2%?
 
-[Enterprise Data Lab](https://github.com/Vivekp088/enterprise-data-lab) · I counted 421 tickets resolved on time in a simulated service desk. Dividing by all 600 tickets gave me 70.2%. Excluding 55 open tickets raised it to 77.2%. [Check the calculation](https://vivekp088.github.io/journal/queues/)
+I counted 421 tickets resolved on time in a simulated service desk. Dividing by all 600 tickets gave me 70.2%. Excluding 55 open tickets raised it to 77.2%. [Check the calculation](https://vivekp088.github.io/journal/queues/)
 
 <a href="docs/evidence.md">Test records</a> · [Project catalog](docs/project-catalog.md) · [Case studies](docs/case-studies.md)
 
