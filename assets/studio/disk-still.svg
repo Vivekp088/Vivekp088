@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 168" width="900" height="168" role="img">
+<title>DeskChecks · Same disk, two warning thresholds</title>
+<defs>
+ <linearGradient id="base" x2="1" y2=".4"><stop stop-color="#173946"/><stop offset="1" stop-color="#0d1725"/></linearGradient>
+ <linearGradient id="fill"><stop stop-color="#39bdb6"/><stop offset="1" stop-color="#aeffdc"/></linearGradient>
+ <pattern id="ticks" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M0 0V24" stroke="#101e2b" stroke-width="5"/></pattern>
+ <g id="disk"><rect width="480" height="24" fill="#3a4f65"/><rect width="72" height="24" fill="url(#fill)"/><rect width="480" height="24" fill="url(#ticks)"/></g>
+</defs>
+
+<rect width="900" height="168" rx="22" fill="url(#base)"/>
+<g font-family="system-ui,sans-serif" font-size="23" fill="#edf6ff">
+ <text x="26" y="39" font-weight="600">15% free</text>
+ <text x="26" y="90">Warn below 15%</text><text x="26" y="145">Warn below 20%</text>
+ <use href="#disk" x="216" y="68"/><use href="#disk" x="216" y="123"/>
+ <path d="M288 60v40" stroke="#99ffdd" stroke-width="4"/>
+ <path class="slide" d="M312 115v40" stroke="#ffc293" stroke-width="4"/>
+ <g font-weight="600" text-anchor="end"><text x="868" y="90" fill="#99ffdd">OK</text><text class="result" x="868" y="145" fill="#ffc293">Review</text></g>
+</g></svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="112" viewBox="0 0 900 112" role="img">
+<title>Latest journal note · Two answers for the same hostname</title>
+
+<rect width="900" height="112" rx="21" fill="#172039"/>
+<g fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="4">
+<rect x="24" y="21" width="70" height="70" rx="17" stroke="#354869"/>
+<path class="trace" d="M34 58h10l8-16 9 29 8-20 5 7h10" stroke="#8be5da"/>
+<path stroke="#ffba94" d="M836 68l26-26m-23 0h23v23"/></g>
+<g font-family="system-ui,sans-serif" font-weight="600">
+<text x="120" y="42" font-size="21" letter-spacing="2" fill="#8be5da">LATEST JOURNAL NOTE</text>
+<text x="119" y="82" font-size="30" fill="#fff4e5">Two answers for the same hostname</text></g>
+</svg>
