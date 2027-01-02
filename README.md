@@ -37,6 +37,9 @@ flowchart TD
 
 ## Featured work
 
+**[Kitefold](https://kitefold.pages.dev/)** · [Walk through an AI access review](work/kitefold.md)<br>
+I built a tool to compare approved permissions with recorded access. In the demo, a supplier email assistant can send messages even though its team only approved reading them.
+
 **[SOC Detection Lab](https://github.com/Vivekp088/soc-detection-lab)** · [Investigate an alert](https://vivekp088.github.io/work/soc/shift.html)<br>
 Three of eight simulated alerts came back as “unknown.” The logs didn’t have enough detail to tell me what happened.
 
