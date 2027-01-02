@@ -19,8 +19,10 @@ class ProfileTests(unittest.TestCase):
                          ["Portfolio", "Resume", "LinkedIn", "Contact"])
         featured, rest = rest.split("## On the job")
         self.assertEqual(re.findall(r"^\*\*\[([^]]+)\]", featured, re.M),
-                         ["SOC Detection Lab", "IT Automation Toolkit",
+                         ["Kitefold", "SOC Detection Lab", "IT Automation Toolkit",
                           "Network Infrastructure Lab", "F1 Race Intelligence"])
+        self.assertIn("[Kitefold](https://kitefold.pages.dev/)", featured)
+        self.assertIn("(work/kitefold.md)", featured)
         self.assertEqual(source.count("<details>"), 1)
         self.assertEqual(source.count("</details>"), 1)
         archive = intro.split("<details>")[1].split("</details>")[0]
