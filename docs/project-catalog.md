@@ -17,10 +17,10 @@ The 12 public projects below include the featured ten plus Consent Studio and Lo
 
 **Hosted project** · [Kitefold](https://kitefold.pages.dev/) compares approved AI permissions with observed grants. [Follow an email access review](../work/kitefold.md).
 
-[Try the guided SOC investigation](https://vivekp088.github.io/work/soc/case.html) · [Rutgers case study](https://vivekp088.github.io/work/rutgers/)
+[Try the guided SOC investigation](https://vivekp088.github.io/soc-console/case.html) · [Rutgers case study](https://vivekp088.github.io/work/rutgers/)
 
 - **[cookie-consent-lab](https://github.com/Vivekp088/cookie-consent-lab)** — Does withdrawing analytics consent stop optional measurement while keeping essential storage available? [Demo](https://vivekp088.github.io/apps/consent/)
-- **[soc-detection-lab](https://github.com/Vivekp088/soc-detection-lab)** — Which PowerShell events need review, and which lack enough context to classify? [Demo](https://vivekp088.github.io/work/soc/shift.html) · [Case study](https://github.com/Vivekp088/soc-detection-lab/blob/f7a59f13e5d72ed020196cea143a2fdf28f6653b/docs/case-study/README.md)
+- **[soc-detection-lab](https://github.com/Vivekp088/soc-detection-lab)** — Which reports need action, and what evidence supports the decision? [Demo](https://vivekp088.github.io/soc-console/) · [Case study](https://github.com/Vivekp088/soc-detection-lab/blob/f7a59f13e5d72ed020196cea143a2fdf28f6653b/docs/case-study/README.md)
 - [Rutgers cybersecurity coursework](../work/rutgers.md) — coursework and simulation.
 
 ## IT Operations

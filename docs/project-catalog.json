@@ -141,8 +141,8 @@
       "default_branch": "main",
       "license": null,
       "primary_language": "Python",
-      "demo_url": "https://vivekp088.github.io/work/soc/shift.html",
-      "review_question": "Which PowerShell events need review, and which lack enough context to classify?",
+      "demo_url": "https://vivekp088.github.io/soc-console/",
+      "review_question": "Which reports need action, and what evidence supports the decision?",
       "case_study_url": "https://github.com/Vivekp088/soc-detection-lab/blob/f7a59f13e5d72ed020196cea143a2fdf28f6653b/docs/case-study/README.md"
     }
   ],
