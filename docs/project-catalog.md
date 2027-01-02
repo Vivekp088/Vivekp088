@@ -15,6 +15,8 @@ The 12 public projects below include the featured ten plus Consent Studio and Lo
 
 ## Cybersecurity
 
+**Hosted project** · [Kitefold](https://kitefold.pages.dev/) compares approved AI permissions with observed grants. [Follow an email access review](../work/kitefold.md).
+
 [Try the guided SOC investigation](https://vivekp088.github.io/work/soc/case.html) · [Rutgers case study](https://vivekp088.github.io/work/rutgers/)
 
 - **[cookie-consent-lab](https://github.com/Vivekp088/cookie-consent-lab)** — Does withdrawing analytics consent stop optional measurement while keeping essential storage available? [Demo](https://vivekp088.github.io/apps/consent/)
